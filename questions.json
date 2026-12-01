@@ -10698,5 +10698,1031 @@
     "rationale": "Choice B is the best answer because it most logically completes the text's discussion of the sound quality of Cremonese and modern violins. The text states that violins made in Cremona in the sixteenth to eighteenth centuries sound superior to modern violins. It then indicates that some experts attribute the difference to different woods being used to make these violins, but both Cremonese and modern violins are made of the same woods (maple and spruce); thus this cannot account for the difference. The text then says that recent analysis suggests the wood in Cremonese violins was chemically treated by the craftspeople who made them, thereby providing an alternate explanation for the sound differences: the chemical alteration that is present in the Cremonese violins but absent from the modern ones. Choice A is incorrect because the text does not discuss how the sound quality of Cremonese violins compares with the sound quality of other instruments made during the sixteenth to eighteenth centuries. Instead it focuses on how the sound of the Cremonese violins compares with that of modern violins. Choice C is incorrect. The text states that there are differences in sound quality between the Cremonese and modern violins, and that both types of violin are made with maple or spruce. Thus the type of wood alone does not determine a violin's sound quality. Furthermore, even if the type of wood alone could account for differences in sound quality, the text makes no mention of other woods, so there is no basis to judge how modern violins would sound if they were made using woods besides maple and spruce. Choice D is incorrect because the text states that there is evidence that Cremonese craftspeople chemically treated the wood used in Cremonese violins. This evidence is attributed to \"new analysis,\" which strongly suggests that this process was unknown to modern violin makers before that analysis. If the chemical treatment was unknown until recently, the manufacturing process for modern violins must differ with respect to the previously unknown practice of chemically treating the wood.",
     "hasGraph": false,
     "graphTitle": ""
+  },
+  {
+    "id": "47bc6f8a",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Medium",
+    "question": "Coffee farming around the world has changed greatly over time. Originally, coffee plants grew in the shade of tropical forests. Today coffee is\noften grown without shade cover. This is because full-sun coffee farms can produce more coffee beans. But the lack of trees on such farms\nmeans a lack of spaces for many species of birds to roost. Therefore, compared with full-sun coffee farms, shaded farms tend to ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "have better soil quality.",
+      "B": "be home to a more diverse range of birds.",
+      "C": "have fewer problems with insects and other pests.",
+      "D": "experience generally milder weather conditions."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most logically completes the text's discussion of differences between shaded and full-sun coffee farms. The text indicates that full-sun coffee farms lack trees, which results in a lack of spaces for many species of birds to roost. The logical implication is that shaded farms, which do have trees, would provide roosting spaces for these bird species. Therefore, shaded farms would tend to be home to a more diverse range of birds than full-sun farms, which lack the trees that birds need to roost. Choice A is incorrect because the text doesn't discuss soil quality on coffee farms. The text focuses on the presence or absence of trees and its effect on bird populations, not on soil conditions. Choice C is incorrect because the text makes no mention of insects or other pests on coffee farms. The text's discussion of trees and birds doesn't provide any basis for conclusions about pest problems. Choice D is incorrect. Although the text does discuss sun and shade, it doesn't address weather conditions on coffee farms. The text focuses specifically on the relationship between trees and roosting spaces for birds, not on weather.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "1b47897e",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Ecologist Foteini Pashalidou and her team did a study. They wanted to see if tomato plants and mustard plants damaged by bumblebee bites\nbloom faster than ones with no damage.\nAccording to the graph, which group of plants in the study bloomed in the shortest amount of time?",
+    "choices": {
+      "A": "Tomato plants with no damage",
+      "B": "Mustard plants damaged by bumblebees",
+      "C": "Tomato plants damaged by bumblebees",
+      "D": "Mustard plants with no damage"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it correctly identifies the group of plants in the study that bloomed in the shortest amount of time. The graph shows the average time to blooming for mustard plants and tomato plants with and without damage by bumblebees. The graph indicates that mustard plants damaged by bumblebees have the lowest bar of the four groups at approximately 17 days. This indicates that mustard plants damaged by bumblebees were the fastest to bloom. Choice A is incorrect because the graph indicates that tomato plants with no damage took, on average, approximately 68 days to bloom. This is the longest, not the shortest, time to blooming recorded for any plant group in the study. Choice C is incorrect because the graph indicates that tomato plants damaged by bumblebees took, on average, approximately 38 days to bloom. This is longer than the approximately 17 days that mustard plants damaged by bumblebees took to bloom. Choice D is incorrect because the graph indicates that mustard plants with no damage took, on average, approximately 33 days to bloom. This is longer than the approximately 17 days that mustard plants damaged by bumblebees took to bloom.",
+    "hasGraph": true,
+    "graphTitle": "Time to blooming (days) | aged | bybum | blebees | Average Time in Days for Tomato | Plants and Mustard Plants"
+  },
+  {
+    "id": "66fc0f2d",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "Musician and astronomer Darsan Swaroop Bellie researches gravitational waves. These invisible waves move very quickly through space. They\ncannot be viewed through a telescope, but they do make sounds that can be detected with special equipment. In his musical composition Dance\nof the Black Holes, Bellie demonstrates what gravitational waves might sound like as two black holes merge in space. With this composition and\nothers, Bellie hopes to make aspects of science more accessible.\nAccording to the text, what is the subject of Bellie's research?",
+    "choices": {
+      "A": "Music history",
+      "B": "Ocean currents",
+      "C": "Gravitational waves",
+      "D": "Space travel"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most accurately presents the subject of Bellie's research according to information in the text. The text's opening sentence establishes that \"Darsan Swaroop Bellie researches gravitational waves.\" The next sentence of the text provides information about the study of gravitational waves, reinforcing the idea that these waves are the focus of Bellie's research; it then concludes by describing the creative way in which Bellie utilizes and shares insights from this research. Choice A is incorrect because the text doesn't indicate that Bellie researches music history. Although the text mentions that Bellie is a musician who has created compositions, gravitational waves, not music history, are explicitly said to be the subject of Bellie's research. Choice B is incorrect because the text doesn't mention ocean currents. The text discusses gravitational waves that move through space, not ocean waves or currents. Choice D is incorrect because the text doesn't discuss space travel. Although the text discusses phenomena that occur in space, such as gravitational waves and black holes, it doesn't mention space travel; further, gravitational waves are specifically identified as the focus of Bellie's research.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "8003b43d",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Although Grant Tavinor concludes that computer games are art by virtue of their forming a subcategory of fiction, and Berys Gaut similarly\nplaces them within the realm of cinema, neither approach adequately captures a central aspect of playing these games: when the player no\nlonger attends to the narrative and is instead simply absorbed in the instrumentalities of gameplay. This is among the reasons philosopher C. Thi\nNguyen contends that the work of computer-game designers is in what he calls the medium of player agency, which the designer prescribes\nthrough rules and goals, and which elicits positive aesthetic experiences in the player who agrees to adopt it. Therefore, Nguyen's position is that\nTavinor's and Gaut's frameworks ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "are useful for analyzing the narrative aspects of computer games, even if neither attempts to address player agency.",
+      "B": "overstate the influence of fiction and cinema on the narrative elements of computer games.",
+      "C": "subsume computer games under other categories of media that do not address a feature of games that is integral to player enjoyment.",
+      "D": "are helpful starting points for studying computer games as art, even though these frameworks are overly simplistic."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most logically completes the text's discussion of different philosophical approaches to understanding computer games. The text indicates that Tavinor categorizes computer games as a subcategory of fiction and Gaut places them within cinema— in other words, both subsume computer games under other categories of media. The text also states that neither approach adequately captures a central aspect of playing games: the experience of being absorbed in gameplay rather than narrative. This limitation is identified as one of the reasons that Nguyen asserts that computer game design occurs in the medium of player agency rather than in traditional categories of media. The text further indicates that in Nguyen's view, gameplay \"elicits positive aesthetic experiences in the player,\"suggesting it is integral to enjoyment. Taken together, these details suggest that Nguyen's position is that Tavinor's and Gaut's frameworks place computer games under other media categories that fail to address a feature central to player enjoyment. Choice A is incorrect because the text doesn't suggest that Nguyen views Tavinor's and Gaut's frameworks as useful for analyzing narrative aspects; rather, the text presents Nguyen as critical of these frameworks for failing to capture the computer gameplay experience beyond its narrative aspects, even though this experience is central to computer gaming. Choice B is incorrect. Although the text does indicate that Tavinor categorizes computer games as a subcategory of fiction and Gaut places them within the category of cinema, the text doesn't suggest that the influence of fiction and cinema on the narrative elements of computer games is exaggerated or overstated. Such influence isn't said to have occurred to any extent, nor is it the focus of Nguyen's critique. Instead, Nguyen focuses on how Tavinor and Gaut categorize computer games and on what their frameworks fail to capture. Choice D is incorrect because the text doesn't indicate that Nguyen views Tavinor's and Gaut's frameworks as helpful starting points, nor does Nguyen focus on computer games as art. The text presents Nguyen's criticism of these approaches for failing to adequately capture a central aspect of playing computer games, without suggesting that these approaches may be useful as foundations for further analysis.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "d09f9bd9",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Autofiction is an emerging literary form that incorporates autobiographical writing into fiction. Practitioners of autofiction emphasize the\nautobiographical aspects of their work by patterning their protagonists'lives after their own, typically naming their protagonists after themselves.\nAutofiction usually borrows formal elements from autobiographical writing too, including its first person point of view and its use of a narrative\nvoice so forthright that it borders on confessional. Ocean Vuong's 2019 novel On Earth We're Briefly Gorgeous is a representative work of\nautofiction, one that erases the distinction that fiction typically observes between authors and the characters they create.\nWhich statement, if true, would most strongly support the text's description of On Earth We're Briefly Gorgeous?",
+    "choices": {
+      "A": "On Earth We're Briefly Gorgeous makes use of imagery in much the same way that contemporary poetry does, exploiting certain images— butterflies, for example—for their emotional or conceptual associations; in this way, Vuong blurs the distinction between poetry and fiction.",
+      "B": "Although the narrative of On Earth We're Briefly Gorgeous proceeds in a largely chronological fashion, as narratives do in most works of fiction, the form of Vuong's narrative is unique: the novel consists of a single long letter that the protagonist, a soft-spoken young man, has written to his mother.",
+      "C": "The novel's protagonist bears an obvious resemblance to Vuong himself, and in interviews Vuong speaks of the protagonist as a sort of alter ego, yet the protagonist refers to himself as \"Little Dog\"throughout the novel and never divulges his actual name.",
+      "D": "The novel portrays the upbringing of the protagonist, a young writer, in a working-class Vietnamese American family that is virtually identical to Vuong's family, and the protagonist narrates the novel in a tone that many reviewers describe as surprisingly frank."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it presents a statement that, if true, would most strongly support the text's description of On Earth We're Briefly Gorgeous as representative of autofiction. The text identifies two ways in which writers of autofiction, a literary form that combines elements of autobiography and fiction, blur the distinction between authors and their characters: autofiction writers typically model their protagonists'lives after their own and they use a first person narrative voice that is forthright and confessional. That is, protagonists of autofiction, who are proxies of their authors, reveal intimate information about themselves in a frank, unguarded manner. The statement that the family of the protagonist of Vuong's novel is \"virtually identical\"to his own family aligns with the text's claim that the lives of autofiction protagonists closely resemble those of their authors. Moreover, the statement that Vuong's narrator is \"surprisingly frank\"aligns with the text's claim about the confessional quality of autofiction. Because these features of Vuong's novel directly illustrate the techniques typically used in autofiction to emphasize its autobiographical aspects, the statement would support the text's description of On Earth We're Briefly Gorgeous as representative of autofiction's erasure of the typical distinction between authors of fiction and their characters. Choice A is incorrect because the statement's description of Vuong's use of poetic language and its blurring of the distinction between poetry and fiction isn't relevant to the text's description of the novel as a representative work of autofiction. The text's discussion of autofiction emphasizes ways in which the form typically blurs the distinction between fiction and autobiography, not the distinction between fiction and poetry. Choice B is incorrect because the statement describes the narrative form of Vuong's novel—a letter written by the protagonist to his mother detailing events in chronological order—but it doesn't explicitly discuss any autobiographical dimensions of this aspect of its form that would contribute to the novel's erasure of the distinction between its author and his protagonist. The text suggests that autofictions achieve this erasure by featuring protagonists modeled after their authors and by using a frank, confessional narrative voice, neither of which are features that the characteristics of the novel's form discussed in this statement would illustrate. Choice C is incorrect. Although the statement notes that the protagonist of Vuong's novel resembles Vuong and that Vuong has referred to the protagonist as an \"alter ego,\"or an alternate version of himself (details that speak to the text's characterization of authors of autofiction as typically modeling their protagonists after themselves), the statement doesn't address the text's claim about autofiction's typically confessional narrative voice. Moreover, the statement indicates that the protagonist doesn't mention his actual name and uses an alias. The fact that Vuong didn't explicitly name his protagonist after himself—as writers of autofictions typically do—wouldn't align with the text's description of the novel as representative of the erasure of the distinction between author and protagonist that occurs in autofiction. If anything, this detail would suggest one way in which the novel creates some distance between Vuong and his protagonist.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "de4de358",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Filtration is a widely used method for removing microplastics—plastics with a width less than 5 millimeters (mm)—from waterways. However,\nfiltration systems are typically unable to capture very small microplastics. Menake Piyasena and Nelum Perera designed a device that applies\nsound waves to water as it flows through a metal tube. The sound waves cause microplastics in the water to gather in the middle and along the\nsides of the tube. The microplastics can then be separated out by channeling polluted and clean water through different outlets. Testing\nindicated that the system removes even tiny microplastics, including ones as small as 10 microns, or 0.01 mm, wide. This result suggests that\n______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "unlike sound waves, filters have the ability to remove large microplastics from polluted waterways.",
+      "B": "directing water through filtration tubes with multiple outlets reduces microplastic pollution.",
+      "C": "the sound wave treatment system may help solve a problem associated with filtration of microplastics.",
+      "D": "combining filtration with sound waves is likely the most efficient method for removing microplastics from water."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most logically completes the text's discussion of methods for removing microplastics from water. The text establishes that filtration is widely used but presents a problem: it is typically unable to capture very small microplastics. The text then describes a sound wave treatment system that can remove very small microplastics, including those 0.01 mm wide. Because the sound wave system successfully removes the very small microplastics that filtration can't capture, it may help solve the problem associated with filtration— namely, its inability to capture very small microplastics. Choice A is incorrect because the text doesn't compare the ability of filters and sound waves to remove large microplastics. The text states that filtration is often used to remove microplastics (less than 5 mm wide) but is typically unable to capture very small microplastics, implying that it can capture and remove larger ones, but the text doesn't suggest that filters are superior to sound waves for removing large microplastics. Choice B is incorrect. Although the text states that the sound wave system causes microplastic particles in water flowing through a metal tube to gather in different parts of the tube, which allows for clean and polluted water to exit through different outlets, this system is presented as an alternative to filtration. Tubes and outlets aren't explicitly characterized as components of filtration systems. Choice D is incorrect because the text doesn't suggest that combining filtration with sound waves enhances efficiency. The text presents the sound wave system as an alternative approach that addresses a limitation of filtration, not as an approach that should be combined with filtration.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "9f62131c",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Hard",
+    "question": "After fleeing the convent where she'd lived for decades, seventeenth-century French philosopher Gabrielle Suchon began producing treatises\nagainst the unequal status of women in Europe at the time. Regarding the practice of barring women from university study, she argued that it\nviolated their innate freedom as humans because, according to Suchon, freedom is the capacity to think and act according to reason, and reason\ncompels humans to seek education.\nBased on the text, how did Suchon think barring women from university study affected them?",
+    "choices": {
+      "A": "It increased their determination to seek education.",
+      "B": "It reduced their desire to think and act according to reason.",
+      "C": "It limited their ability to behave as their reason compelled them to.",
+      "D": "It encouraged them to write about their thoughts on freedom."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most accurately describes how Gabrielle Suchon thought barring women from university study affected them. According to the text, Suchon argued that barring women from university study \"violated their innate freedom as humans\"because, according to Suchon, in order for humans to be free they need to be able to exercise their reason, and reasonable people will seek out learning. Thus, when women are barred from university study, they cannot act as their reason compels them to. Therefore, based on the text, barring women from university study limited their ability to behave as their reason compelled them to—namely, to seek education. Choice A is incorrect because the text doesn't indicate that Suchon believed barring women from university study increased their determination to seek education. The text doesn't discuss how women in general felt about being barred from university study, only how Suchon felt. Instead, the text presents Suchon's argument that the practice of barring women from university study violated women's freedom and limited their ability to behave according to their reason. Choice B is incorrect because the text doesn't suggest that Suchon believed barring women from university study reduced their desire to think and act according to reason. The text doesn't address women's feelings in general but rather the consequences of barring women from university study—namely that they would be less able to think and act as compelled by their reason. Choice D is incorrect. Although Suchon herself wrote about freedom and women's unequal status, the text doesn't indicate that Suchon believed barring women from university study encouraged them to write about freedom. Rather, it indicates that Suchon thought that barring women from education limited their ability to behave according to their reason.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "1523e7d2",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Easy",
+    "question": "Archaeologists have traditionally thought that many cities in ancient Mesopotamia, including Uruk and Ur, lay on the extremely dry banks of the\nTigris and Euphrates rivers. Jennifer Pournelle and her team found evidence that the land these ancient cities sat on consisted of marshy\nwetlands. This finding suggests that ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "the land many ancient Mesopotamian cities sat on wasn't as dry as previously believed.",
+      "B": "people in Ur engaged in trade with people from many parts of ancient Mesopotamia.",
+      "C": "far fewer fish species are found in rivers today than in ancient times.",
+      "D": "Uruk was founded at an earlier time than Ur was."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most logically completes the text's discussion of the land that ancient Mesopotamian cities sat on. The text indicates that archaeologists \"traditionally thought\" the cities of ancient Mesopotamia \"lay on the extremely dry banks of the Tigris and Euphrates rivers.\" However, the text states that evidence gathered by Jennifer Pournelle and her team suggests that the cities sat on \"marshy wetlands\" instead of dry land. Therefore, the team's finding suggests that the land many ancient Mesopotamian cities sat on wasn't as dry as previously believed. Choice B is incorrect because the text doesn't mention trade among ancient Mesopotamian people or cities. It therefore wouldn't be logical to conclude from the team's findings that people from Ur engaged in trade with people from many parts of ancient Mesopotamia. Choice C is incorrect because fish aren't mentioned in the text. It therefore wouldn't be logical to conclude that the team's finding suggests that fewer fish species are found in rivers today than in ancient times. Choice D is incorrect because the text doesn't address when the ancient Mesopotamian cities of Uruk and Ur were founded. It therefore wouldn't be logical to conclude that the researchers' finding suggests that Uruk was founded at an earlier time than Ur was.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "0444d7f0",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Medium",
+    "question": "Early humans living near the Shinfa-Metema 1 site in present-day Ethiopia faced challenging conditions. The area regularly experienced severe\naridity, and the Toba supervolcano eruption nearly 74,000 years ago created an even harsher environment. Some believe these conditions forced\nhumans to relocate, but paleontologist John Kappelman and his team analyzed chipped stones and fossilized animal remains from the site that\nshowed humans were living there after the eruption. Also, the climate at this time caused shallower rivers, which Kappelman hypothesizes would\nhave made catching fish easier. The fossil record indeed shows a decline in the ratio of terrestrial mammals to fish in humans' diets in this\nperiod, suggesting that ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "rather than relocating, the humans living at the Shinfa-Metema 1 site likely increased in number.",
+      "B": "the extreme dryness at this time forced early humans living near the Shinfa-Metema 1 site to move to different locations.",
+      "C": "terrestrial mammals fed at rivers around the Shinfa-Metema 1 site more frequently following the Toba eruption than they had before the eruption.",
+      "D": "early humans living around the Shinfa-Metema 1 site adapted to environmental challenges by changing the way they acquired food."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most logically completes the text's discussion of early human habitation at the Shinfa-Metema 1 site. The text indicates that the eruption of a supervolcano nearly 74,000 years ago made the environment at the Shinfa-Metema 1 site significantly harsher. The text also indicates that although some researchers \"believe these conditions forced humans to relocate,\" analysis by paleontologist John Kappelman and his team showed that human habitation at the site continued after the eruption. The text then states that the \"fossil record indeed shows a decline in the ratio of terrestrial mammals to fish in humans' diets in this period,\" indicating a shift in diet toward greater fish consumption consistent with Kappelman and team's hypothesis. Taken together, the information in the text suggests that early humans living around the Shinfa-Metema 1 site adapted to environmental challenges by changing the way they acquired food. Choice A is incorrect. Although the text indicates that evidence from Kappelman and his team shows that \"humans were living\" at Shinfa- Metema 1 \"after the eruption,\" there is nothing to suggest that the population was substantially larger after the eruption than it was before. In fact, given that conditions after the eruption of Toba were \"even harsher,\" there's some suggestion that populations would be constrained by the harshness of the local environment. Choice B is incorrect. Although the text indicates that \"the Toba supervolcano eruption nearly 74,000 years ago\" made conditions at Shinfa-Metema 1 harsher and that some researchers \"believe these conditions forced humans to relocate,\" the text then makes clear that evidence from Kappelman and his team shows that \"humans were living there after the eruption.\" It therefore wouldn't be logical to conclude from the information in the fossil record that humans were forced to move away from the site. Choice C is incorrect. The text doesn't mention feeding habits of terrestrial mammals or how they might have changed after the eruption of Toba. It therefore wouldn't be logical to conclude that the fossil record suggests that terrestrial mammals fed at rivers around the site more frequently after the Toba eruption than before the eruption.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "e07d13c9",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Nicholas Baumard and colleagues have outlined a method for analyzing popular cultural artifacts (literature, paintings, sculptures, etc.) for their\npsychological content (sadness, joy, love, etc.) in the hope of revealing psychological trends in a population over time. They reason that recent\nsuccesses in training algorithms to identify features of digitized texts and images in a humanlike manner suggest that an algorithm could\nlikewise be trained specifically to identify psychological features. This tool might therefore allow historians to discern relationships between\npsychological shifts in a population and concurrent historical events. But the team cautions that, necessarily, such an algorithm could only be\nverified to reflect how contemporary people think and therefore ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "should be used prudently because it might not reflect aspects of the psychology of past populations.",
+      "B": "should be preserved after training to represent a snapshot of the population at a certain time.",
+      "C": "should not be used to make judgments about more than one artifact at a time.",
+      "D": "should not be used in conjunction with traditional historical research practices."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most logically completes the text's discussion of the method outlined by Baumard and colleagues. The method involves \"analyzing popular cultural artifacts (literature, paintings, sculptures, etc.) for their psychological content (sadness, joy, love, etc.)\" with the goal of discerning \"relationships between psychological shifts in a population and concurrent historical events.\" In the method the team has outlined, the analysis would be performed by an algorithm \"trained specifically to identify psychological features.\" This algorithm would be trained using contemporary human subjects and could be verified to reflect their thought, but not the thought of past populations, which cannot be retrieved. And given that the algorithm is designed to evaluate shifts in a population's psychology in relation to historical events, there is a reasonable concern that contemporary people might differ psychologically in some ways from people during earlier historical periods. Therefore, it would be logical for the team to caution that such an algorithm should be used prudently because it might not reflect aspects of the psychology of past populations. Choice B is incorrect. Although the information in the text about studying trends in the historical record may seem logically consistent with the idea that algorithms reflective of contemporary psychology should be preserved, the text's framing focuses on what \"the team cautions\" about the proposed algorithm, not on a recommendation that the team is making to preserve the algorithm in the future. Choice C is incorrect. Although the text mentions several types of artifacts, it does not address analyzing artifacts singularly or simultaneously. It therefore would be illogical to infer that the team cautions that the algorithm should not be used to make judgments about more than one artifact at a time. Choice D is incorrect because the text does not distinguish between traditional and nontraditional research practices. The text mentions research that would span historical periods, but it only discusses the nontraditional research method that the team proposes.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "7e744dab",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Medium",
+    "question": "Lin-Manuel Miranda's 2015 hip-hop musical Hamiltondepicts historical political figure Alexander Hamilton as a self-made man who, through\nsheer determination, transcends his humble origins to become a key participant in the founding of the United States. This depiction of Hamilton\nestablishes him as a compelling and well-defined protagonist but obscures other facets of the historical person's views, namely his elitism and\nmistrust of the democratic politics of some of his contemporaries. In effect, the musical's portrayal of Hamilton fails to convey the ideological\ncomplexity that a more nuanced portrayal might have suggested.\nThe text most strongly suggests that particular aspects of Hamilton's political beliefs may have been omitted from the musical in part to achieve\nwhich effect?",
+    "choices": {
+      "A": "To suggest why certain contributions by Hamilton to US history have been overlooked",
+      "B": "To challenge the prevailing historical consensus about Hamilton",
+      "C": "To encourage modern audiences to emulate Hamilton's politics",
+      "D": "To create an unambiguous thematic presentation of Hamilton's life"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most accurately conveys the effect of omitting certain aspects of Alexander Hamilton's political beliefs from the musical. The text indicates that the musical depicts Hamilton as a \"compelling and well-defined protagonist,\"but other aspects of Hamilton's life—such as his elitism and how he mistrusted others'democratic politics—were obscured, or left out. The text goes on to say that the musical's portrayal of Hamilton doesn't convey his ideological complexity. The fact that obscuring Hamilton's elitism and mistrust of democratic politics results in a \"well-defined protagonist\"who lacks complexity suggests that these aspects were omitted to create an unambiguous thematic presentation of Hamilton's life—one that presents him as simply a self-made success story rather than as the more complicated figure he really was. Choice A is incorrect. Although the text points out that some important information about Hamilton's views has been left out of the musical, the text doesn't address whether Hamilton's contributions to US history have been overlooked more generally or suggest that the omissions from the musical were made in an attempt to highlight such an oversight. Choice B is incorrect because the text doesn't mention any prevailing historical consensus about Hamilton. Instead, the text indicates that the musical omitted certain aspects of Hamilton's views, not that it challenged established views about him. Choice C is incorrect. The text doesn't suggest that the musical's omissions were intended to encourage audiences to emulate Hamilton's politics. Rather, the text indicates that the omissions created a \"compelling\"protagonist, but it doesn't suggest the purpose was to promote Hamilton's political views, which the text says were partly omitted from the musical.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "c418bfbc",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Medium",
+    "question": "Time-based media artworks feature video, slides, audio, or computer technologies. To experience a time-based media artwork, viewers watch or\nlisten to the piece as it plays over a period of time, usually in a museum setting. When designing such works, artists carefully select which\nequipment and materials to use to display them. But artists'choices can create a challenge for museums. Works may make use of technologies\nthat become outdated, such as slide projectors and old television monitors. Such technologies can be difficult to maintain and replacements\naren't always available. If these technologies break, therefore, ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "replacing the works with newer works that use more up-to-date technologies may be too expensive for many museum budgets.",
+      "B": "museum policies about how to dispose of the works may need to be updated.",
+      "C": "continuing to exhibit the works may require adapting artists'original visions for how their works are displayed.",
+      "D": "modern viewers may experience the works over longer periods of time than the works'first viewers did."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most logically completes the text's discussion of displaying time-based media artworks. The text explains that artists who make time-based media artworks carefully choose specific equipment and materials to display those works. The text then addresses a challenge this can create: the original technologies age and can become outdated, meaning it may be hard to keep them working or to replace them. It follows, then, that if the technologies in time-based media artworks break and museums want to continue to exhibit the works, the artists'original visions may need to be adapted to make use of different types of equipment and materials. Choice A is incorrect because the text focuses on the difficulty of maintaining or replacing outdated and broken technologies used in artworks museums already have, not on the cost of bringing in new works; the text makes no mention of budgets. Further, there's no reason to assume museums would want to replace a time-based media artwork that uses outdated or broken equipment with another work that requires technology. Choice B is incorrect because the text discusses the challenge of displaying artworks that involve carefully chosen technologies, focusing on the difficulty of keeping outdated technologies working or replacing them—suggesting that museums want to try to keep displaying them. Nothing in the text suggests that museums would want to discard these works when the technologies break; there's no mention of disposal. Choice D is incorrect because the text doesn't address the duration of viewers'experiences with time-based media artworks either now or in the past. The text focuses on the equipment used to display the works, not on how long viewers watch or listen to them.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "b862fb7d",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Medium",
+    "question": "Habitat navigation is a skill that helps animals reach food or safety. To test how navigation works in fish, Shachar Givon and colleagues taught\ngoldfish to drive a vehicle—a motorized fish tank with wheels—on land. The vehicle was programmed to move in the same direction that the fish\nswam in within the tank. In the experiment, the fish were tasked with driving their tank to a pink board. They received a treat when they\nsucceeded, and they often did. Because the fish could move their tank to the board, Givon concludes that their navigational skills aren't specific\nto an aquatic environment.\nWhich choice best states the main idea of the text?",
+    "choices": {
+      "A": "Researchers can train animals to complete many different tasks when they offer the animals treats.",
+      "B": "Fish can navigate only within their natural aquatic environment in order to find food and safety.",
+      "C": "Research shows that although they live in the water, fish can navigate on land with a little mechanical help.",
+      "D": "An animal's navigational skills directly depend on that animal's particular environment."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most accurately states the main idea of the text. The text describes an experiment by Shachar Givon and colleagues in which goldfish were taught to drive a motorized fish tank on land to reach a target. According to the text, the goldfish were often successful at navigating. The text then states that because the goldfish could move the tank toward the target, \"Givon [concluded] that their navigational skills aren't specific to an aquatic environment\"; in other words, the experiment showed that the goldfish were able to demonstrate navigational skills on land as well as in the water. Thus, the main idea of the text is that research shows fish can navigate on land with mechanical assistance (e.g., from the motorized tank), even though they naturally live in water. Choice A is incorrect. Although the text mentions that the goldfish received treats when they succeeded in moving the tank to the target, the text focuses on the finding that goldfish can navigate outside of their natural aquatic environment, not on the idea that researchers can train animals to complete many different tasks using treats. The text doesn't mention any animals besides fish, and only the navigational task is discussed. Choice B is incorrect because it directly contradicts the text. Givon specifically concludes that the goldfish's \"navigational skills aren't specific to an aquatic environment,\"indicating that the fish can navigate outside their natural aquatic environment as well as within it. Choice D is incorrect because the text suggests the opposite: Givon's experiment demonstrated that the navigational skills of goldfish are not dependent on a particular environment. In the experiment, the goldfish successfully demonstrated navigational skills on land using a vehicle even though this environment differed from their usual aquatic habitat.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "eee51dfe",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "Ningyo joruri is a form of theater that was popular in eighteenth-century Japan and that unites puppetry with playing of the shamisen, a stringed\nmusical instrument. The popularity of ningyo joruri was due to a puppetry method called sannin zukai, in which three puppeteers operated a\nsingle puppet that was large, detailed, and capable of extensive movement and nuanced emotional expression. Over the ensuing centuries,\naudience interest in ningyo joruri began to decline and sannin zukai became prohibitively expensive to mount, so that sannin zukai puppeteers\ncould no longer make the profession a full-time career. Eventually, ningyo joruri productions resorted to cheaper forms of puppetry, such as\nkuruma ningyo, which involves only one puppeteer.\nWhich statement, if true, would most strongly support the claim in the underlined sentence?",
+    "choices": {
+      "A": "The costs of building sannin zukai puppets were very high until the advent of machine-based production methods in the nineteenth century made them comparable to the costs of building kuruma ningyo puppets.",
+      "B": "The few remaining theatrical companies with sannin zukai performers in the present day are mostly amateur troupes, in which members have other forms of employment that serve as their primary source of income.",
+      "C": "The kuruma ningyo puppeteering method is not easy: it requires fewer puppeteers to manipulate puppets that are as large as those used in sannin zukai, but each puppeteer's work is more complex.",
+      "D": "In 1872, Japanese puppeteer Nishikawa Koryu developed a technique called kuruma ningyo, or cart puppetry, in which puppets have wooden pegs on their feet that the puppeteer can manipulate by moving his own feet."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it presents a statement that, if true, would most strongly support the underlined claim about sannin zukai. The text explains that ningyo joruri, which uses sannin zukai puppetry where three puppeteers operate each puppet, was popular in the eighteenth century. The text then states that ningyo joruri declined in popularity and sannin zukai became too expensive for people to support themselves financially from puppetry alone. This led to ningyo joruri productions using the less expensive kuruma ningyo puppetry in which each puppet has one operator. If the few remaining theatrical companies with sannin zukai performers are mostly amateur troupes whose members have other primary sources of income, that would suggest a waning interest in ningyo joruri and the need for performers to have another source of income to sustain themselves. Choice A is incorrect. The underlined portion of text is about the decline of interest in ningyo joruri and how the expense of the sannin zukai puppetry method made it impossible to earn enough money as a full-time puppeteer. Finding that machine-based production methods made the costs of building sannin zukai puppets comparable to kuruma ningyo puppets would actually weaken, not support, the claim that sannin zukai is prohibitively expensive. Choice C is incorrect. The underlined portion of text is about the decline of interest in ningyo joruri and how the expense of the sannin zukai puppetry method made it impossible to earn enough money as a full-time puppeteer, whereas this statement addresses the complexity of the kuruma ningyo method, not whether sannin zukai lost audience interest, became too expensive, or was unable to sustain full- time puppeteers. Choice D is incorrect. The underlined portion of text is about the decline of interest in ningyo joruri and how the expense of the sannin zukai puppetry method made it impossible to earn enough money as a full-time puppeteer, whereas this choice provides historical background about the development of kuruma ningyo, a different type of puppetry.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "30aa6ed7",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Commedia dell'arte was a type of theater that emerged in Italy in the 1500s. It became popular throughout Western Europe. In commedia\ndell'arte, actors didn't have a script. Instead, they created their dialogue and actions onstage in the moment. Actors in these plays also usually\nwore stylized masks. In a research paper, a student argues that doing so affected how the actors portrayed their characters.\nWhich quotation from a historian would most directly support the student's argument?",
+    "choices": {
+      "A": "\"After almost vanishing in the 1800s, commedia dell'arte once again became popular in Italy and Great Britain for a brief period in the 1960s and 1970s.\"",
+      "B": "\"The use of masks in commedia dell'arte can be traced directly to the theater of ancient Rome.\"",
+      "C": "\"Masks are also worn in the traditional theater of China, India, and Maya communities in Mexico and Central America.\"",
+      "D": "\"Since their faces were hidden by masks, actors in commedia dell'arte used hand gestures and other movements of their bodies to display emotions.\""
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it provides a quotation that would most directly support the student's argument that the use of stylized masks in commedia dell'arte affected how actors portrayed their characters. The text states that actors in commedia dell'arte typically wore stylized masks. The quotation establishes a causal relationship between wearing masks and performance technique: because actors'faces were hidden by masks, they couldn't rely on facial expressions to portray their characters'emotions. Instead, they had to use other means—hand gestures and body movements—to display emotions. By explaining how masks required commedia dell'arte actors to adapt their performance method, the quotation would directly illustrate how the use of masks affected the way actors portrayed their characters. Choice A is incorrect because this quotation doesn't address the use of masks in commedia dell'arte at all, much less how masks affected the actors'performances. Rather, it discusses the history of commedia dell'arte's popularity over time, describing its near disappearance in the 1800s and its revival in the 1960s and 1970s. Choice B is incorrect because this quotation traces the historical origins of mask use in commedia dell'arte to ancient Roman theater but doesn't indicate how wearing masks affected actors'portrayal of their characters. The origin of the practice of theatrical mask wearing isn't relevant to how masks influenced actors'performances. Choice C is incorrect because this quotation describes the use of masks in theatrical traditions around the world but doesn't address commedia dell'arte specifically, nor does it illustrate how wearing masks within that tradition affected how the actors portrayed their characters.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "68905c1f",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Researchers investigated how enjoyment of a story is affected when it has been spoiled (when the reader has foreknowledge of an important\nplot development). As part of the study, participants rated their enjoyment of one story that was spoiled before they read it and one story that\nwas unspoiled. For each story, participants who had been given a spoiler reported greater enjoyment than did those who hadn't received a\nspoiler. But the degree of this difference varied across the stories, as is best illustrated by the enjoyment ratings for ______\nWhich choice most effectively uses data from the graph to complete the statement?",
+    "choices": {
+      "A": "\"Blitzed\" and \"A Chess Problem.\"",
+      "B": "\"The Calm\" and \"Plumbing.\"",
+      "C": "\"Owl Creek Bridge\" and \"A Chess Problem.\"",
+      "D": "\"Blitzed\" and \"Plumbing.\""
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most effectively uses data from the graph to complete the statement that the degree to which spoilers increased enjoyment varied across stories. In the graph, \"A Chess Problem\" shows a relatively large difference between spoiled and unspoiled enjoyment ratings, with the spoiled rating at approximately 7 and the unspoiled rating at approximately 6, a difference of about 1 point. In contrast, \"Owl Creek Bridge\" shows a difference that is close to zero, with spoiled and unspoiled ratings both at approximately 5. This contrast between the two stories' ratings illustrates the variation in the degree of the spoiler effect on enjoyment ratings described in the text. Choice A is incorrect because it does not effectively use data from the graph to complete the text's statement about variation in the degree to which spoilers increased readers' enjoyment of stories. In the graph, both \"Blitzed\" and \"A Chess Problem\" show relatively large differences between spoiled and unspoiled ratings (each close to a 1-point difference). Because the differences are comparable in size, these two stories' ratings do not clearly illustrate variation in the magnitude of the spoiler effect across stories. Choice B is incorrect because it does not effectively use data from the graph to complete the text's statement about variation in the degree to which spoilers increased readers' enjoyment of stories. In the graph, \"The Calm\" and \"Plumbing\" show differences between spoiled and unspoiled ratings that are relatively similar (each a little under 1 point); these two stories' ratings therefore do not clearly illustrate variation in the magnitude of the spoiler effect across stories. Choice D is incorrect because it does not effectively use data from the graph to complete the text's statement about variation in the degree to which spoilers increased readers' enjoyment of stories. In the graph, both \"Blitzed\" and \"Plumbing\" show relatively large differences between spoiled and unspoiled ratings (each close to a 1-point difference). Because the differences are comparable in size, these two stories' ratings do not clearly illustrate variation in the magnitude of the spoiler effect across stories.",
+    "hasGraph": true,
+    "graphTitle": "Average enjoyment rating | (1= lowest; | 10= highest) | Dark | Brown | Dog\""
+  },
+  {
+    "id": "7d05a925",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Known as the \"mother of modern weaving,\"Dorothy Liebes was an influential designer and textile weaver of the mid-twentieth century. Some\npeople have claimed that Liebes's use of bold colors, textured fabrics, and metallic threads resulted in some of the most influential designs of\nthe time.\nWhich quotation from a biography of Liebes would best illustrate the underlined claim?",
+    "choices": {
+      "A": "\"Liebes started her career by making handwoven textiles. She later partnered with a cloth manufacturer and used power looms to adapt her handwoven styles for mass production at lower costs.\"",
+      "B": "\"After working as an art teacher for many years, Liebes opened a design studio in California. The studio was so successful that she eventually opened a second studio in New York.\"",
+      "C": "\"In addition to selling her fabrics, Liebes worked on many textile collaborations with architects, fashion designers, and film producers.\"",
+      "D": "\"Liebes was known for unexpected color and fabric combinations that resulted in designs so striking and sought-after that they became known as the 'Liebes Look.'\""
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most effectively presents a quotation that illustrates the claim that Liebes's use of bold colors, textured fabrics, and metallic threads resulted in some of the most influential designs of the time. The text introduces Liebes as \"an influential designer\" in the mid-twentieth century. The text then explains that Liebes used \"bold colors, textured fabrics, and metallic threads\"to create \"some of the most influential designs\"of that period. This quotation indicates that Liebes was known to use colors and fabrics in \"unexpected\"ways to create \"sought-after\"designs that formed an identifiable style referred to as \"the 'Liebes Look.'\"This quotation therefore illustrates both Liebes's design approach and its influential results as described in the underlined portion of text. Choice A is incorrect because instead of focusing on her artistic approach and influence, this quotation describes Liebes's production methods, including her transition from handwoven textiles to mass production using power looms. Although being able to reach a wider audience at lower costs could suggest influence, this quotation doesn't address the idea that her designs were some of the most influential of the time. Choice B is incorrect because this quotation describes Liebes's career path—from working as an art teacher to opening studios—but doesn't address her use of bold colors, textured fabrics, or metallic threads. Although this quotation does suggest that Liebes was successful professionally, which could suggest influence, opening design studios in California and New York doesn't directly illustrate that her designs were influential. Choice C is incorrect because instead of illustrating the specific design elements Liebes used or the influence of her designs, this quotation indicates that she collaborated professionally with architects, fashion designers, and film producers. This fact could suggest influence but doesn't indicate it directly.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "f0602c99",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "(sick employees not working) and presenteeism (sick workers working less productively due to illness). Pereira's team enrolled groups of\nAustralian workers in two programs: one that gave employees exercise training (EET) and one that enrolled employees in health promotion\nseminars (EHP). They then calculated the productivity loss of those groups at 12 weeks and 12 months after the programs began (based on the\n28 days preceding each point). They concluded that exercise training was more effective at restraining productivity loss than health promotion\nseminars were, though this result took time to become apparent.\nWhich choice best describes data from the table that most effectively strengthen Pereira and colleagues' conclusion?",
+    "choices": {
+      "A": "Productivity loss was largely due to absenteeism for the EHP group at 12 months after the program began, while productivity loss was largely due to presenteeism for the EET group at 12 months after the program began.",
+      "B": "Productivity loss was consistently higher for the EHP group than for the EET group over the twelve months that it was measured, though the size of the difference between the two decreased over that time.",
+      "C": "Productivity loss for the EET group barely decreased between 12 weeks and 12 months after the program began, while productivity loss for the EHP group significantly increased during the same time period.",
+      "D": "Productivity loss was fairly similar for the EET and EHP groups 12 weeks after each program began, but at 12 months afterward it had significantly increased for the EHP group and significantly decreased for the EET group."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it accurately describes data from the table that strengthen both parts of Pereira and colleagues' conclusion. At 12 weeks, the two groups had similar productivity loss (268 and 282 Australian dollars), meaning there was no clear sign yet that one program was working better than the other. This supports the part of the conclusion stating that the results \"took time to become apparent.\" But at 12 months, productivity loss had significantly decreased for the EET group (to 171 Australian dollars) and significantly increased for the EHP group (to 436). This pattern supports the other part of the conclusion: that EET was more effective at restraining productivity loss than EHP was. Choice A is incorrect because the table provides data on total productivity loss for each group but does not provide any information about what proportion of productivity loss was due to absenteeism versus presenteeism. Choice B is incorrect because the table shows that the difference between the two groups actually increased over time, not decreased: at 12 weeks, the productivity loss was 268 Australian dollars for the EET group and 282 Australian dollars for the EHP group; at 12 months, the gap between the two groups had widened (171 versus 436 Australian dollars). Choice C is incorrect because according to the table, productivity loss for the EET group decreased from 268 to 171 Australian dollars, a reduction of 97 Australian dollars, which is not accurately characterized by the phrase \"barely decreased.\"",
+    "hasGraph": true,
+    "graphTitle": "Average Monetized Productivity Loss at | Two Points After Programs Began, in | Australian Dollars | Type of training 12 weeks 12 months | EET 268 171 | EHP 282 436"
+  },
+  {
+    "id": "84b6fb49",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Wenhao Xu and colleagues demonstrated that applying a low direct current electrical field to graphite (a conductor) and an acrylamide (AAm) gel\ncan increase how strongly materials adhere to each other. At some voltages, adhesion strength—as measured in kilopascals (kPa) of stress\nneeded to pull the materials apart—was high (more than 30 kPa). But the mere application of a direct current electrical field with positive voltage\nis not sufficient to cause increased adhesion, as evidenced by the fact that ______\nWhich choice most effectively uses data from the graph to complete the statement?",
+    "choices": {
+      "A": "at 1 V , mean adhesion strength was approximately equal to adhesion strength at 0 V .",
+      "B": "at 2 V , mean adhesion strength was lower than it was at both 1 V and 3 V .",
+      "C": "at 0 V , mean adhesion strength was equal to 0 kPa.",
+      "D": "at 3 V , mean adhesion strength reached its highest observed level at approximately 30 kPa."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most effectively uses data from the graph to complete the statement about why merely applying a direct current electrical field with positive voltage isn't sufficient to cause increased adhesion. The graph shows the mean adhesion strength of graphite and acrylamide gel at voltages of 0, 1, 2, and 3. The graph indicates that at 0 V (no electrical field applied), mean adhesion strength was approximately 8 kPa, and at 1 V (electrical field applied), mean adhesion strength was also approximately 8 kPa. Because applying 1 V didn't increase adhesion strength compared to 0 V , the data demonstrate that merely applying direct current electrical field with positive voltage isn't sufficient to cause increased adhesion. Choice B is incorrect because the graph shows that at 2 V , mean adhesion strength was approximately 15 kPa, which is higher, not lower, than the approximately 8 kPa mean adhesion strength at 1 V . Choice C is incorrect because the graph shows that at 0 V , mean adhesion strength was approximately 8 kPa, not 0 kPa. Moreover, a voltage of 0 means that no direct current electrical field was applied. Therefore, a voltage of 0 can't show why merely applying a direct current electrical field with positive voltage isn't sufficient to cause increased adhesion. Choice D is incorrect because the graph shows that at 3 V , mean adhesion strength reached approximately 40 kPa, not approximately 30 kPa. Moreover, even if a mean adhesion strength of 30 kPa at 3 V were accurate, it wouldn't show why merely applying a direct current electrical field with positive voltage isn't sufficient to cause increased adhesion. Because mean adhesion strength is higher at 3 V than at 0 V (no electrical field applied), this data point simply shows that a positive voltage causes increased adhesion—it doesn't suggest there are other conditions that must be satisfied for increased adhesion to occur.",
+    "hasGraph": true,
+    "graphTitle": "Adhesion strength (kPa) | Mean Adhesion Strength of | Graphite and Acrylamide Gel, | at Varying Voltages | Voltage (V) | graphite–AAm pair"
+  },
+  {
+    "id": "5e9848bb",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Carcinization, or the evolution of a crablike body form, has taken place in crustaceans many times over the last 250 million years. Decarcinization\nhas occurred several times as well, even though it involves the loss of traits such as sideways walking that seem to have helped carcinized\ngroups persist in a variety of ecosystems. In a 2021 paper, Joanna Wolfe and team note that many decarcinized groups are extinct and have very\nfew living relatives—signs that decarcinization might be an \"evolutionary dead-end.\"But the team also discusses frog crabs, a living decarcinized\ngroup with traits suited to dwelling in sediment; fossils show that the group had decarcinized members as far back as the Early Cretaceous. This\nexample suggests that ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "despite having many living relatives, some decarcinized groups did not benefit from decarcinization.",
+      "B": "a crablike body form may not be optimal in all cases, with ecological conditions sometimes favoring the persistence of decarcinization.",
+      "C": "sideways walking may have been less important to the survival of frog crabs than a protected abdomen and other traits associated with carcinization.",
+      "D": "the evolutionary benefits of a crablike body form are less certain than many studies of carcinization had previously implied."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most logically completes the text's discussion of decarcinization in crustaceans. The text indicates that many decarcinized groups are extinct and have few living relatives, suggesting that decarcinization could be an \"evolutionary dead-end\"and that species with a crablike (carcinized) form are better suited for survival. However, the text presents frog crabs as an exception: they are a living decarcinized group with an evolutionary history stretching \"as far back as the Early Cretaceous.\"And even though decarcinization generally leads to the loss of traits that help carcinized species survive within certain ecosystems, frog crabs are described as having traits suited to dwelling in sediment. This detail suggests that ecological conditions influenced the persistence of frog crabs'decarcinized physical features and implies that a crablike body form would not have been ideally suited for the ecological conditions that frog crabs inhabit. Taken together, the details in the text therefore suggest that despite the evolutionary prevalence of carcinized forms, a crablike body form is not optimal for all species and that certain ecological conditions may favor the persistence of decarcinized forms. Choice A is incorrect because it contradicts the text, which states that many decarcinized groups have very few living relatives. Additionally, frog crabs represent an example of a group that did benefit from decarcinization, as their decarcinized traits are implied to be well suited to their habitat. Choice C is incorrect because the text doesn't indicate that sideways walking or protected abdomens are traits of frog crabs, nor does it discuss which carcinized traits are most essential to frog crabs'survival. The text mentions that frog crabs have traits suited to dwelling in sediment, but these are implied to be decarcinized traits, not traits associated with carcinization. Choice D is incorrect because the text doesn't discuss or challenge previous studies of carcinization. Additionally, although the example of frog crabs challenges the view that decarcinization is an \"evolutionary dead-end\"with few survival benefits, this example doesn't necessarily imply that crablike or carcinized forms have less evolutionary value than previous research has suggested.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "e3ebf992",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Dermatological researchers and geneticists make regular use of representative cross-sections of hair fibers, but such a cross-section can be\nobtained only if the strand can be cut perpendicular to its length without distorting the cross-sectional shape, which necessitates embedding the\nhair in a stabilizing medium, often resin, before sectioning it. Resin is effective but slow due to its long curing time, which led Tina Lasisi and\ncolleagues to try sheets of low-melt-point plastic as a stabilizer. They found that these sheets match resin's utility as a stabilizer while allowing\nfor near-instantaneous embedding of hair, thereby demonstrating that using low-melt-point plastic sheeting rather than resin can enhance ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "an embedded hair's cross-sectional shape without reducing the researchers' likelihood of obtaining perpendicular cuts.",
+      "B": "the efficiency of preparatory steps before sectioning a hair without compromising the hair's cross-sectional shape.",
+      "C": "the rate at which hairs can be embedded before sectioning because no stabilizing agent is used.",
+      "D": "the researchers' likelihood of obtaining perpendicular cuts while simplifying the process of preparing a hair for sectioning."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most logically completes the text's discussion of methods for stabilizing hair fibers before cross- sectioning. The text states that before cross-sectioning, a hair must be embedded \"in a stabilizing medium, often resin,\" which allows the embedded hair to be cut \"without distorting the cross-sectional shape.\" This implies that resin preserves the embedded hair's cross-sectional shape. According to the text, Lasisi and colleagues found low-melt-point plastic sheets to \"match resin's utility as a stabilizer,\" which means they also preserve the hair's cross-sectional shape. Furthermore, the team found that the plastic sheets allow \"for near-instantaneous embedding of hair,\" while resin is said to be \"slow due to its long curing time.\" This means that as compared to resin, the plastic sheets speed up (or enhance) the process of preparing a hair for sectioning. Therefore, the text indicates that using the plastic sheets rather than resin enhances the efficiency of preparatory steps without compromising the hair's cross-sectional shape. Choice A is incorrect. The text indicates that resin and low-melt-point plastic sheets perform equally well as stabilizers, so it's true that using plastic sheets rather than resin won't reduce the likelihood of obtaining perpendicular cuts. However, it's inaccurate to claim that plastic sheets would enhance hair's cross-sectional shape; nothing in the text supports this idea. Choice C is incorrect because it contradicts the text's assertion that hair must be embedded \"in a stabilizing medium\" before cross-sectioning. The text doesn't discuss embedding hair without a stabilizing medium (or agent). Choice D is incorrect because the text doesn't suggest that using low-melt-point plastic sheets rather than resin can enhance the likelihood of obtaining perpendicular cuts. Rather, the text indicates that hair must be embedded in \"a stabilizing medium, often resin\" before it can be \"cut perpendicular to its length without distorting the cross-sectional shape.\" And because the text states that the plastic sheets \"match resin's utility as a stabilizer,\" plastic sheets and resin are equally likely to allow for perpendicular cuts.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "61bab757",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Lichens lack root systems, so they must absorb water directly from the air, dew, and even tree bark and retain it in their bodies. A team of\nscientists recently used computer simulations to evaluate the importance of water stored in tree bark (bark water) for lichens in the\nMediterranean region. In the control simulation, lichens had access to all water sources; in the experimental simulation, lichens had access to all\nsources except bark water. Compared to the control, the experimental simulation predicted a decrease in the lichens' overall biomass production\nof 21%. The experimental simulation (but not the control simulation) also predicted a decrease in the survival of certain species of lichen during\nthe summer due to evaporative water loss, suggesting that ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "although lichens can absorb water from multiple sources, most of the water they absorb is bark water.",
+      "B": "only some specialized lichen species are able to absorb bark water during long periods of high evaporation.",
+      "C": "bark water absorption reduces biomass production in lichens but makes them more resistant to seasonal changes in conditions.",
+      "D": "access to bark water may help offset the effects of seasonal water loss for some lichen species."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most logically completes the text's discussion of the importance of bark water for lichens. The text establishes that lichens in the control simulation had access to all water sources, whereas lichens in the experimental simulation had access to all water sources except bark water. The text then states that the experimental simulation predicted that certain species of lichens would experience decreased survival during summer due to evaporative water loss. In contrast, the control simulation, which provided access to bark water, did not predict decreased survival for these lichen species. Taken together, these findings suggest that access to bark water helped these lichen species survive during summer despite the effects of evaporative water loss. In other words, access to bark water may help offset the effects of seasonal (summer) water loss for some lichen species. Choice A is incorrect. Although the text identifies multiple sources of water for lichens, it doesn't provide information about the proportions or amounts of absorbed water that come from each source. The text therefore doesn't support the inference that most of the water lichens absorb is bark water. Choice B is incorrect because the text doesn't suggest that only specialized lichen species can absorb bark water. The text indicates that within the control simulation, in which lichens had access to bark water, no species were found to experience a decrease in survival in the summer, whereas in the experimental simulation (in which bark water was excluded) certain species were predicted to experience a decrease in survival in the summer. While these findings suggest that these lichen species benefit from absorbing bark water during dry seasons, they don't suggest that only some specialized species can absorb bark water. Choice C is incorrect because it reverses the relationship described in the text. The text indicates that the experimental simulation (in which bark water was excluded) predicted that some lichen species would experience decreased biomass production, meaning that access to bark water is associated with higher biomass production.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "32b96942",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "The following text is from a translation of María Dueñas's 2009 novel The Time in Between. The narrator has just rented an apartment and is\nentering it for the first time.\nOver the years there have been many times when my destiny has delivered me unexpected moments, unforeseen twists and turns\nthat I've had to handle on the fly as they appeared. Occasionally I was ready for them; very often I wasn't. Never, however, was I so\naware of entering a new stage as I was that afternoon in October when I finally dared to cross the threshold and my steps\nsounded hollowly in the unfurnished apartment. Behind me was a complicated past, and in front of me, like an omen, I could see a\nspace opening out, a great empty space that time would take care of filling up.\n©2009 by María Dueñas. Translation ©2011 by Daniel Hahn.\nWhich choice best states the main idea of the text?",
+    "choices": {
+      "A": "The narrator feels optimistic about the future success of a new business.",
+      "B": "The narrator has always had a plan for how to handle big moments in her life.",
+      "C": "The narrator recognizes that a particular moment marks a major shift in her life.",
+      "D": "The narrator wants to express her gratitude for the people who have helped her."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most accurately states the main idea of the text. The narrator reflects on having experienced many \"unexpected moments\"and \"unforeseen twists and turns\"throughout her life. However, the narrator emphasizes that she was never \"so aware of entering a new stage\"as when she crossed the threshold into her new apartment. The narrator describes leaving behind a complicated past and seeing the empty space of her new apartment \"that time would take care of filling up.\"This portrayal of leaving the past behind and facing an open future reinforces the narrator's recognition that this particular moment—entering the new apartment—marks a major shift in her life. Choice A is incorrect because the text doesn't mention a new business. Rather, the narrator describes entering a new apartment and reflecting on a new stage of life, not a new business venture. Choice B is incorrect because the text suggests the opposite: the narrator indicates that often she has been unprepared for life's unexpected moments. This suggests that the narrator has not always had a plan for handling big moments in her life. Choice D is incorrect because the text doesn't mention other people in the narrator's life or indicate that the narrator wishes to express gratitude for anyone's help. Instead, the narrator's reflection focuses on her own experience of entering a new stage of life.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "9d894697",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "For years, Christopher Clavius's 1593 work Astrolabium had the earliest known evidence of a decimal point, which was in a sine table's\ninterpolation column. However, math historian Glen Van Brummelen posited that Venetian merchant Giovanni Bianchini, who worked as an\nastrological consultant, used the mathematical symbol approximately 150 years before Clavius did. Van Brummelen asserts that in his role as a\nconsultant, Bianchini used trigonometry to calculate the coordinates of the planets, and these calculations contain the earliest example of the\ndecimal point.\nWhich finding, if true, would most directly support the underlined claim?",
+    "choices": {
+      "A": "In a table in Bianchini's astronomical Latin manuscript from the 1440s, Tabulae primi mobilis B, a dot appears between two numbers in a context that suggests the value is not a whole number.",
+      "B": "Several dots appear in both Clavius's Astrolabium and Bianchini's Flores Almagesti, but the dot was commonly used in manuscripts in the 1400s and 1500s as a means to separate letters or whole numbers from each other.",
+      "C": "As recorded in his manuscripts, some of Bianchini's calculations for the coordinates of the planets are inaccurate due to the use of whole numbers rather than non-whole-number decimals.",
+      "D": "In Clavius's Astrolabium, he gives several examples of both interpolation and inverse interpolation using decimal numbers and justifies the method to his readers by equating 45.7 with \"457 tenths.\""
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it offers a finding that, if true, would most directly support the underlined claim that Bianchini's calculations contain the earliest example of the decimal point. The text presents Van Brummelen's assertion that Bianchini used the decimal point—a symbol that separates the whole number part of a value from the fractional number part—approximately 150 years earlier than did Clavius, whose 1593 work had previously been considered the earliest known evidence of the symbol. If a dot appears between two numbers in a context suggesting a non-whole-number value in Bianchini's manuscript from the 1440s, that would strongly suggest that Bianchini used the dot as a decimal point in his astronomical calculations much earlier than Clavius did, thereby supporting Van Brummelen's claim that Bianchini's work contains the earliest known example of the decimal point. Choice B is incorrect. If both Clavius's and Bianchini's works used dots in a way that seems consistent with a contemporary practice of using dots to separate letters and whole numbers from each other, this would weaken Van Brummelen's claim because such a finding would suggest that Bianchini's use of the dot may have been for separation purposes rather than as a decimal point to indicate non-whole numbers. Choice C is incorrect because a finding that some of Bianchini's calculations were inaccurate in places where he used whole numbers instead of non-whole- number decimals wouldn't demonstrate that he used decimals; it would only suggest that decimals were likely necessary to reduce inaccuracies. This information could thus indicate a reason why Bianchini may have been motivated to use decimals, but it wouldn't provide evidence to support a claim that Bianchini did in fact use decimals 150 years before Clavius did. Choice D is incorrect because this finding provides information about Clavius's use of decimal numbers in his work, not about Bianchini's calculations. Information about Clavius's methods would have no bearing on the claim that Bianchini's calculations contain the earliest known example of the decimal point.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "8e430d4b",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "A student is writing a paper about classical composer Florence Beatrice Price for a music class. In the paper, the student claims that Price used\nAfrican instruments in one of her compositions.\nWhich quotation from a work by a music historian would most directly support the underlined claim?",
+    "choices": {
+      "A": "\"In her composition Symphony no. 1, Price included African drums.\"",
+      "B": "\"Price's success as a composer was notable in part because before her, no African American woman had had a work performed by a major US orchestra.\"",
+      "C": "\"After moving to Chicago in 1927, Price continued her music studies.\"",
+      "D": "\"In 2009, dozens of Price's compositions, including her Symphony no. 4, were found in an abandoned house outside of St. Anne, Illinois.\""
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it provides a quotation that would most directly support the student's claim that composer Florence Beatrice Price used African instruments in one of her compositions. The quotation explicitly states that Price included African drums in Symphony no. 1. Since the quotation provides a specific example of an African instrument being used in one of Price's compositions, it would directly illustrate the student's claim. Choice B is incorrect because this quotation doesn't discuss the kinds of instruments that Price used in her compositions. Instead, the quotation addresses Price's historical significance as the first African American woman to have one of her compositions performed by a major US orchestra. Choice C is incorrect because this quotation doesn't address Price's use of African instruments in any composition. Rather, it describes a biographical detail about Price—namely, that she continued her music studies after moving to Chicago. Choice D is incorrect because this quotation describes the discovery of several of Price's compositions in 2009 but doesn't indicate anything about the content of those compositions or whether Price used African instruments in any of them.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "b6de3fee",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Chesapeake Bay seagrass meadows constitute crucial habitats for many aquatic species. Historically, eelgrass has been predominant, but\nwidgeon grass is proving better suited to recent increases in sea temperature, tolerating heat better and growing faster than eelgrass does.\nAlthough the increase in widgeon grass has been associated with a substantial increase in total seagrass coverage in the bay, researchers\ncaution that the latter change does not necessarily make the seagrass ecosystem as a whole more resilient to environmental shocks.\nWhich statement, if true, would account for data shown in the graph and would illustrate the point made by the researchers?",
+    "choices": {
+      "A": "Between 2012 and 2017, the total area covered by widgeon grass and the total area covered by all types of seagrass increased as water temperatures in the bay increased.",
+      "B": "Water temperatures in the bay increased slowly from 2012 to 2018, but in early 2019 there was an unprecedentedly large increase in temperatures, which reached levels that can be tolerated by few seagrass species other than widgeon grass.",
+      "C": "In early 2018, a fungal infection that affects widgeon grass and eelgrass but does not affect other types of seagrass spread through the bay.",
+      "D": "In early 2019, unusually heavy rains washed excessive nutrients into the bay, leading to algal blooms that prevented sunlight from reaching many seagrass species."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it both accounts for the data shown in the graph and illustrates the researchers'point that increased total seagrass coverage does not necessarily make the seagrass ecosystem more resilient to environmental shocks. The graph shows that total seagrass coverage and widgeon grass coverage in the Chesapeake Bay increased substantially from 2012 to 2018 but then declined sharply in 2019. A sudden environmental shock in early 2019—unusually heavy rains causing algal blooms that blocked sunlight from reaching many seagrass species—would explain this sharp decline. This statement also illustrates the researchers'more general point: despite the previous increases in widgeon grass and total seagrass coverage, the ecosystem was still vulnerable to an environmental shock that affected multiple seagrass species. Choice A is incorrect because this statement describes only the increases in seagrass coverage from 2012 to 2017. The statement does not illustrate the researchers'point about vulnerability to environmental shocks since an environmental shock would most likely cause a decline in seagrass coverage, such as the one the graph indicates took place in early 2019, when seagrass coverage suddenly declined sharply. Choice B is incorrect because if a 2019 water temperature increase in the bay could be tolerated by few species other than widgeon grass, the graph would be expected to show the coverage of widgeon grass remaining stable or increasing while the coverage of other seagrass declined; however, the graph shows widgeon grass coverage also declining sharply in 2019. Choice C is incorrect because if a fungal infection affecting only widgeon grass and eelgrass spread in early 2018, the graph would be expected to show declines in those species'coverage beginning in 2018. However, the graph shows continued increases in eelgrass coverage through 2018, with declines in all seagrass species (not just eelgrass and widgeon grass) occurring in 2019.",
+    "hasGraph": true,
+    "graphTitle": "Seagrass area (hectares) | Chesapeake Bay Seagrass Coverage | 2012–2019 | Year | eelgrass | widgeon grass"
+  },
+  {
+    "id": "59f963f0",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Piezoelectric harvesters convert kinetic energy (resonance) to electrical energy, precluding the need for external electrical sources. The vibration\nof a spacecraft, for example, can provide sufficient energy to power many of its sensors piezoelectrically. A newly designed piezoelectric\nharvester incorporating a highly conductive carbon-fiber-reinforced polymer (CFRP) electrode has been shown to provide steady energy loads\nduring resonance, an absolute prerequisite for wireless communication devices to be powered piezoelectrically.\nWhich finding, if true, would most directly support the text's claim about wireless communication devices?",
+    "choices": {
+      "A": "The near-constant kinetic vibration of a spacecraft makes it possible to power its wireless communication devices using only non-CFRP piezoelectric harvesters.",
+      "B": "The CFRP electrode is incompatible with most wireless communication devices.",
+      "C": "Intermittent or unpredictable electrical supply undermines the efficacy of wireless communication devices.",
+      "D": "The high conductivity of the CFRP is what makes the energy output from a piezoelectric harvester sufficient for wireless communication devices."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it presents a finding that, if true, would most directly support the text's claim that steady energy loads are an absolute prerequisite for wireless communication devices to be powered piezoelectrically. The text states that the new CFRP-based harvester provides steady energy loads during resonance and identifies this steadiness as essential for powering wireless communication devices. Therefore, the finding that an electrical supply that is intermittent or unpredictable undermines the efficacy of wireless communication devices would support the text's claim regarding those devices. Choice A is incorrect. The finding that a spacecraft's kinetic vibration is so steady that it can power wireless communication devices using non- CFRP piezoelectric harvesters wouldn't address why steady energy loads are essential. Instead, it would suggest that the particular innovation of the piezoelectric harvester described in the text—the highly conductive CFRP—is inessential to the operation of the spacecraft's wireless devices. Choice B is incorrect because the finding that the CFRP electrode is incompatible with most wireless communication devices wouldn't support the claim that those devices require steady energy loads. Choice D is incorrect because the text's claim is that the piezoelectric power sources of wireless communication devices must provide a steady energy load. However, the text doesn't address what energy output, or total amount of energy, is needed by such devices. Therefore, a finding that the CFRP electrode's high conductivity results in sufficient energy output would neither support nor undermine the text's claim about the devices.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "3894b695",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "When a company has a new product, it has to decide when to tell people about it. Companies usually announce a new product before it is\nreleased and available for purchase. Those announcements can increase consumer excitement, which can mean that more people will buy the\nproduct. But the effect fades quickly, so companies need to be careful in timing the announcement and the release of a new product.\nWhich finding, if true, would most directly support the underlined claim?",
+    "choices": {
+      "A": "Consumers tend to prefer new products over older products.",
+      "B": "The kind of information a company provides about a new product helps determine how likely consumers are to buy the product.",
+      "C": "Consumers are more likely to buy a new product when they already use products from the company making the new product.",
+      "D": "Consumer surveys show low excitement for new products that were announced a long time before they were released."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it presents a finding that, if true, would most directly support the underlined claim that the effect of product announcements fades quickly and companies therefore need to be careful in timing announcements and releases of new products. The text explains that announcing a new product before its release can increase consumer excitement, which can lead to more purchases. If, however, consumer surveys show low excitement for products that were announced long before their release, that would indicate that the excitement generated by an announcement diminishes over time, thereby supporting the claim that the effect fades quickly and timing of the announcement is therefore important. Choice A is incorrect because a finding that consumers prefer new products over older products would have no bearing on the underlined claim. The underlined claim focuses on how the timing of product announcements and releases affects consumer excitement for new products; a finding about preferences for certain products wouldn't indicate anything about how the timing of product announcements affects these preferences. Choice B is incorrect. The existence of a link between the kinds of information companies provide about new products and purchase likelihood of those products wouldn't support the underlined claim. The underlined claim and the text as a whole focus on the link between consumer excitement and the timing of new product announcements, not on the link between the kinds of information contained in those announcements and purchase likelihood. Choice C is incorrect because a finding that consumers are more likely to buy from companies they already use would address brand loyalty, which is unrelated to the claim about the fading effect of new product announcements and the importance of timing those announcements well. This finding would reveal nothing about whether consumer excitement for new products diminishes over time.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "b5e06818",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Carolina chickadees are cavity nesting birds that initiate nest building at the same time of year as golden paper wasps, a species that also nests\nin enclosed spaces. Researchers observed that both species will settle in nesting boxes, but birds and wasps are not often observed co-\noccupying boxes, leading to the hypothesis that the two species compete for nesting sites. To test this hypothesis, the researchers installed\nnesting boxes throughout a nature preserve in the US state of North Carolina, manipulated some of the boxes to exclude birds, and then\nmonitored the boxes for two years. Not only was the hypothesis validated, there was also a clear indication of competitive advantage for birds.\nWhich finding from the study, if true, would most directly support the text's characterization of the study's results?",
+    "choices": {
+      "A": "Even though overall usage of the nesting boxes by wasps and birds was high throughout the study, 24% of the manipulated boxes remained vacant each spring, while less than 4% of the unmanipulated nesting boxes remained vacant.",
+      "B": "Nest initiation by either birds or wasps but not both was observed in more than 90% of the unmanipulated boxes, but nest initiation by wasps was observed in less than 50% of the manipulated boxes.",
+      "C": "Although only 15 instances of co-occupation of unmanipulated boxes by wasps and birds were observed over the course of the study, in a majority of those instances, wasps were already occupying the boxes when birds initiated nesting in them.",
+      "D": "Wasps initiated nesting in manipulated boxes much more often than in unmanipulated boxes, and 80% of initial co-occupations of unmanipulated boxes resulted in abandonment by wasps but not by birds."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it presents a finding that, if true, would most directly support the text's characterization that the hypothesis of competition between birds and wasps was validated and that there was a clear indication of competitive advantage for birds. As the text explains, the researchers manipulated some nesting boxes to exclude birds and left other boxes accessible to both wasps and birds. If wasps nested in boxes that were accessible to birds less often than in boxes that excluded birds, this fact would suggest both competition between wasps and birds for nesting sites and wasps' competitive disadvantage in this competition. If 80% of co-occupations resulted in wasps abandoning the boxes while birds remained, this too would demonstrate birds' competitive advantage over wasps insofar as birds consistently won the competition for sites accessible to both birds and wasps. Choice A is incorrect. If boxes manipulated to be accessible only to wasps showed a higher vacancy rate than boxes accessible to both wasps and birds, this fact would suggest wasps' preference for co-occupying the unmanipulated boxes with birds, thus undermining the hypothesis that wasps and birds compete for nesting sites. Choice B is incorrect. Because it doesn't indicate what percentage of nest initiation was attributable to wasps versus birds in boxes accessible to both, this finding fails to address the hypothesis that birds have a competitive advantage over wasps. Choice C is incorrect because finding that wasps were already in boxes when birds initiated nesting doesn't demonstrate competitive advantage for birds. If anything, this could suggest wasps have an advantage in being first, and without information about who ultimately retained the boxes, this finding doesn't support the hypothesis that birds have a competitive advantage over wasps.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "7933a3c7",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "Projected Annual Costs and Profits of Biofuel Profit Models (in dollars)\nMethod LCFS revenue Total revenue Total cost Total profit\nHeuristic 6,837,474 37,957,674 30,528,134 7,429,540\nLexicographic 9,878,474 40,998,474 30,528,134 10,470,340\nProposed 11,157,472 42,277,472 30,933,469 11,344,003\nBiofuels typically emit less carbon than do fossil fuels. In California, biofuel manufacturers have two revenue sources: biofuel sales and LCFS\n(low carbon fuel standard) credits purchased from them by companies producing fuel that falls short of California's emission standards. Given\nthe interplay between these revenue streams, Meltem Denizel et al. examined three models for how a biofuel firm might maximize profit: the\nindustry-standard heuristic model, a lexicographic model, and a model proposed by the researchers. They concluded that although their model\nmaximized profit, it might not be ideal for firms that need to minimize cash outflows.\nWhich choice best describes data from the table that support the researchers' conclusion?",
+    "choices": {
+      "A": "The proposed model shows the highest total revenue, LCFS revenue, and total cost of all three models.",
+      "B": "Both the total revenue and total profit for the lexicographic model are higher than those for the heuristic model but lower than those for the proposed model.",
+      "C": "While the proposed model projects the highest total profit, it also projects a higher total cost than the lexicographic model, which projects the same total cost as the heuristic model but a higher total profit.",
+      "D": "While the total profit and the LCFS revenue are nearly the same for the proposed model, the total profit is significantly greater than the LCFS revenue for the lexicographic model."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it best describes data from the table that support the researchers' two-part conclusion: that their proposed model maximized profit and that the proposed model might not be ideal for firms needing to minimize cash outflows (costs). The table shows that the proposed model has the highest total profit at 11,344,003 dollars, which supports the first part of the conclusion. The table also shows that the proposed model has a total cost of 30,933,469 dollars, which is higher than the total cost of the lexicographic model and the heuristic model (each at 30,528,134 dollars). The proposed model's higher cost supports the second part of the conclusion that the proposed model might not be ideal for firms needing to minimize cash outflows. Additionally, the fact that the lexicographic model achieves higher profit than the heuristic model while maintaining the same total cost shows that increased profit does not always require increased costs, illustrating why the higher cost of the proposed model may be a concern for firms seeking to minimize cash outflows. Choice A is incorrect because although the statement accurately reports that the proposed model has the highest total revenue, LCFS revenue, and total cost, it does not use the data to support the second part of the researchers' conclusion: that the model might not be ideal for firms needing to minimize cash outflows. Merely listing the highest values in the table does not explain the trade-off between higher profit and higher cost that the conclusion describes. Choice B is incorrect because while the statement about the three models' total revenue and total profit accurately compares total revenue and total profit across models based on the table, it does not address costs and therefore does not support the part of the conclusion that states that the proposed model may present a disadvantage for firms seeking to minimize cash outflows. Choice D is incorrect because it focuses on the relationship between total profit and LCFS revenue (in the proposed and lexicographic models), which does not directly address the researchers' conclusion. The conclusion concerns a trade-off in the proposed model: although it maximizes profit, it may be less suitable for firms seeking to keep cash outflows (total cost) low. Therefore, supporting data would need to show that the proposed model yields the highest profit while also requiring higher total cost than at least one of the other models.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "edd38059",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Ants and aphids are known to be mutualistic: ants feed on the honeydew produced by aphids, while aphids benefit from ants'protection against\npredators. If aphid colonies—which generally require relatively stable surfaces, such as trees or other woody plants, to thrive—are too small to\nproduce significant volumes of honeydew, however, ants will prey on aphids. Researcher Tae-Sung Kwon examined ant and aphid abundance in\ntwo habitats in South Korea, one on the mainland and one on Jeju Island. Though the habitats differed in some important respects, both were\npredominantly grassland, which could help explain why Kwon observed ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "diminished ant and aphid abundance on the mainland compared to that on the island.",
+      "B": "a negative correlation between ant and aphid abundance on both the mainland and the island.",
+      "C": "different ant and aphid species on the mainland compared to those on the island.",
+      "D": "a positive correlation between aphid diversity and abundance on both the mainland and the island."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most logically completes the text's discussion of ant and aphid relationships in grassland habitats. The text establishes that aphid colonies generally require stable surfaces like trees or woody plants to thrive. In grassland habitats, which lack such stable surfaces, aphid colonies would likely be smaller. The text also indicates that when aphid colonies are too small to produce sufficient volumes of honeydew, ants prey on aphids rather than protect them. Therefore, in the grassland habitats Kwon studied, smaller aphid colonies would lead to ants preying on aphids, resulting in a negative correlation between ant and aphid abundance—that is, more ants would be associated with fewer aphids. Because both habitats were predominantly grassland, this pattern would be expected in both locations. Choice A is incorrect. The text identifies habitat type as a factor that influences ant and aphid abundance but also indicates that both habitats (the mainland and the island) were predominantly grassland. Because the text emphasizes that both habitats are similar, there is no basis for expecting a difference in ant and aphid abundance between the mainland and the island. Choice C is incorrect because the text doesn't discuss species differences between the two locations. The text focuses on the abundance of ants and aphids and the relationship between them in grassland habitats, not on species composition. Choice D is incorrect because the text doesn't discuss aphid diversity or the relationship between diversity and abundance. Additionally, the text's discussion of ant and aphid dynamics in grassland habitats doesn't provide any basis for conclusions about correlations between only aphid diversity and abundance.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "c73620ab",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "High entropy alloys (HEAs) typically combine five or more elements in roughly equal proportions, and medium entropy alloys (MEAs) typically\ncombine three or four elements in similar proportions. HEAs and MEAs are known for withstanding cracking at extremely low (cryogenic)\ntemperatures relatively well, though their fracture toughness generally falls as temperature does. Dong Liu et al. investigated the fracture\ntoughness (both the initiation and propagation toughness) of the HEA CrMnFeCoNi and its MEA derivative CrCoNi and concluded that the alloys'\ntoughness performance differs from that of most HEAs and MEAs.\nWhich choice best describes data in the graph that support Liu et al.'s conclusion?",
+    "choices": {
+      "A": "CrCoNi outperformed CrMnFeCoNi at 20 kelvins in both initiation toughness and propagation toughness even though it is composed of fewer elements.",
+      "B": "The changes in initiation toughness and propagation toughness were greater between 20 kelvins and 77 kelvins than between 77 kelvins and 198 kelvins for both CrMnFeCoNi and CrCoNi.",
+      "C": "For both CrMnFeCoNi and CrCoNi, initiation toughness and propagation toughness were lower at 293 kelvins than at 20 kelvins.",
+      "D": "Both CrMnFeCoNi and CrCoNi showed substantially higher propagation toughness than initiation toughness throughout the range from 20 kelvins to 293 kelvins."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it best describes data in the graph that support Liu et al.'s conclusion that the toughness performance of the HEA CrMnFeCoNi and its MEA derivative CrCoNi differs from that of most HEAs and MEAs. The text states that for most HEAs and MEAs, fracture toughness decreases as temperature decreases. However, the graph shows that for both CrMnFeCoNi and CrCoNi, initiation toughness and propagation toughness were higher at 20 kelvins (the lowest temperature in the graph) than at 293 kelvins (the highest temperature in the graph). This pattern—toughness increasing as temperature decreases—is the opposite of the typical pattern for HEAs and MEAs described in the text. Choice A is incorrect because although the graph shows that CrCoNi (an MEA) outperformed CrMnFeCoNi (an HEA) at 20 kelvins, this comparison between the two alloys doesn't address whether their toughness performance differs from that of most HEAs and MEAs, which is the focus of the researchers'conclusion. Choice B is incorrect because an observation about how the rate of change in fracture toughness for CrMnFeCoNi (an HEA) and CrCoNi (an MEA) differs at specific temperature intervals doesn't address whether the overall toughness performance of CrMnFeCoNi and CrCoNi differs from that of most other HEAs and MEAs, which is the focus of the researchers'conclusion. Choice D is incorrect because an observation that propagation toughness exceeded initiation toughness throughout the temperature range doesn't address whether the overall toughness performance of CrMnFeCoNi (an HEA) and CrCoNi (an MEA) differs from that of most other HEAs and MEAs, which is the focus of the researchers'conclusion.",
+    "hasGraph": true,
+    "graphTitle": "Fracture toughness | (megapascals times the | square root of crack length) | Fracture Toughness Values | for CrMnFeCoNi and CrCoNi | at Various Temperatures"
+  },
+  {
+    "id": "4f2062b7",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Medium",
+    "question": "Wayang is an art form from Java, Indonesia, that uses shadow puppets, voice actors, and music to tell stories. As long ago as the ninth century,\nwayang artists began to learn from and teach puppet artists from other places, including India and Persia (present-day Iran). Today, wayang\nperformances regularly add heroes and stories from ancient Indian and Persian tales. This suggests that wayang, as it is performed today, ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "is largely unchanged from how it was performed in the ninth century.",
+      "B": "includes elements from other cultures along with Javanese ones.",
+      "C": "focuses on the specifically Indonesian aspects of the art form.",
+      "D": "is more popular among the Javanese people than are other forms of storytelling."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most logically completes the text's discussion of wayang and its historical development. The text establishes that wayang is an art form from Java, Indonesia, indicating its Javanese origins. The text also indicates that wayang artists began exchanging knowledge with puppet artists from India and Persia as early as the ninth century, and that today wayang performances regularly incorporate heroes and stories from ancient Indian and Persian tales. Because wayang originated in Java but now includes content from Indian and Persian traditions, it's reasonable to conclude that contemporary wayang includes elements from other cultures along with Javanese ones. Choice A is incorrect because the text indicates that wayang has changed over time by incorporating heroes and stories from other cultures. The fact that today's performances \"regularly add\" Indian and Persian content suggests that the art form has evolved rather than remaining unchanged. Choice C is incorrect because the text emphasizes that wayang now incorporates elements from Indian and Persian cultures, which suggests that contemporary wayang is not focused specifically on Indonesian aspects. Choice D is incorrect because the text provides no information about the popularity of wayang relative to other forms of storytelling among the Javanese people. The text only discusses the content and historical development of wayang, and does not offer any comparison to other forms of storytelling.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "11f49b56",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Observed Traits in a Population of Broadleaf Arrowhead, by Flowering Date\nTrait Day 5 Day 10 Day 15 Day 20\nTotal number of open male and female flowers per growth unit 25 65 110 45\nEstimated reproductive success rate of male flowers 0.29 0.29 0.29 0.29\nProportion of male flowers 0.45 0.50 0.48 0.13\nThe mating environment hypothesis predicts that populations of flowering plants compensate for reduced mating opportunities due to\ndichogamy (a plant's expression of male and female functions at separate times to prevent self-pollination) by adjusting the bias of floral sex\nallocation during the flowering period, increasing the probability of successful cross-plant pollination. Researchers tested the hypothesis by\nexamining a population of broadleaf arrowhead, a plant for which bloom onset generally takes longer for male flowers than for female flowers,\nduring the flowering season. They concluded that the mating environment hypothesis is not well supported by their observational data.\nWhich choice best describes data from the table that support the researchers'conclusion?",
+    "choices": {
+      "A": "Sex allocations were largely evenly distributed on days 10 and 15 but were female biased on days 5 and 20.",
+      "B": "Despite the sharp reduction in the total number of open flowers per growth unit from day 15 to 20, there was no decline in the estimated reproductive success rate of male flowers in that interval.",
+      "C": "Although sex allocations became overwhelmingly female biased by day 20, male flowers'estimated reproductive success rate did not vary from day 5 to 20.",
+      "D": "Whereas the total number of open flowers per growth unit peaked on day 15, the proportion of male flowers experienced a peak earlier in the flowering season, on day 10."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it best describes data from the table that support the conclusion that the mating environment hypothesis is not well supported by the researchers'observational data. The hypothesis predicts that plants adjust their sex allocation to compensate for reduced mating opportunities, which should increase the probability of successful pollination (that is, reproduction). The table shows that the proportion of male flowers changed substantially over the observation period. The proportion of male flowers was 0.45 on day 5, 0.50 on day 10, and 0.48 on day 15, and then it dropped to 0.13 on day 20 (meaning it had become overwhelmingly female biased by day 20). However, despite this dramatic shift in sex allocation, the estimated reproductive success rate of male flowers remained constant at 0.29 throughout the observation period. If the hypothesis were supported, the changes in sex allocation would be expected to affect reproductive success. However, the data show no such pattern, indicating that the hypothesis is not well supported. Choice A is incorrect because a comparison of sex allocations over the course of the observational period doesn't address whether the described sex allocation patterns were associated with changes in reproductive success, which is what the mating environment hypothesis predicts. Moreover, while the table indicates that the proportion of male flowers on day 20 was 0.13 (meaning it was clearly female biased on that day), the table also indicates that the proportion of male flowers was 0.45 on day 5, 0.50 on day 10, and 0.48 on day 15—values that are all relatively close to an even split, with day 5 and day 15 being especially similar. A statement that sex allocation is \"female biased\"on days 5 and 20 and \"largely evenly distributed\"on days 10 and 15 therefore makes for an imprecise description of the data in the table. Choice B is incorrect because an observation about the relationship between the total number of open flowers and reproductive success doesn't address whether changes in sex allocation positively affect reproductive success, which is what the mating environment hypothesis predicts. Choice D is incorrect because it provides information that is largely irrelevant to the researchers'conclusion about the mating environment hypothesis. An observation about the timing of peaks in the total number of open flowers and in the proportion of male flowers doesn't address whether changes in sex allocation positively affect reproductive success, which is what the mating environment hypothesis predicts.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "d064cf33",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "To help combat the growing rate of microplastic pollution, a team of researchers developed a synthetic sponge that can soak up microplastic\nparticles from liquid. The sponge, composed mainly of starch and gelatin, does this by trapping the tiny particles within its pores. Guoqing Wang,\none of the researchers, says that the formula for the sponge can be adjusted to best suit the size of particle the sponge is intended to trap,\nmaking it versatile in its potential applications. Chemist Christian Adlhart, however, claims that this sponge would be difficult to mass-produce.\nWhich finding, if true, would most directly support Adlhart's claim?",
+    "choices": {
+      "A": "Textiles are one of the largest sources of microplastic pollution in our oceans.",
+      "B": "The sponge created by Wang and his team has a relatively light weight for its volume, making it potentially easy to ship to different locations.",
+      "C": "The absorption capabilities of the sponge created by Wang and his team varied depending on the liquid solution used in the team's experiments.",
+      "D": "The worldwide supply of starch and gelatin is in high demand from the food industry, so those substances would be difficult to source in significant quantities."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it presents a finding that, if true, would most directly support Adlhart's claim that the sponge developed by Guoqing Wang to reduce microplastic pollution would be difficult to mass-produce. The text explains that the sponge is composed mainly of starch and gelatin. If the worldwide supply of these substances is in high demand from the food industry and therefore difficult to source in significant quantities, that would present a major obstacle to mass-producing the sponge, since the necessary raw materials would be hard to obtain in the amounts needed for large-scale production. Choice A is incorrect because a finding that textiles are a major source of microplastic pollution would pertain to the environmental problem the sponge is designed to help solve, not the question of whether the sponge would be difficult to mass-produce. The source of microplastic pollution is irrelevant to the sponge's production challenges. Choice B is incorrect because a finding that the sponge is light and easy to ship would suggest that distributing the product wouldn't be difficult, which has no bearing on—and would arguably counter—the claim that the sponge would be difficult to mass-produce. Choice C is incorrect because a finding that the sponge's absorption capabilities varied depending on the liquid solution would address the sponge's effectiveness in different conditions, not the challenges related to the sponge's mass production. The effectiveness of the sponge in different conditions is a separate issue from the difficulty of producing the sponge.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "c18087bd",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "The following text is from Rebecca Balcárcel's 2019 novel The Other Half of Happy.\nI live in a tilted house. A bowling ball on our living room floor would roll past the couch, past the dining table, all the way to the\nkitchen sink. And if the sink wasn't there and the wall wasn't there and the bathroom behind that wasn't there, the ball would roll\nall the way to my room at the end of the house. That's what it's like being twelve. Everything rolling toward you.\n©2019 by Rebecca Balcárcel\nBased on the text, which choice best describes the narrator's house?",
+    "choices": {
+      "A": "It is slanted.",
+      "B": "It has only one room.",
+      "C": "It is colorful.",
+      "D": "It was built forty years ago."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most accurately describes the narrator's house based on the information in the text. The narrator begins by stating, \"I live in a tilted house.\" The narrator then explains that a bowling ball placed on the living room floor \"would roll past the couch, past the dining table, all the way to the kitchen sink,\" emphasizing the slanted nature of the house by describing its likely effect on the bowling ball. Thus, the text suggests that the house is not level, or slanted. Choice B is incorrect because the text indicates that the house has multiple rooms, not just one. The narrator mentions a living room, a kitchen, a bathroom, and the narrator's own room \"at the end of the house.\" Choice C is incorrect because the text doesn't describe the color or colors of the house. The text focuses on the tilted nature of the house rather than describing other aspects of its appearance. Choice D is incorrect because the text doesn't provide any information about when the house was built. The text describes some of the house's physical characteristics but doesn't mention its age.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "8360ce66",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "\"The Selfish Giant\"is an 1888 short story by Oscar Wilde. In the story, a group of children play in a local garden after school. The children\nappreciate the garden because it allows them to experience nature.\nWhich quotation from \"The Selfish Giant\"most effectively illustrates the underlined claim?",
+    "choices": {
+      "A": "\"'My own garden is my own garden,'said the Giant; 'any one can understand that, and I will allow nobody to play in it but myself.'So he built a high wall all round it, and put up a notice-board.\"",
+      "B": "\"The birds sat on the trees and sang so sweetly that the children used to stop their games in order to listen to them. 'How happy we are here!' they cried to each other.\"",
+      "C": "\"The poor children had now nowhere to play. They tried to play on the road, but the road was very dusty and full of hard stones, and they did not like it.\"",
+      "D": "\"Then the Spring came, and all over the country there were little blossoms and little birds. Only in the garden of the Selfish Giant it was still winter.\""
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most effectively illustrates the claim that the children appreciate the garden because it allows them to experience nature. The quotation depicts the children in the garden engaging with nature—specifically, stopping their games to listen to birds \"[singing] so sweetly\"in the trees—and expressing their happiness by exclaiming \"How happy we are here!\"This directly shows both the children's experience of nature in the garden and their appreciation of it. Choice A is incorrect because this quotation focuses on the Giant's possessiveness and his actions to exclude others from the garden, not on the children's appreciation of experiencing nature there. The quotation doesn't describe the children at all. Choice C is incorrect because this quotation describes the children's dislike of playing on the dusty road; it doesn't illustrate their appreciation of the garden or their experience of nature within it. Choice D is incorrect because this quotation describes the arrival of spring and contrasts the vibrant landscape elsewhere with the ongoing winter of the Giant's garden, but it doesn't depict the children experiencing or appreciating nature in the garden.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "2df00359",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Organic Compounds Detected in Sequential Extracts from A0106\nSolvent (sequence #) Alkanes Dimethyl sulfides Naphthalene\nHexane (1) present absent absent\nDichloromethane only (2) present absent present\nMethanol only (3) absent present present\nDichloromethane and methanol (4) present absent present\nAfter sample A0106 was retrieved from the asteroid Ryugu, a portion of it was subjected to an extraction protocol in which small amounts of\npulverized material were rinsed, sequentially, with hexane, dichloromethane, methanol, and finally a mixture of dichloromethane and methanol.\nEach rinse created a separate extract suitable for spectral analysis. Based on the table, both alkane and dimethyl sulfide compounds must have\nbeen present in the pulverized sample before the methanol-only extraction, because ______\nWhich choice uses data from the table to effectively complete the text?",
+    "choices": {
+      "A": "the second extract in the sequence contains alkanes but no dimethyl sulfides.",
+      "B": "the fourth extract in the sequence contains alkanes but no dimethyl sulfides.",
+      "C": "the third extract in the sequence contains dimethyl sulfides and the fourth contains alkanes.",
+      "D": "three of the four extracts contain alkanes but only one of the four contains dimethyl sulfides."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it uses data from the table to effectively complete the text's explanation of why both alkanes and dimethyl sulfides must have been present in the sample before the methanol-only extraction (extraction 3). The table shows that dimethyl sulfides were detected in the third extract (methanol only), which means that these compounds must have been present in the sample when the methanol extraction began. The table also shows that alkanes were detected in the fourth extract (dichloromethane and methanol), indicating that alkanes remained in the sample after the methanol-only extraction and therefore must have been present before it. Together, these observations confirm that both compounds were present in the sample before the methanol-only extraction. Choice A is incorrect because while the table does show that the second extract contains alkanes but no dimethyl sulfides, this observation alone does not explain why both alkane and dimethyl sulfide compounds must have been present in the sample before the methanol-only extraction (extraction 3). The observation provides evidence about the presence of alkanes but provides no evidence that dimethyl sulfides were present before the methanol-only extraction. Choice B is incorrect because while the table shows that the fourth extract contains alkanes but no dimethyl sulfides, this observation does not address whether both compounds were present in the sample before the methanol-only extraction (extraction 3). It indicates only what remained in the sample after that extraction. Choice D is incorrect because it simply summarizes how often alkanes and dimethyl sulfides appear across the extracts but does not use the extract sequencing information to explain why both compounds must have been present in the sample before the methanol-only extraction.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "7bc877e6",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Indonesia is trying to increase its electricity capacity (the maximum amount of electricity that can be generated) for renewable energy in order to\nreduce dependence on fossil fuels, which can be costly financially and environmentally. From 2017 to 2020, Indonesia's use of four renewable\ntechnologies has trended upward, but not uniformly: the electricity capacity of solar power fell from 97.4 megawatts in 2017 to 65.5 megawatts\nin 2018, and the electricity capacity of ______\nWhich choice most effectively uses data from the table to complete the assertion?",
+    "choices": {
+      "A": "both wind and solar never surpassed that of renewable hydropower throughout the four-year period.",
+      "B": "both geothermal and wind neither increased nor decreased from 2019 to 2020.",
+      "C": "renewable hydropower was much higher than that of solar for all four years.",
+      "D": "wind was much lower in 2017 than it was in 2018, 2019, or 2020."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it most effectively uses data from the table to complete the assertion about the nonuniform upward trend in Indonesia's renewable energy capacity. The text establishes that although the overall trend from 2017 to 2020 was upward, the growth was not uniform. In other words, capacity didn't rise steadily every year—it could drop or stay the same, as shown by solar's decline from 2017 to 2018. The table shows that geothermal capacity remained at 2,131 megawatts in both 2019 and 2020, and wind capacity remained at 154.3 megawatts in both 2019 and 2020. By illustrating that some technologies experienced periods of no growth, these data provide another example supporting the nonuniform trend in Indonesia's use of renewable energy. Choice A is incorrect because while the data in the table support this claim, noting that wind and solar capacities were lower than renewable hydropower across the four-year period does not show that the trend was not uniform. This choice compares technologies rather than describing year-to-year change. Even if wind and solar remained consistently lower than hydropower, their capacities could still have increased uniformly from 2017 to 2020. Choice C is incorrect because while the table supports this comparison, it does not complete the sentence in a way that demonstrates the nonuniform trend; instead, it simply compares the relative electrical capacities of two renewable technologies. Choice D is incorrect because while it uses accurate data from the table, it does not complete the sentence in a way that illustrates the nonuniform upward trend described in the text. The table does show that wind capacity was 1.5 megawatts in 2017 and much higher in 2018, 2019, and 2020, but this mainly provides evidence of an increase overall. It does not point to a year-to-year interruption—such as a decrease or a period of no growth —that would support the text's claim that the trend was not uniform.",
+    "hasGraph": true,
+    "graphTitle": "Technologies in Indonesia (2017–2020) | Energy 2017 2018 2019 2020 | Geothermal 1,808 1,948 2,131 2,131 | Renewable hydropower 5,703 5,773 5,976 6,141 | Solar 97.4 65.5 155 185.3 | Wind 1.5 143.5 154.3 154.3"
+  },
+  {
+    "id": "b4069842",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "The soil on Mars can make missions to explore the planet challenging, as the sand and dust are known to clog filters and lock moving parts on\nrobotic rovers and other exploration devices. Using simulants, which are materials designed to simulate different planetary surfaces, scientists\nare able to study the characteristics of Mars's surface. Simulants like the Mars Mojave simulant—which was developed using lava deposits from\nCalifornia's Mojave Desert—help scientists evaluate how well their devices will handle the surface when operated on Mars.\nBased on the text, what is one reason why simulants are valuable for scientists?",
+    "choices": {
+      "A": "Simulants allow scientists to test the ability of research equipment to withstand some of the conditions it will encounter during a mission.",
+      "B": "Simulants can be mixed with soil from Earth to explore how research equipment will handle extreme terrains on Earth.",
+      "C": "Scientists use simulants to track how the chemical properties of planetary soils have changed over time.",
+      "D": "Scientists use simulants to compare the physical properties of Mars's surface to those of Earth's surface."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it presents a reason for the scientific value of simulants that is supported by the text. The text explains that scientists who will send exploration devices to Mars can use simulants (materials that simulate different surfaces of planets) to better understand \"how well their devices will handle the surface\"when they are actually operated on Mars. This suggests the scientists are trying out the devices on a simulation of Mars's surface before actually sending them to Mars. Thus, simulants are important because they allow scientists to test the ability of equipment to withstand some of the conditions it will encounter during a real mission. Choice B is incorrect. Although the text indicates that simulants can include soil from Earth, it indicates that scientists are using the materials to better understand how equipment will handle conditions on Mars, not on Earth. Choice C is incorrect because the text makes no mention of chemical properties or of tracking changes in planetary soils over time; it focuses instead on how planetary soil physically affects equipment (for example, sand and dust on Mars clogging filters). Choice D is incorrect. The text explains that scientists use simulants to study aspects of Mars's surface and how equipment will operate on Mars, but it doesn't address comparing those aspects to aspects of Earth's surface.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "a69ad29b",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "In a period of great prosperity during his reign, Egyptian pharaoh Amenemhat III (circa 1800 BCE) had a pyramid with a massive substructure\nbuilt at Hawara. The underground complex was largely dismantled in antiquity, but accounts of its splendor remain, including one from Greek\nhistorian Herodotus, who claimed to have seen it. In his Histories(circa 425 BCE), Herodotus writes of 3,000 chambers adorned with carved\nfigures, a dozen courts flanked by white stone pillars, and many winding passages in the complex, characterizing it as a great labyrinth and \"an\nunending marvel.\"\nAccording to the text, what information did Herodotus include in his Histories?",
+    "choices": {
+      "A": "A record of how long it took for the pyramid and complex to be constructed at Hawara",
+      "B": "An account of the magnificence of the complex that once stood beneath the pyramid at Hawara",
+      "C": "A discussion of how building the pyramid and complex at Hawara led to a period of prosperity",
+      "D": "An explanation of how Herodotus was able to arrange to see the pyramid and complex at Hawara"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because the text indicates that in his Histories, Herodotus wrote of the magnificence of the underground complex at Hawara. According to the text's paraphrase of Herodotus's work, the complex contained \"3,000 chambers adorned with carved figures, a dozen courts flanked by white stone pillars, and many winding passages.\" The text also indicates that Herodotus used the phrase \"an unending marvel\" to describe the complex. Therefore, the text indicates that Herodotus included in his Historiesan account of the magnificence of the complex that once stood beneath the pyramid at Hawara. Choice A is incorrect because the text doesn't address how long it took to construct the pyramid at Hawara or the underlying complex. Rather, the text emphasizes details from the Historiesabout the magnificence of the underground complex beneath the pyramid at Hawara. Choice C is incorrect. Although the text does state that the pyramid and underlying structure were built during \"a period of great prosperity,\" this would indicate that the period of prosperity existed before the construction began rather than that the building of these structures caused a period of prosperity. Choice D is incorrect because the text doesn't address how, or whether, Herodotus was able to see the complex at Hawara. Although it indicates that Herodotus claimed to have seen the complex, the text offers no information to substantiate that claim.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "f8f725d3",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Medium",
+    "question": "India's Chandrayaan space program focuses on exploring the Moon. The missions include three vehicles: a lander, a rover, and an orbiter.\nChandrayaan-2 was launched in 2019. Although the Chandrayaan-2 orbiter remained in flight around the Moon, the lander and rover crashed.\nDespite the crash, the Chandrayaan-2 mission has provided some important information.\nWhich statement, if true, would most directly support the text's characterization of the mission's outcome?",
+    "choices": {
+      "A": "One of the main goals of the Chandrayaan-2 mission was to set a lander on the Moon's surface.",
+      "B": "During the 2023 mission, known as Chandrayaan-3, the rover and lander managed to safely reach the Moon's surface.",
+      "C": "The Chandrayaan-2 rover had six wheels and weighed approximately 20 kilograms (44 pounds).",
+      "D": "The Chandrayaan-2 orbiter continues to orbit the Moon, and its instruments have identified possible signs of water."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it presents a statement that, if true, would most directly support the text's characterization of the Chandrayaan-2 mission. The text asserts that although the mission's lander and rover crashed, its orbiter continued to orbit the Moon. Moreover, the text states that the mission has \"provided some important information\"despite the crash. Since only the orbiter remained in orbit, it can be inferred that the information was obtained by this craft. If the orbiter not only remained in orbit but also identified possible signs of water, as this choice states, then these details would support the text's characterization of the mission as having provided some scientific information. Choice A is incorrect because it addresses the mission's goal of placing a lander on the Moon, not the mission's success in providing important information despite failing to achieve that goal. Indeed, by stating that goal, this choice actually emphasizes the mission's shortcomings instead of supporting the text's characterization of the mission as partially successful. Choice B is incorrect because this choice states the success of a different mission, Chandrayaan-3, in 2023. Information about a subsequent mission would have no bearing on whether the Chandrayaan-2 mission itself provided important information. Choice C is incorrect because this statement describes technical specifications of the Chandrayaan-2 rover—specifically, its number of wheels and weight. These details are irrelevant to the text's characterization of the mission as having successfully provided scientific information despite the crash.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "6fc40266",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "Under US president Franklin D. Roosevelt's New Deal, the Federal Theatre Project (FTP) was one of many government programs that provided\njobs during the Depression. Besides employing thousands of people, the FTP also brought theater to audiences across the country. The FTP had\ntheater companies located nationwide, and through touring, it was able to reach rural areas that hadn't been previously exposed to theater. With\nhundreds of productions of both new and classic plays, the FTP was the largest theater program ever run by the federal government.\nAccording to the text, what did the Federal Theatre Project accomplish during the Depression?",
+    "choices": {
+      "A": "It gave theater workers the opportunity to travel to see new performances in addition to gaining professional work experience.",
+      "B": "It created jobs while also making theater accessible to audiences all over the country.",
+      "C": "It lowered the cost of theater productions by moving performances from urban to rural areas.",
+      "D": "It increased the quality of theater productions by giving the federal government creative oversight."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because it presents a statement about the Federal Theatre Project (FTP) that is supported by the text. The text indicates that the FTP was one of several government programs that \"provided jobs during the Depression.\" The text also states that the FTP \"brought theater to audiences across the country.\" Thus, the text directly indicates that the FTP created jobs while also making theater accessible to audiences all over the country. Choice A is incorrect. Although the text mentions that the FTP was able to reach new audiences through touring, which suggests that the theater workers in such productions traveled, the text doesn't claim that these workers traveled to see new theatrical productions. Rather, the text implies that they traveled in order to work or perform in productions. Choice C is incorrect. While the text states that the FTP brought theater productions to rural areas through touring, it doesn't suggest that urban theater productions were moved to rural areas. In addition, the text doesn't discuss the cost of theater productions. Choice D is incorrect because the text doesn't discuss the quality of theater productions. In addition, although the text establishes that the FTP was a government program, it doesn't indicate that the government had creative oversight with regard to the FTP's productions.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "584f5ad5",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Hard",
+    "question": "Based on findings from fossil sites, paleobotanists had developed the so-called partition hypothesis, which holds that there were two distinctly\ndifferent kinds of biomes during the Devonian period (circa 360 to 420 million years ago). One was a tropical deltaic forest biome home to plants\nsuch as the fernlike Eospermatopteris, and the other was an arid floodplain forest biome home to plants such as the coniferlike Archaeopteris.\nRecently, however, evolutionary ecologist Khudadad Khudadad examined the remnants of a Devonian forest in what is now Cairo, New York, and\nconcluded that evidence from the Cairo site is inconsistent with the partition hypothesis.\nWhich finding about the Cairo site, if true, would most directly support Khudadad's conclusion?",
+    "choices": {
+      "A": "The site appears to have been a tropical deltaic forest early in the Devonian period but transitioned to an arid floodplain forest after the end of the Devonian period.",
+      "B": "Although the site appears to have been a tropical deltaic forest during the Devonian period, fossil evidence suggests that Eospermatopteris was present at that time.",
+      "C": "The site appears to have been an arid floodplain forest during the Devonian period and contains fossil evidence of contemporaneous Eospermatopteris and Archaeopteris.",
+      "D": "Fossil evidence from the site suggests that several forest plant species other than Eospermatopteris and Archaeopteris lived there during the Devonian period."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it presents a finding that, if true, would most directly support Khudadad's conclusion that evidence from the Cairo site is inconsistent with the partition hypothesis. The partition hypothesis explains that during the Devonian period, there were two distinct biome types—a tropical deltaic forest biome (associated with plants like Eospermatopteris) and an arid floodplain forest biome (associated with plants like Archaeopteris). In other words, under the partition hypothesis, Eospermatopteris and Archaeopteris, which are associated with different biomes, wouldn't be expected to coexist. If the Cairo site was an arid floodplain forest during the Devonian period and contains fossil evidence of both Eospermatopteris and Archaeopteris existing at the same time, that would directly contradict the partition hypothesis by showing that these plants, supposedly confined to different biomes, actually coexisted. Choice A is incorrect because a finding that the site transitioned from one biome type to another after the end of the Devonian period wouldn't be inconsistent with the partition hypothesis, which specifically addresses the Devonian period. Changes occurring after the Devonian period are irrelevant to a hypothesis about biome distinctions during that period. Moreover, even if the fossil evidence indicated that the Cairo site was a single biome throughout the Devonian, this wouldn't undermine the validity of the partition hypothesis. Evidence from one site wouldn't indicate that only one biome type—not two, as the hypothesis proposes—existed globally, since it wouldn't preclude the existence of other biome types elsewhere during the Devonian. Choice B is incorrect because a finding that Eospermatopteris was present in what appears to have been a tropical deltaic forest would actually be consistent with the partition hypothesis, not inconsistent with it, since the text states that, according to the partition hypothesis, Eospermatopteris was found in tropical deltaic forest biomes in the Devonian. Choice D is incorrect because a finding that other plant species besides Eospermatopteris and Archaeopteris lived at the site isn't relevant to whether there were two distinctly different biomes as described by the partition hypothesis. In the text, Eospermatopteris and Archaeopteris are merely given as examples of the kinds of plants found in the types of biomes posited by the partition hypothesis and aren't a complete list; the presence of additional plants at the Cairo site would have no bearing on whether Eospermatopteris and Archaeopteris were confined to separate biomes.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "522f37a1",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Start and End Times of Total Eclipse in United States Cities,\nApril 8, 2024\nCity Total eclipse begins Total eclipse ends\nCleveland, Ohio 3:13 p.m. 3:17 p.m.\nErie, Pennsylvania 3:16 p.m. 3:20 p.m.\nBuffalo, New York 3:18 p.m. 3:22 p.m.\nBurlington, Vermont 3:26 p.m. 3:29 p.m.\nA student wishes to know what time the total eclipse of the sun began on April 8, 2024, in Cleveland, Ohio. Consulting the table, the student finds\nthat the total eclipse began at ______\nWhich choice most effectively uses data from the table to complete the statement?",
+    "choices": {
+      "A": "3:16 p.m.",
+      "B": "3:22 p.m.",
+      "C": "3:13 p.m.",
+      "D": "3:29 p.m."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it most effectively uses data from the table to complete the statement about when the total eclipse began in Cleveland, Ohio, on April 8, 2024. The table shows the start and end times of the total eclipse in four cities in the United States. According to the table, the total eclipse began at 3:13 p.m. in Cleveland, Ohio. Choice A is incorrect because the table indicates that 3:16 p.m. is when the total eclipse began in Erie, Pennsylvania, not in Cleveland, Ohio. Choice B is incorrect because the table indicates that 3:22 p.m. is when the total eclipse ended in Buffalo, New York, not when it began in Cleveland, Ohio. Choice D is incorrect because the table indicates that 3:29 p.m. is when the total eclipse ended in Burlington, Vermont, not when it began in Cleveland, Ohio.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "a81a6f89",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Hermit Crab Reactions to a Shell on a Beach\nLevel of shell vibration Percentage of crabs that tried to flip the shell over\nNone 70%\nGentle vibration 19%\nStrong vibration 0%\nPacific hermit crabs live in shells that they either find empty or take from another hermit crab. Biologists Louise Roberts and Mark Laidre noticed\nthat hermit crabs sometimes vibrate their shells and wondered if they do this to scare away other crabs. The researchers put a shell on a beach\nand set it up to remain still, gently vibrate, or strongly vibrate when another hermit crab approached it. They recorded how many of those crabs\ntried to flip the shell over, which is the first step in trying to take a shell from another crab.\nAccording to the table, what percentage of hermit crabs tried to flip the shell over when it was gently vibrating?",
+    "choices": {
+      "A": "0%",
+      "B": "35%",
+      "C": "70%",
+      "D": "19%"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it correctly identifies the percentage of hermit crabs that tried to flip over the gently vibrating shell. The table shows the percentage of hermit crabs that tried to flip a shell over at three different levels of shell vibration: none, gentle vibration, and strong vibration. The table shows that 19% of hermit crabs tried to flip the shell over when it was gently vibrating. Choice A is incorrect because the table shows that 0% is the percentage of crabs that tried to flip the shell over when it was strongly vibrating, not when it was gently vibrating. Choice B is incorrect because 35% does not appear anywhere in the table. The table shows the following percentages: 70%, 19%, and 0%. Based on the data in the table, the percentage of crabs that tried to flip the shell over when it was gently vibrating therefore cannot be 35%. Choice C is incorrect because the table shows that 70% is the percentage of crabs that tried to flip the shell over when there was no vibration, not when there was gentle vibration.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "17f2830f",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": "Hard",
+    "question": "Password strength meters (PSMs) provide real-time feedback to users during the password-creation process about how secure a potential\npassword is. PSMs often include \"nudges\"—design elements meant to encourage the creation of robust passwords. Other PSMs provide direct\nguidance on how to create strong passwords. A research team found that the strongest passwords resulted from a combination of these\napproaches. The team also found that the specific type of nudge (reciprocity, compensation, etc.) did not significantly affect user behavior. It\ntherefore follows that when creating passwords, users receiving ______\nWhich choice most logically completes the text?",
+    "choices": {
+      "A": "reciprocity nudges would not be expected to create stronger passwords than users receiving compensation nudges, although users receiving both direct guidance and reciprocity nudges would be expected to create stronger passwords than users receiving only reciprocity nudges.",
+      "B": "both direct guidance and reciprocity nudges would not be expected to create stronger passwords than users receiving reciprocity nudges only, although users receiving this combination would be expected to create stronger passwords than users receiving both direct guidance and compensation nudges.",
+      "C": "both compensation and reciprocity nudges would not be expected to create stronger passwords than users receiving reciprocity nudges only, although users receiving direct guidance would be expected to create stronger passwords than users receiving either type of nudge.",
+      "D": "direct guidance would not be expected to create stronger passwords than users receiving compensation nudges, although users receiving compensation nudges would be expected to create stronger passwords than users receiving reciprocity nudges."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most logically completes the text's discussion of password strength meters (PSMs). The text describes two types of features included in PSMs to help users create stronger passwords: nudges and direct guidance. The text indicates that reciprocity and compensation are two types of nudges, but that \"the specific type of nudge...did not significantly affect user behavior.\"Therefore, there is no reason to expect that users receiving reciprocity nudges would create stronger passwords than users receiving compensation nudges. The text also states that \"the strongest passwords resulted from a combination of\"nudges and direct guidance. This means that users receiving both direct guidance and reciprocity nudges would be expected to create stronger passwords than users who only received the reciprocity nudges. It therefore follows from the text, taken as a whole, that users receiving reciprocity nudges would not be expected to create stronger passwords than users receiving compensation nudges, although users receiving both direct guidance and reciprocity nudges would be expected to create stronger passwords than users receiving only reciprocity nudges. Choice B is incorrect because it directly contradicts the information in the text that \"the strongest passwords resulted from a combination of\" nudges and direct guidance. Furthermore, by implying that reciprocity nudges would result in stronger passwords than compensation nudges, it contradicts the information in the text that \"the specific type of nudge (reciprocity, compensation, etc.) did not significantly affect user behavior.\" Choice C is incorrect. The text does not discuss combining different types of nudges but just notes that \"the specific type of nudge (reciprocity, compensation, etc.) did not significantly affect user behavior.\"Nor does the text address the relative effectiveness of direct guidance versus nudges; rather, it merely indicates that \"the strongest passwords resulted from a combination of\"nudges and direct guidance. Choice D is incorrect because it directly contradicts the information in the text that \"the specific type of nudge (reciprocity, compensation, etc.) did not significantly affect user behavior.\"Because the type of nudge did not matter in terms of influencing user behavior, it therefore does not follow that users receiving compensation nudges would be expected to create stronger passwords than users receiving reciprocity nudges.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "4ee90e40",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "Zebras' stripes serve to keep away flies. This hypothesis has been supported by the results of several experiments. Recently, for example,\nresearcher Kaia J. Tombak and a team released flies into an enclosure containing uniform (nonstriped) and striped animal pelts. As expected,\nthe flies mostly avoided landing on the striped pelts.\nWhat does the text suggest about the flies in Tombak and her team's experiment?",
+    "choices": {
+      "A": "They proved difficult for Tombak and her team to observe.",
+      "B": "They behaved in ways that surprised Tombak and her team.",
+      "C": "They landed on all the animal pelts in the enclosure about the same number of times.",
+      "D": "They preferred landing on the uniform animal pelts in the enclosure."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most accurately describes the behavior of the flies in Tombak and her team's experiment as suggested by the text. The text indicates that Tombak and her team released flies into an enclosure containing both uniform (nonstriped) and striped animal pelts. According to the text, \"the flies mostly avoided landing on the striped pelts.\" If the flies avoided the striped pelts, they must have landed more frequently on the uniform pelts instead. In other words, the flies preferred landing on the uniform animal pelts in the enclosure. Choice A is incorrect because the text doesn't indicate that the flies were difficult to observe. The text describes what the flies did (avoided the striped pelts), which suggests that Tombak and her team were able to observe the flies' behavior. Choice B is incorrect because the text indicates the opposite: the flies' behavior was \"as expected\" and therefore not surprising. The text states that the hypothesis about stripes keeping away flies is supported by findings from several experiments and that Tombak and her team's experiment produced results consistent with expectations. Choice C is incorrect because the text indicates that the flies did not land on all pelts equally. The text states that \"the flies mostly avoided landing on the striped pelts,\" which means the flies landed on the striped pelts less than they landed on the uniform pelts, not the same number of times.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "cc21a85b",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "Anthropologists Paul Hooper, Bayarsaikhan Jamsranjav, and colleagues investigated changes in the number of agricultural camps used by\nnomadic pastoralists (sheep and cattle farmers) in the Khemchik region of western Tuva and the Darkhad region of northern Mongolia. Focusing\non both seasonal and geographical influences, the researchers concluded that the summer season showed the greatest range in camp numbers\nacross three terrains.\nWhich choice best describes data in the graph that support the researchers' conclusion?",
+    "choices": {
+      "A": "The summer saw both the highest number of camps overall, which occurred in the steppe terrain, and the lowest number of camps overall, which occurred in the river terrain.",
+      "B": "During the summer there were approximately 7 camps in the river terrain, whereas there were approximately 50 river-terrain camps during the fall.",
+      "C": "The mountain terrain had the highest number of camps in the summer and the lowest number of camps in the winter.",
+      "D": "During the summer there were nearly 80 camps in the mountain terrain, whereas there were only about 15 steppe-terrain camps during the spring."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it best describes data in the graph that support the researchers' conclusion that the summer season showed the greatest range in camp numbers across three terrains. According to the graph, during the summer the steppe terrain had nearly 80 camps (the highest number of camps for any terrain in any season), while the river terrain had approximately 7 camps (the lowest number of camps for any terrain in any season). This large spread between the highest and lowest number of camps in the same season supports the conclusion that the summer showed the greatest range across terrains. Choice B is incorrect because while the graph shows approximately 7 camps in the river terrain during the summer, comparing that value to the number of river-terrain camps during the fall addresses variation within one terrain across seasons rather than the range across terrains during the summer. The claim is also inaccurate; the graph shows that there were approximately 40, not 50, river-terrain camps during the fall. Choice C is incorrect because it focuses on which seasons have the highest and lowest number of camps for the mountain terrain, rather than describing the range in camp numbers across all three terrains during the summer. In addition, the graph shows that the reverse is true: the mountain terrain had the highest number of camps in the winter (around 55) and the lowest number of camps in the summer (just under 20). Choice D is incorrect because it compares values from two different seasons and terrains (summer mountain terrain and spring steppe terrain) rather than describing the range across terrains within the summer season. In addition, the numbers do not correspond with data in the graph: during the summer there were nearly 20, not 80, camps in the mountain terrain, and during the spring there were more than 20, not 15, camps in the steppe terrain.",
+    "hasGraph": true,
+    "graphTitle": "Number of camps | spring | fall | winter | Number of Camps by | Season and Terrain"
+  },
+  {
+    "id": "9269e673",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "In the Greek village of Pyrgi, the buildings are embellished with xysta, a traditional design featuring rows upon rows of carved geometric shapes\non the facades of buildings. Deeply rooted in Pyrgi's cultural history and handed down over generations, the techniques used for creating these\nprecise patterns involve mathematical principles and tools, such as compasses and rulers. Studying the history of xysta, therefore, has given\nresearchers an understanding of how mathematics has been used in this region dating to the medieval period.\nWhich choice best states the main idea of the text?",
+    "choices": {
+      "A": "The people of Pyrgi constructed xysta on their buildings to show an appreciation for mathematics.",
+      "B": "There is more academic interest in the tools the Pyrgi people use to construct xysta than in the appearance of xysta.",
+      "C": "The construction of xysta on buildings was first completed in the village of Pyrgi during the medieval period.",
+      "D": "Research on techniques used to construct xysta has helped reveal the role of mathematics in the culture of Pyrgi."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer because it most accurately states the main idea of the text. The text explains that xysta is a traditional geometric design used on buildings in the Greek village of Pyrgi. The text also indicates that \"the techniques used for creating\" xysta \"involve mathematical principles and tools, such as compasses and rulers.\" The text then states that \"studying the history of xysta, therefore, has given researchers an understanding of how mathematics has been used in this region.\" Thus, the main idea of the text is that research on techniques used to construct xysta has helped reveal the role of mathematics in the culture of Pyrgi. Choice A is incorrect. Although the text states that creating xysta involves mathematical principles and tools, it doesn't indicate that the construction of xysta was intended to show an appreciation for mathematics. While the text mentions that the techniques for creating xysta are part of Pyrgi's cultural history, the motivation for the creation of this design isn't addressed. Choice B is incorrect because while the text mentions that studying the history of xysta has helped researchers understand the use of mathematics dating to the medieval period in this region of Greece, the text doesn't discuss the levels of academic interest in different aspects of xysta design. Choice C is incorrect. Although the text mentions that studying xysta has provided an understanding of how mathematics was used \"dating to the medieval period,\" this detail alone doesn't establish that xysta construction first began in that period. In addition, the text doesn't focus on establishing when the first xysta were constructed; rather, its main idea is that research on xysta construction techniques has helped reveal the role of mathematics in the region that includes the village of Pyrgi.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "1011f91f",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Medium",
+    "question": "Researchers who examined data from radio-tagged southern sea otters (Enhydra lutris nereis) identified fitness benefits gained by otters that\nused tools. By using fixed stones as anvils, tool-using otters gained access to high-quality, hard-shelled prey (e.g., mussels and clams) that they\ncould usually not access through biting alone. Non-tool-using otters foraged abundant, energy-poor, easily extractable prey instead (e.g., snails).\nEven when easily processed prey were depleted, tool-using otters that processed mussels and clams were thus able to obtain their needed\nenergy resources and to do so without incurring tooth damage.\nWhat does the text most strongly suggest about southern sea otters in environments where snails, mussels, and clams are present?",
+    "choices": {
+      "A": "Those otters that do not use tools will likely have more robust health than those otters that do use tools.",
+      "B": "Those otters that consume mussels and clams without the use of tools will likely spend less time foraging than will those otters that use tools to access the same prey resources.",
+      "C": "Those otters that do not use tools will likely need to process larger amounts of prey to meet their energy requirements than will those otters that use tools.",
+      "D": "Those otters whose diet consists mainly of snails will likely exhibit less tooth damage than will those otters that use tools to consume mussels and clams."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it accurately describes what the text most strongly suggests about southern sea otters in areas with snails, mussels, and clams. The text indicates that otters can access \"hard-shelled prey (e.g., mussels and clams)\" by using tools while non-tool-using otters must rely on \"energy-poor, easily extractable prey instead (e.g., snails).\" By indicating that otters that don't use tools have to rely on eating prey that are poorer sources of energy than those eaten by tool-using otters, the text suggests that non-tool-using otters would need to extract and consume larger amounts of their prey to meet their energy needs than tool-using otters would. Choice A is incorrect. The text indicates that tool-using otters gain \"fitness benefits\" from accessing high-quality prey and avoiding tooth damage, suggesting that otters that do use tools are likely more robustly healthy than otters that don't use tools, not the other way around. Choice B is incorrect because the text doesn't indicate that otters can access mussels and clams both with and without tools but with different amounts of time needed for foraging; in fact, it states that otters usually can't access mussels and clams \"through biting alone,\" suggesting that they need to use tools to access those prey. Choice D is incorrect because the only point the text makes about effects on teeth is that tool-using otters were able to access mussels and clams \"without incurring tooth damage,\" which doesn't suggest that the teeth of tool-using otters would be more damaged than those of otters that don't use tools and rely on \"easily extractable prey.\"",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "995bbe7e",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence",
+    "difficulty": "Easy",
+    "question": "A student is using the graph for a class presentation on historic employment trends in the agriculture, hunting, and forestry sectors in two\nEuropean countries. The student notes that from 1995 to 2007 ______\nWhich choice most effectively uses data from the graph to complete the example?",
+    "choices": {
+      "A": "the number of employees working in these sectors decreased in the Czech Republic while remaining relatively steady in Austria.",
+      "B": "the number of employees working in these sectors increased in the Czech Republic.",
+      "C": "the majority of employees in Austria were working in these sectors.",
+      "D": "employment in these sectors remained stable in both Austria and the Czech Republic."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer because it most effectively uses data from the graph to complete the example about employment trends from 1995 to 2007. The graph presents the number of employees (in thousands) working in agriculture, hunting, and forestry in the Czech Republic and Austria from 1995 to 2013. According to the graph, employment in these sectors in the Czech Republic decreased from approximately 225 thousand in 1995 to approximately 125 thousand in 2007. During the same period, employment in Austria remained relatively steady at just under 25 thousand. Choice B is incorrect because the graph indicates that the number of employees working in these sectors in the Czech Republic decreased, not increased, from 1995 to 2007. Choice C is incorrect because the graph shows only the number of employees in these specific sectors, not the total number of employees in Austria; therefore, it does not provide information about what proportion of Austrian workers were employed in these sectors and whether they represented a majority. Choice D is incorrect because the graph indicates that employment in these sectors did not remain stable in the Czech Republic; rather, it decreased substantially from approximately 225 thousand to approximately 125 thousand between 1995 and 2007.",
+    "hasGraph": true,
+    "graphTitle": "Number of employees (in thousands) | Employment in Agriculture, Hunting, | and Forestry in the Czech Republic | and Austria, 1995–2013 | Year | Czech Republic"
+  },
+  {
+    "id": "c455810a",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Medium",
+    "question": "The following text is from Narcíso Tondreau's 1898 poem \"Yesterday and To-Day\" (translated by Agnes Blake Poor in 1918). The poem is about\nan old statue of the Greek goddess Venus, which now lies on the ground in a state of disrepair.\nHow long ago, by summer breezes fanned,\nHere stood the newborn Venus, fresh and fair;\nAll palpitating from the master's hand,\nThe last touch of his chisel lingering there.\n\"And surely this shall last!\" he proudly thought;\n\"Fixed in immortal marble is my fame!\"\nJust here, where human hand has surely wrought,\nSome crumbling letters may have spelled his name.\nIn the text, what does the speaker say that the artist believed about his sculpture?",
+    "choices": {
+      "A": "It would be carefully repaired when it inevitably begins to deteriorate.",
+      "B": "Its beauty would be recognized as surpassing that of other images of Venus.",
+      "C": "It would bring him enduring fame by withstanding time.",
+      "D": "It would be praised for its intricate details that he carefully chiseled."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it presents a statement about the artist's beliefs that is supported by the text. The speaker describes the artist's thoughts after completing the sculpture, stating that the artist \"proudly thought\" two things: \"And surely this shall last!\" and \"Fixed in immortal marble is my fame!\" These lines indicate that the artist believed his sculpture would endure over time (\"this shall last\") and that this permanence would in turn secure his lasting reputation (he asserts that his fame is \"fixed in immortal marble\"). In other words, the artist believed the sculpture would bring him enduring fame by withstanding time. Choice A is incorrect because the text doesn't indicate that the artist believed the sculpture would need repair. On the contrary, the artist believed the sculpture would \"surely...last\" and that his fame was \"fixed in immortal marble,\" quotations that emphasize the work's permanence rather than its potential deterioration and restoration. Choice B is incorrect because the text doesn't indicate that the artist believes that his sculpture would be recognized as more beautiful than other images of Venus. The artist's thoughts focus on the permanence of the sculpture and his enduring fame, not on comparisons to other works. Choice D is incorrect because the text doesn't indicate that the artist believed the sculpture would be praised for its intricate details. Although the text mentions \"the last touch of his chisel,\" the artist's statements emphasize the sculpture's permanence and his lasting fame, not its detailed craftsmanship.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "91999816",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": "Easy",
+    "question": "Guojun He and colleagues studied a food-delivery phone app that is popular in China. The researchers found that having \"no cutlery\"\nautomatically selected influences whether customers request disposable plastic utensils with their food orders. Based on their results, the\nresearchers concluded that this and other small changes to the app could reduce plastic waste in China by as much as 3.26 million metric tons\nper year.\nAccording to the text, which choice best describes a conclusion He and colleagues drew from their study?",
+    "choices": {
+      "A": "Food-delivery apps that prevent customers from requesting cutlery are becoming more popular.",
+      "B": "Customers who understand how food-delivery apps work make more environmentally friendly choices.",
+      "C": "Small changes to how a food-delivery app works can greatly lower plastic waste.",
+      "D": "Production of plastic waste in China is likely to increase in the near future."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer because it presents a statement about He and colleagues'conclusion that is supported by the text. The text indicates that He and colleagues studied how a small change to a food-delivery phone app—making the default choice for each order \"no cutlery\"—affects how frequently customers request plastic cutlery. The text then says that the researchers'results led them to conclude that \"small changes to the app could reduce plastic waste in China\"by up to 3.26 million metric tons per year. In other words, the researchers concluded that small changes to how a food-delivery app works can greatly lower plastic waste. Choice A is incorrect because the text doesn't discuss the popularity of food-delivery apps, nor does it discuss apps that prevent customers from requesting cutlery. Although the app that was studied can be adjusted so that \"no cutlery\"is the default option, the text implies that customers using the app can still request cutlery. Choice B is incorrect. Although the text discusses an environmentally friendly change to a food-delivery app, this reflects a choice made by researchers, not by consumers. In addition, the text doesn't address customers'understanding of how food- delivery phone apps work. Choice D is incorrect because the text doesn't address whether plastic waste in China is projected to increase in the future. Instead, the text describes how plastic waste in China could be reduced by making a small change to a food-delivery phone app.",
+    "hasGraph": false,
+    "graphTitle": ""
   }
 ]
