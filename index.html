@@ -73,6 +73,22 @@
   .left p:last-child { margin-bottom: 0; }
   .left u { text-decoration: underline; text-underline-offset: 3px; }
 
+  /* dual-text (Cross-Text Connections) */
+  .text-block {
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px 16px;
+    margin-bottom: 14px;
+    background: #fff;
+  }
+  .text-block:last-child { margin-bottom: 0; }
+  .text-label {
+    font-size: 10px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: .6px; color: var(--blue);
+    padding-bottom: 8px; margin-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
   /* graph/table image */
   .chart-img {
     display: block;
@@ -825,19 +841,34 @@ function renderQ() {
   document.getElementById('rightPanel').scrollTop = 0;
 }
 
-function passageHtml(text, underlinedSentence) {
+function passageContent(text, ul) {
   const joined = text.replace(/\n/g, ' ').trim();
-  if (underlinedSentence) {
-    const idx = joined.indexOf(underlinedSentence);
+  if (ul) {
+    const ulNorm = ul.replace(/\n/g, ' ');
+    const idx = joined.indexOf(ulNorm);
     if (idx !== -1) {
-      return '<p>' +
-        esc(joined.slice(0, idx)) +
-        '<u>' + esc(joined.slice(idx, idx + underlinedSentence.length)) + '</u>' +
-        esc(joined.slice(idx + underlinedSentence.length)) +
-        '</p>';
+      return esc(joined.slice(0, idx)) +
+        '<u>' + esc(joined.slice(idx, idx + ulNorm.length)) + '</u>' +
+        esc(joined.slice(idx + ulNorm.length));
     }
   }
-  return '<p>' + esc(joined) + '</p>';
+  return esc(joined);
+}
+
+function passageHtml(text, ul) {
+  return '<p>' + passageContent(text, ul) + '</p>';
+}
+
+function dualTextHtml(text, ul) {
+  const t1m = text.match(/^Text 1\s*\n([\s\S]*?)(?=\nText 2\b)/);
+  const t2m = text.match(/\nText 2\s*\n([\s\S]*)/);
+  if (!t1m || !t2m) return passageHtml(text, ul);
+  const t1 = t1m[1].trim(), t2 = t2m[1].trim();
+  const ulNorm = ul ? ul.replace(/\n/g, ' ') : null;
+  const ul1 = ulNorm && t1.replace(/\n/g,' ').includes(ulNorm) ? ul : null;
+  const ul2 = ulNorm && !ul1 ? ul : null;
+  return `<div class="text-block"><div class="text-label">Text 1</div><p>${passageContent(t1, ul1)}</p></div>` +
+         `<div class="text-block"><div class="text-label">Text 2</div><p>${passageContent(t2, ul2)}</p></div>`;
 }
 
 function renderLeft(q) {
@@ -855,33 +886,49 @@ function renderLeft(q) {
     panel.innerHTML = html;
   } else {
     const passage = getPassage(q.question);
-    panel.innerHTML = passageHtml(passage, ul);
+    const isDual = /^Text 1\b/.test(passage.trim()) && /\nText 2\b/.test(passage);
+    panel.innerHTML = isDual ? dualTextHtml(passage, ul) : passageHtml(passage, ul);
   }
+}
+
+const PROMPT_STARTERS = /^(Based on|Which choice|What choice|How would|According to|Both |If |The student|A student|While researching|Using |In order|Suppose )/i;
+
+function findPromptStart(lines) {
+  // Find the index of the last line ending with ? or containing ______
+  let endIdx = -1;
+  for (let i = lines.length - 1; i >= 0; i--) {
+    const l = lines[i].trim();
+    if ((l.endsWith('?') || l.includes('______')) && l.length < 300) { endIdx = i; break; }
+  }
+  if (endIdx === -1) return lines.length - 1;
+  // If the end line already opens with a question phrase, it's the full prompt on one line
+  if (PROMPT_STARTERS.test(lines[endIdx].trim())) return endIdx;
+  // Otherwise walk backward to find the wrapped start of the prompt
+  let startIdx = endIdx;
+  while (startIdx > 0) {
+    const prev = lines[startIdx - 1].trim();
+    if (!prev) break;
+    if (PROMPT_STARTERS.test(prev)) { startIdx--; break; }
+    if (/[.""')\]]$/.test(prev)) break;
+    startIdx--;
+  }
+  return startIdx;
 }
 
 function getPrompt(text) {
   const lines = text.trim().split('\n');
+  const startIdx = findPromptStart(lines);
+  let endIdx = lines.length - 1;
   for (let i = lines.length - 1; i >= 0; i--) {
     const l = lines[i].trim();
-    if (l.endsWith('?') && l.length < 300) return l;
+    if ((l.endsWith('?') || l.includes('______')) && l.length < 300) { endIdx = i; break; }
   }
-  for (let i = lines.length - 1; i >= 0; i--) {
-    const l = lines[i].trim();
-    if (l.includes('______') && l.length < 300) return l;
-  }
-  return lines[lines.length - 1]?.trim() || '';
+  return lines.slice(startIdx, endIdx + 1).join(' ').trim();
 }
 
 function getPassage(text) {
-  // Everything before the final question prompt line
   const lines = text.trim().split('\n');
-  for (let i = lines.length - 1; i >= 0; i--) {
-    const l = lines[i].trim();
-    if ((l.endsWith('?') || l.includes('______')) && l.length < 240) {
-      return lines.slice(0, i).join('\n').trim();
-    }
-  }
-  return text.trim();
+  return lines.slice(0, findPromptStart(lines)).join('\n').trim();
 }
 
 function renderChoices(q) {
