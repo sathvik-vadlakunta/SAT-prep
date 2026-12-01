@@ -11,7 +11,7 @@ import os
 import tempfile
 from PIL import Image
 
-PDF_PATH = os.path.expanduser("~/Downloads/questionbank-export-2026-9-13.pdf")
+PDF_PATH = os.path.expanduser("~/Downloads/questionbank-export-2026-11-30 (2).pdf")
 GRAPHS_DIR = os.path.join(os.path.dirname(__file__), "graphs")
 QUESTIONS_JSON = os.path.join(os.path.dirname(__file__), "questions.json")
 DPI = 130
@@ -140,9 +140,10 @@ def main():
         questions = json.load(f)
 
     # --- Pass 1: detect and patch text-table questions ---
+    # Only patch questions that exist in the current PDF so we can render images.
     patched = 0
     for q in questions:
-        if q.get('hasGraph'):
+        if q.get('hasGraph') or q['id'] not in qid_to_page:
             continue
         is_tbl, passage = detect_text_table(q['question'])
         if is_tbl:
@@ -166,7 +167,10 @@ def main():
 
         out = os.path.join(GRAPHS_DIR, f"{qid}.png")
 
-        # Force re-extract if already exists (to apply new crop logic)
+        # Skip if image already exists and graphImage is already set
+        if os.path.exists(out) and q.get('graphImage'):
+            continue
+
         cropped = render_page_crop(page)
         if cropped:
             cropped.save(out, "PNG", optimize=True)
