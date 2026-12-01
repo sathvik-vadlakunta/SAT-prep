@@ -38,6 +38,25 @@
     "graphTitle": ""
   },
   {
+    "id": "eeb02aec",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Hard",
+    "question": "In quantum physics, Karen Barad's theory of agential realism—which emphasizes the entanglement, or \"intra-action,\"of human and nonhuman\nactors—is a foundational rebuke to the dualistic subject-object divide that has undergirded scientific epistemology for centuries. ______ Barad's\ntheory presents a paradigmatic shift in the scientific understanding of reality and the quantum world.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "That said,",
+      "B": "As such,",
+      "C": "By contrast,",
+      "D": "For example,"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. \"As such\"logically signals that the claim in this sentence—that Barad's theory presents a paradigmatic shift in scientific understanding—follows directly from the previous information about her theory: as a foundational rebuke to the subject-object divide undergirding traditional scientific epistemology, the theory presents a paradigmatic shift. Choice A is incorrect because \"that said\"illogically signals that the paradigmatic shift in scientific understanding described in this sentence is an exception to or qualification of the previous sentence's claim about Barad's theory representing a rebuke to traditional scientific epistemology. Instead, the sentence follows directly from that claim, showing what the theory does. Choice C is incorrect because \"by contrast\"illogically signals that the paradigmatic shift in scientific understanding described in this sentence contrasts with the previous sentence's claim about Barad's theory representing a rebuke to traditional scientific epistemology. Instead, the sentence follows directly from that claim, showing what the theory does. Choice D is incorrect because \"for example\"illogically signals that the paradigmatic shift in scientific understanding described in this sentence exemplifies how Barad's theory serves as a foundational rebuke to traditional epistemology. Instead, the sentence follows directly from that claim, showing what the theory does.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "e0bd4f8a",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -110,6 +129,25 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. \"More often\"logically signals that the historical outcome in this clause—dust bowl migrants'relocation within the Great Plains region—was more common than the movement to California described in many historical accounts. Choice A is incorrect because \"for this reason\"illogically signals that the historical outcome in this clause was caused by either the narrative about widespread movement to California or the 2016 study's complication of that narrative. Instead, dust bowl migrants'regional relocation was found to be more common than the movement to California described in many historical accounts. Choice C is incorrect because \"additionally\" illogically signals that the historical outcome in this clause merely adds to either the narrative about widespread movement to California or the 2016 study's complication of that narrative. Instead, dust bowl migrants'regional relocation was found to be more common than the movement to California described in many historical accounts. Choice D is incorrect because \"nevertheless\"illogically signals that the historical outcome in this clause is true despite either the narrative about widespread movement to California or the 2016 study's complication of that narrative. While the findings about dust bowl migrants'regional relocation did challenge the previous narrative, they did not challenge the study's findings, and this choice creates a confusing ambiguity. Instead, dust bowl migrants'regional relocation was found to be more common than the movement to California described in many historical accounts.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "47ab9648",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "Artists'palettes—the surfaces on which painters arrange and mix their paints—can provide valuable insights into the painters'creative\nprocesses. In her 2024 book The Artist's Palette, Alexandra Loske analyzes the palettes of 50 different painters across 500 years. ______ Loske\nreveals clues about the techniques and practices of such artists as Kerry James Marshall, Artemisia Gentileschi, and Vincent van Gogh.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "In doing so,",
+      "B": "Lastly,",
+      "C": "However,",
+      "D": "In comparison,"
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer. \"In doing so\"logically signals that the information in this sentence—that Loske reveals clues about artists' techniques and practices—is an outcome or result of the action described in the previous sentence: her analysis of painters'palettes. The transition correctly refers back to the act of analysis as the means through which these clues are revealed. Choice B is incorrect because \"lastly\"illogically signals that the information about Loske revealing clues about artists'techniques is the final point in a series. No such series has been established in the text. Instead, the clues that Loske reveals are a direct result of her analysis. Choice C is incorrect because \"however\"illogically signals that the information about Loske revealing clues about artists'techniques contrasts with the previous information about her analysis of artists'palettes. Instead, those clues are a direct result of her analysis. Choice D is incorrect because \"in comparison\"illogically signals that the information about Loske revealing clues about artists'techniques is being compared to the previous information about her analysis of artists'palettes. Instead, those clues are a direct result of her analysis.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -645,6 +683,25 @@
     "graphTitle": ""
   },
   {
+    "id": "ca0042b9",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Hard",
+    "question": "In the early 1900s, sculptor and collector Gertrude Whitney was one of the foremost champions of avant-garde art, helping many US avant-garde\nartists gain publicity and exposure. ______ Whitney offered to donate more than 500 avant-garde works to be displayed at a leading New York\nmuseum, but the museum said no—so she opened her own, the Whitney Museum of American Art.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "In other words,",
+      "B": "In contrast,",
+      "C": "Granted,",
+      "D": "To this end,"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. \"To this end\"logically signals that the information in this sentence—that Whitney offered to donate works to a museum and eventually opened her own—describes actions taken to achieve the previously mentioned goal of helping avant-garde artists gain exposure. Choice A is incorrect because \"in other words\"illogically signals that the information about Whitney's donation offer and museum founding is a paraphrase or restatement of the previously mentioned goal of helping avant-garde artists gain exposure. Instead, the sentence describes specific actions taken to achieve that goal. Choice B is incorrect because \"in contrast\"illogically signals that the information about Whitney's donation offer and museum founding contrasts with the previously mentioned goal of helping avant-garde artists gain exposure. Instead, the sentence describes specific actions taken to achieve that goal. Choice C is incorrect because \"granted\"illogically signals that the information about Whitney's donation offer and museum founding qualifies or contrasts with the previously mentioned goal of helping avant-garde artists gain exposure. Instead, the sentence describes specific actions taken to achieve that goal.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "326017ce",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -831,6 +888,25 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. \"Undermining this explanation\"logically signals that the information in this sentence—that adult Chelonibia testudinaria showed behavior consistent with self-initiated locomotion—undermines or weakens the previous explanation that barnacle movement was a result of passive displacement by water currents. Choice A is incorrect because \"contrary to this phenomenon\"illogically signals that the information in this sentence about barnacles exhibiting behavior consistent with self-initiated locomotion opposes the previous information about barnacles shifting slightly in position over time. Instead, the sentence undermines or weakens the previous claim about passive displacement. That is, the sentence doesn't oppose the fact that the barnacles shifted position: it challenges the previous sentence's explanation for the movement. Choice C is incorrect because \"drawing a similar conclusion\"illogically signals that the information in this sentence about barnacles exhibiting behavior consistent with self-initiated locomotion is similar to the previous conclusion that barnacle movement is the result of passive displacement. Instead, the sentence undermines or weakens the previous sentence's explanation for how the barnacles moved. Choice D is incorrect because \"confirming this hypothesis\"illogically signals that the information in this sentence about barnacles exhibiting behavior consistent with self-initiated locomotion confirms the hypothesis in the previous sentence that the barnacle movement was the result of passive displacement. Instead, the sentence undermines or weakens the previous sentence's explanation for how the barnacles moved.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "2a882e04",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "In a theater-in-the-round, the stage is surrounded on all sides by the audience. This means that the play must remain visible from all angles.\n______ plays performed in-the-round often use minimal sets and scenery, so the view of the actors is not blocked.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "For this reason,",
+      "B": "By contrast,",
+      "C": "Instead,",
+      "D": "Next,"
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer. \"For this reason\"logically signals that the information in this sentence—that plays performed in-the-round often use minimal sets and scenery so the view of the actors is not blocked—is a consequence or result of the need for plays to remain visible from all angles. Choice B is incorrect because \"by contrast\"illogically signals that using minimal sets and scenery to avoid blocking actors contrasts with the need for plays to remain visible from all angles. Instead, the sentence describes a consequence of the need for visibility. Choice C is incorrect because \"instead\"illogically signals that using minimal sets and scenery to avoid blocking actors is an alternative to the need for plays to remain visible from all angles. Instead, the sentence describes a consequence of the need for visibility. Choice D is incorrect because \"next\"illogically signals that using minimal sets and scenery to avoid blocking actors is the next, and distinctly separate, step in a process that follows the need for plays to remain visible from all angles. Instead, the sentence describes a direct consequence of the need for visibility.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -1059,6 +1135,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"Actually\"logically signals that the information in this sentence—that the entry fee is charged per person—corrects the assumption described in the previous sentence that the fee is charged per vehicle. Choice A is incorrect because \"consequently\"illogically signals that the fee being charged per person is a consequence of visitors assuming the fee is charged per vehicle. Instead, the sentence corrects that assumption. Choice B is incorrect because \"second\"illogically signals that the fee being charged per person is a second point in a series following the previous information about what visitors assume. Instead, the sentence corrects that assumption. Choice C is incorrect because \"moreover\"illogically signals that the fee being charged per person is merely an additional fact related to the previous information about what visitors assume. Instead, the sentence corrects that assumption.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "a9b631bd",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nKumiko is a Japanese woodworking technique in which thin strips of wood are interlaced to create latticed panels that incorporate\nintricate patterns.\nThese wooden strips are fit together without the use of nails or other fasteners.\nMany of the geometric patterns used in kumiko designs are inspired by elements from nature.\nThe overlapping hexagons of the kikko pattern resemble a tortoise's shell.\nThe curved fan shapes of the seigaiha pattern resemble ocean waves.\nThe student wants to make and support a claim about the inspiration for kumiko patterns. Which choice most effectively uses relevant\ninformation from the notes to accomplish this goal?",
+    "choices": {
+      "A": "Often resembling elements from nature, kumiko patterns are formed by fitting thin strips of wood together without the use of nails.",
+      "B": "Like the seigaiha pattern's curved fan shapes, which resemble ocean waves, many of the geometric patterns used in kumiko designs are inspired by elements from nature.",
+      "C": "The tortoiseshell-like overlapping hexagons of the kikko pattern are inspired by wooden strips from nature.",
+      "D": "The kumiko woodworking technique is used to create latticed panels with geometric designs, like overlapping hexagons, out of thin strips of wood."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence makes and supports a claim about the inspiration for kumiko patterns, claiming that many patterns are inspired by nature and citing the seigaiha pattern's resemblance to ocean waves as support. Choice A is incorrect. While the sentence mentions that kumiko patterns resemble elements from nature, it primarily focuses on how the patterns are formed; it doesn't effectively support a claim about the patterns' inspiration. Choice C is incorrect. While the sentence mentions that the kikko pattern resembles a tortoise's shell, it misrepresents information from the notes; the pattern is inspired by the shape of a tortoise's shell, not by \"wooden strips from nature.\" Choice D is incorrect. The sentence describes the kumiko woodworking technique; it doesn't make and support a claim about the inspiration for kumiko patterns.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -1348,6 +1443,25 @@
     "graphTitle": ""
   },
   {
+    "id": "75560b0b",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nIgneous rock is one of the three main types of rock.\nIt is formed when molten rock, known as magma or lava, cools.\nIntrusive igneous rock forms when molten rock cools deep within Earth's crust.\nExtrusive igneous rock forms when molten rock exits Earth's crust and cools on the surface.\nAcadia National Park in Maine contains examples of intrusive igneous rock.\nCrater Lake National Park in Oregon contains examples of extrusive igneous rock.\nThe student wants to contrast how the igneous rock at the two national parks formed. Which choice most effectively uses relevant information\nfrom the notes to accomplish this goal?",
+    "choices": {
+      "A": "Acadia National Park contains examples of intrusive igneous rock; the other type of igneous rock is called extrusive igneous rock.",
+      "B": "Acadia National Park's igneous rock formed from molten rock that cooled deep within Earth's crust, whereas Crater Lake National Park's igneous rock formed from molten rock that cooled after it exited Earth's crust.",
+      "C": "Acadia National Park and Crater Lake National Park both contain igneous rock, which is formed when molten rock cools.",
+      "D": "Two types of igneous rock, which is formed when molten rock cools, are intrusive igneous rock and extrusive igneous rock, both of which can be found in national parks."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence contrasts how the igneous rock at the two national parks formed, noting that Acadia's rock formed from molten rock that cooled deep within Earth's crust while Crater Lake's rock formed from molten rock that cooled after exiting Earth's crust. Choice A is incorrect. While the sentence mentions Acadia and intrusive igneous rock, it doesn't mention Crater Lake or contrast how the rock at the two parks formed. Choice C is incorrect. The sentence emphasizes a similarity between the two parks (both contain igneous rock); it doesn't contrast how the igneous rock at the two parks formed. Choice D is incorrect. The sentence makes a general statement about the two types of igneous rock; it doesn't contrast how the igneous rock at the two specific national parks formed.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "bb275f0d",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -1401,6 +1515,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"As a result\"logically signals that the claim in this sentence—that spiders can cling to and climb almost any surface —is because of the previous information about the bonding properties of spiders'spatulae. Choice A is incorrect because \"for instance\"illogically signals that the claim in this sentence exemplifies the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders'spatulae. Choice B is incorrect because \"however\"illogically signals that the claim in this sentence contrasts with the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders'spatulae. Choice C is incorrect because \"similarly\"illogically signals that the claim in this sentence is similar to, but separate from, the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders'spatulae.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "a4418185",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Hard",
+    "question": "While researching a topic, a student has taken the following notes:\nCarbon can exist in several distinct structural forms called allotropes.\nGraphite is a carbon allotrope.\nGraphite is composed of stacked graphene sheets.\nEach graphene sheet is composed of carbon atoms arranged in a flat honeycomb pattern.\nCarbon nanotubes are carbon allotropes.\nThey are composed of one or more graphene sheets wrapped into a cylindrical shape.\nThe student wants to emphasize a difference between carbon nanotubes and graphite. Which choice most effectively uses relevant information\nfrom the notes to accomplish this goal?",
+    "choices": {
+      "A": "Unlike carbon nanotubes, which are composed of sheets of carbon atoms arranged in a flat honeycomb pattern, graphite is a cylindrical carbon allotrope.",
+      "B": "Composed of sheets wrapped into a cylindrical shape, carbon nanotubes contrast with graphite, a carbon allotrope composed of graphene sheets.",
+      "C": "Graphite and carbon nanotubes are allotropes composed of stacked or wrapped graphene sheets, but carbon can exist in several distinct structural forms.",
+      "D": "The graphene sheets in graphite are stacked, whereas in carbon nanotubes, they form a cylinder."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. The sentence emphasizes a difference between carbon nanotubes and graphite, noting that the graphene sheets in graphite are stacked, whereas the graphene sheets in carbon nanotubes form a cylinder. Choice A is incorrect. The sentence misrepresents information from the notes by describing graphite as cylindrical and by attributing the flat honeycomb pattern to nanotubes rather than to graphene sheets. Choice B is incorrect. The sentence doesn't emphasize a difference between nanotubes and graphite; while it states that there is a contrast between the two, it describes graphite only as \"a carbon allotrope composed of graphene sheets,\" which is also true of carbon nanotubes. Choice C is incorrect because, in mentioning only that graphite and carbon nanotubes are \"composed of stacked or wrapped graphene sheets,\" the sentence doesn't emphasize the difference between the two structural forms (graphite is stacked, while carbon nanotubes are wrapped).",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -1538,6 +1671,25 @@
     "graphTitle": ""
   },
   {
+    "id": "f9f906d3",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\n1905: US astronomer Percival Lowell begins searching beyond Neptune for a mysterious planet he calls \"Planet X.\"\n1916: Lowell dies but leaves money to upgrade his observatory.\n1929: A new telescope is built at the observatory.\nFebruary 1930: Observatory assistant Clyde Tombaugh records the first photographic evidence of Planet X.\nMarch 1930: Astronomers rename Planet X, calling it Pluto to honor Lowell (the first two letters are Lowell's initials, PL).\nThe student wants to specify Percival Lowell's contributions to the discovery of Pluto. Which choice most effectively uses relevant information\nfrom the notes to accomplish this goal?",
+    "choices": {
+      "A": "In 1930, Lowell became the first person to record photographic evidence of Pluto, known at the time as Planet X.",
+      "B": "Lowell began the search for Pluto in 1905 and later left money to upgrade the observatory where it was discovered in 1930.",
+      "C": "After a new telescope was built at Lowell's observatory in 1929, Clyde Tombaugh recorded the first photographic evidence of Planet X, later renamed Pluto.",
+      "D": "Astronomers renamed Planet X in 1930 to honor Lowell for his contributions to the discovery of Pluto."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence specifies Percival Lowell's contributions to the discovery of Pluto, noting that he began the search in 1905 and left money to upgrade the observatory where Pluto was later discovered. Choice A is incorrect. The sentence misrepresents information from the notes; Clyde Tombaugh, not Lowell, recorded the first photographic evidence of Pluto in 1930. Choice C is incorrect. The sentence describes Tombaugh's contribution to the discovery of Pluto and merely mentions that it occurred at Lowell's observatory; it doesn't specify Lowell's contributions to the discovery. Choice D is incorrect. While the sentence mentions that Lowell was honored for his contributions, it doesn't specify what those contributions were.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "28c7a762",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -1610,6 +1762,25 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. The sentence presents the study, describing it as a 2013 analysis of Quanhucun cat bone fragments, and its conclusions, indicating what the analysis suggests about cat domestication in Quanhucun. Choice A is incorrect because the sentence focuses on the study's methodology; it doesn't present conclusions from the study. Choice C is incorrect. While the sentence provides a general overview of the study, it doesn't present conclusions from the study. Choice D is incorrect. The sentence describes a finding from the study; it doesn't present conclusions from the study.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "1e366fd3",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nThe Schomburg Center for Research in Black Culture is a research library in New York City.\nIt was named for Arturo Alfonso Schomburg.\nIt was founded in 1925.\nThe student wants to indicate the year the Schomburg Center was founded. Which choice most effectively uses relevant information from the\nnotes to accomplish this goal?",
+    "choices": {
+      "A": "The Schomburg Center was named for Arturo Alfonso Schomburg.",
+      "B": "The Schomburg Center was founded in 1925.",
+      "C": "The Schomburg Center is a research library.",
+      "D": "The Schomburg Center is located in New York City."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence indicates the year the Schomburg Center was founded, noting that it was founded in 1925. Choice A is incorrect. The sentence indicates who the Schomburg Center was named for; it doesn't indicate the year the center was founded. Choice C is incorrect. The sentence indicates what the Schomburg Center is; it doesn't indicate the year the center was founded. Choice D is incorrect. The sentence indicates the location of the Schomburg Center; it doesn't indicate the year the center was founded.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -1956,6 +2127,25 @@
     "graphTitle": ""
   },
   {
+    "id": "67c8c2bf",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nThe willow oak is a species of deciduous tree.\nIts scientific name is Quercus phellos.\nIt is native to the Southeastern ecoregion of the US.\nThe student wants to indicate which ecoregion the willow oak is native to. Which choice most effectively uses relevant information from the\nnotes to accomplish this goal?",
+    "choices": {
+      "A": "The willow oak (Quercus phellos) is a species of deciduous tree.",
+      "B": "Deciduous trees are native to several ecoregions of the US.",
+      "C": "The willow oak is native to the Southeastern ecoregion of the US.",
+      "D": "The willow oak's scientific name is Quercus phellos."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. The sentence indicates which ecoregion the willow oak is native to, noting that it is native to the Southeastern ecoregion of the US. Choice A is incorrect. The sentence identifies the willow oak as a deciduous tree and provides its scientific name; it doesn't indicate which ecoregion the willow oak is native to. Choice B is incorrect. The sentence makes a general claim about deciduous trees; it doesn't indicate which ecoregion the willow oak is native to. Choice D is incorrect. The sentence provides the willow oak's scientific name; it doesn't indicate which ecoregion the willow oak is native to.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "23da9791",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -2070,6 +2260,63 @@
     "graphTitle": ""
   },
   {
+    "id": "0b101671",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Hard",
+    "question": "While researching a topic, a student has taken the following notes:\nLinguistic typologists classify and compare languages according to their structural features.\nOne such structure is word order, or the way subjects (S), verbs (V), and objects (O) are typically arranged in a sentence.\nEnglish employs an SVO word order (e.g., Cows eat grass).\nBengali employs an SOV word order (e.g., Cows grass eat).\nFilipino employs a VSO word order (e.g., Eat cows grass).\n87% of the world's languages are classified as either SVO or SOV .\nThe student wants to make a generalization about how word order is employed across languages. Which choice most effectively uses relevant\ninformation from the notes to accomplish this goal?",
+    "choices": {
+      "A": "The way in which subjects, verbs, and objects are typically arranged in a sentence is also called word order.",
+      "B": "Word order is one of the structural features by which linguistic typologists classify and compare the world's languages.",
+      "C": "Linguistic typologists analyze and compare how word order is employed across languages.",
+      "D": "The majority of languages place the subject of a sentence before the verb and object."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. The sentence makes a generalization about how word order is employed across languages, noting that the majority of languages place the subject before the verb and object (since 87% use SVO or SOV order). Choice A is incorrect. The sentence defines the term \"word order\"; it doesn't make a generalization about how word order is employed across languages. Choice B is incorrect. The sentence describes how linguistic typologists use word order; it doesn't make a generalization about how word order is employed across languages. Choice C is incorrect. The sentence describes what linguistic typologists do; it doesn't make a generalization about how word order is employed across languages.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "e129b1f4",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "A citizen of the Blackfeet Nation, Francis Guardipee was born on his tribe's reservation in Montana. After studying anthropology at the University\nof Washington, he returned home, where in 1916 he founded the first all-Native troop of the Boy Scouts. ______ Guardipee was one of the first\nNative people to become a park ranger at Montana's Glacier National Park in 1932.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Nevertheless,",
+      "B": "Earlier,",
+      "C": "In addition,",
+      "D": "Specifically,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"In addition\"logically signals that the information in this sentence—that Guardipee became one of the first Native park rangers in 1932—is another significant event in his life, continuing the previous timeline of events that occurred prior to and during 1916. Choice A is incorrect because \"nevertheless\"illogically signals that the information in this sentence about Guardipee becoming a park ranger is true despite previous information about him founding the first all-Native Boy Scout troop. Instead, Guardipee's becoming one of the first Native park rangers in 1932 is another significant event in his life, continuing the previous timeline of events that occurred prior to and during 1916. Choice B is incorrect because \"earlier\"illogically signals that the information in this sentence indicates Guardipee became a park ranger earlier in a chronological sequence than the events described in the previous sentence. Instead, Guardipee's becoming one of the first Native park rangers in 1932 is another significant event in his life, continuing the previous timeline of events that occurred prior to and during 1916. Choice D is incorrect because \"specifically\"illogically signals that the information in this sentence provides specific, precise details elaborating on information in the previous sentence about Guardipee's founding the first all-Native Boy Scout troop. Instead, Guardipee's becoming one of the first Native park rangers in 1932 is another significant event in his life, continuing the previous timeline of events that occurred prior to and during 1916.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "35f02faf",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "Using LiDAR (Light Detection and Ranging) technology, Tulane University archaeologists scanned and mapped the ancient Maya city of Tikal,\nwhich lies deep in the Guatemalan rainforest. Some of Tikal's old stones are intertwined with the roots of surrounding trees, rendering parts of\nthe complex physically inaccessible to researchers. ______ the LiDAR's penetrating light waves were the only way to reveal some previously\nunknown aspects of the Maya city.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Afterward,",
+      "B": "Similarly,",
+      "C": "Specifically,",
+      "D": "Hence,"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. \"Hence\"logically signals that the information in this sentence—that LiDAR's penetrating light waves were the only way to reveal some aspects of the city—is a result or consequence of the previous information about parts of Tikal being physically inaccessible to researchers. Choice A is incorrect because \"afterward\"illogically signals that the information about LiDAR being the only way to reveal aspects of the city is an event that occurred later in a chronological sequence than the site's inaccessibility. However, that inaccessibility is a current, ongoing state, and needing to use LiDAR is a consequence of it. Choice B is incorrect because \"similarly\"illogically signals that the information about LiDAR being the only way to reveal aspects of the city is similar to the previous information about the site's inaccessibility. Instead, needing to use LiDAR is a consequence of that inaccessibility. Choice C is incorrect because \"specifically\"illogically signals that the information about LiDAR being the only way to reveal aspects of the city provides specific details elaborating on the previous information about the site's inaccessibility. Instead, needing to use LiDAR is a consequence of that inaccessibility.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "8432a140",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -2085,6 +2332,44 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. We're asked to select the sentence that \"introduce[s] the scientist and her field of study.\" This choice introduces scientist Camille Jazmin Gaynus as a marine biologist and explains what marine life she studies. Choice A is incorrect. This choice doesn't mention Camille Jazmin Gaynus, so it fails to \"introduce the scientist.\" Choice C is incorrect. This choice doesn't mention Camille Jazmin Gaynus, so it fails to \"introduce the scientist.\" Choice D is incorrect. This choice mentions Camille Jazmin Gaynus, but it doesn't identify her as a marine biologist. It says she \"knows well\" about coral reefs, but doesn't identify her expertise as a \"field of study.\"",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "5144d7df",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nCapillary action is a process that allows liquids to flow upward against the force of gravity.\nIt occurs in extremely narrow spaces where surface forces are stronger than gravitational forces.\nIt is an important biological process in trees and human bodies.\nScience writer Serena Alagappan writes, \"Capillary action...is crucial to the sound functioning of our bodies and our environment. Surely it\nis something to marvel at.\"\nThe student wants to quote Alagappan to emphasize the biological importance of capillary action. Which choice most effectively uses relevant\ninformation from the notes to accomplish this goal?",
+    "choices": {
+      "A": "Occurring in trees and human bodies alike, capillary action is a process that allows liquids to flow upward.",
+      "B": "A process that allows liquids to flow upward, capillary action is, as Serena Alagappan writes, \"crucial to the sound functioning of our bodies and our environment.\"",
+      "C": "\"Surely it is something to marvel at,\" Serena Alagappan writes about the process.",
+      "D": "Serena Alagappan writes about the \"marvel\" of capillary action, a process that occurs in extremely narrow spaces where surface forces are stronger than gravitational forces."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence quotes Alagappan to emphasize the biological importance of capillary action, noting that capillary action is \"crucial to the sound functioning of our bodies and our environment.\" Choice A is incorrect. While the sentence mentions the biological relevance of capillary action (noting that it occurs in trees and human bodies), it doesn't quote Alagappan. Choice C is incorrect. While the sentence quotes Alagappan, the quoted portion expresses general admiration for an unspecified process; it doesn't emphasize the biological importance of capillary action specifically. Choice D is incorrect. While the sentence quotes Alagappan and mentions capillary action, it explains how capillary action occurs rather than emphasizing its biological importance.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "5969c7b3",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nIn 2010, several enormous whale bones were found in a desert in Peru.\nA team led by Dr. Mario Urbina reconstructed the skeleton and named the whale \"Perucetus.\"\nUrbina's team estimated that Perucetus had weighed 200 tons.\nIn 2024, Dr. Nicholas Pyenson analyzed Urbina's team's estimate and claimed that it didn't \"make any sense.\"\nPyenson estimated that Perucetus had weighed 60 to 70 tons.\nThe student wants to contrast the two estimates of Perucetus's weight. Which choice most effectively uses relevant information from the notes\nto accomplish this goal?",
+    "choices": {
+      "A": "In 2024, Pyenson claimed that Urbina's team's 2010 estimate—that Perucetus weighed only 60 to 70 tons—didn't \"make any sense.\"",
+      "B": "Pyenson estimated that Perucetus had weighed 60 to 70 tons, much less than Urbina's team's original estimate of 200 tons.",
+      "C": "In 2010 and 2024, Perucetus's weight was estimated based on the whale's bones.",
+      "D": "Enormous whale bones found in a desert in Peru in 2010 were later estimated to weigh 200 tons."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence contrasts the two estimates of Perucetus's weight, noting that Pyenson's estimate of 60 to 70 tons was much less than Urbina's team's original estimate of 200 tons. Choice A is incorrect. The sentence presents Pyenson's claim about the Urbina's team's estimate (which it mischaracterizes); it doesn't contrast the two estimates of Perucetus's weight. Choice C is incorrect. While the sentence mentions when the two estimates were made, it doesn't provide or contrast the two estimates. Choice D is incorrect. The sentence indicates when and where Perucetus was found and provides one of the estimates of the whale's weight; it doesn't contrast the two estimates of Perucetus's weight.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -2545,6 +2830,25 @@
     "graphTitle": ""
   },
   {
+    "id": "796c9885",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Hard",
+    "question": "While researching a topic, a student has taken the following notes:\nThe 6888th Central Postal Directory Battalion (nicknamed the Six Triple Eight) was an army unit of predominantly African American\nwomen deployed to England in mid-February 1945.\nTheir main assignment was to ensure that a large backlog of undelivered mail was delivered to millions of service members.\nThis task was anticipated to take six months to complete.\nWorking twenty-four hours a day, the unit processed an estimated 65,000 pieces of mail in each eight-hour shift.\nIt completed the task in three months.\nThe student wants to emphasize the efficiency with which the Six Triple Eight worked. Which choice most effectively uses information from the\nnotes to accomplish this goal?",
+    "choices": {
+      "A": "Deployed to England in mid-February 1945, the Six Triple Eight was so efficient that it processed an estimated 65,000 pieces of mail a day.",
+      "B": "Members of the Six Triple Eight were responsible for ensuring that a large backlog of undelivered mail reached millions of service members—a task estimated to take six months.",
+      "C": "Working in eight-hour shifts, members of the Six Triple Eight successfully processed the large backlog of undelivered mail.",
+      "D": "Although their task was estimated to take six months to complete, the Six Triple Eight processed the entire backlog of undelivered mail in just three months."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. The sentence emphasizes the efficiency with which the Six Triple Eight worked, indicating that the unit processed the entire backlog of undelivered mail—a task expected to take six months—in just three months. Choice A is incorrect. While the sentence does state that the Six Triple Eight was \"so efficient,\"it misrepresents information from the notes; the unit worked twenty-four hours each day, which spanned three eight-hour shifts, not just one. Thus, each workday the unit processed three times 65,000 pieces of mail. Choice B is incorrect. The sentence describes the Six Triple Eight's assignment and how long the assignment was expected to take; it doesn't emphasize the efficiency with which the Six Triple Eight worked. Choice C is incorrect. While the sentence mentions that the Six Triple Eight unit successfully processed the backlog, it doesn't emphasize the efficiency with which the unit worked.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "94cb8720",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -2583,6 +2887,25 @@
     "graphTitle": ""
   },
   {
+    "id": "33a3c901",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "The last king of the Kingdom of Hawai i, King David Kalākaua (1836–1891) was known as an innovator who introduced the latest technologies\nto his kingdom. For example, Iolani Palace, his royal seat, was fully electric by 1887. ______ the rest of Hawai i began to electrify, courtesy of the\nnewly established Hawaiian Electric Company.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Subsequently,",
+      "B": "To be exact,",
+      "C": "For example,",
+      "D": "Regardless,"
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer. \"Subsequently\"logically signals that the information in this sentence—that the rest of Hawai i began to electrify due to the establishment of the Hawaiian Electric Company—occurred later in a chronological sequence than did the event described in the previous sentence: the 1887 electrification of Iolani Palace. Choice B is incorrect because \"to be exact\"illogically signals that the information about the rest of Hawai i beginning to electrify serves as a specific detail that elaborates on the previous information about Iolani Palace becoming fully electric. Instead, the sentence about Hawai i's electrification describes an event that began to occur after the palace was electrified. Choice C is incorrect because \"for example\"illogically signals that the information about the rest of Hawai i beginning to electrify serves as a specific example of the full electrification of Iolani Palace. Instead, the electrification of Hawai i is a separate event that occurred after the palace was electrified. Choice D is incorrect because \"regardless\"illogically signals that the information about the rest of Hawai i beginning to electrify is true despite the full electrification of Iolani Palace. Instead, the sentence about Hawai i's electrification describes an event that occurred after the palace was electrified.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "a266d876",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -2598,6 +2921,25 @@
     },
     "correct": "C",
     "rationale": "Choice C is the best answer. \"Indeed\"logically signals that the information that follows—that the majority of jets reach heights of only 20 to 50 km—offers additional emphasis in support of the previous claim that jets reaching the ionosphere (about 80 km above Earth) are outliers. Choice A is incorrect because \"nevertheless\"illogically signals that the information about most jets reaching heights of only 20 to 50 km contrasts with the previous claim that jets reaching the ionosphere are outliers. Instead, it provides additional emphasis in support of that claim. Choice B is incorrect because \"consequently\"illogically signals that the information about most jets reaching heights of only 20 to 50 km is a consequence, or result, of some jets being outliers. Instead, it offers additional emphasis in support of the claim that jets reaching the ionosphere are outliers. Choice D is incorrect because \"in addition\"illogically signals that the information about most jets reaching heights of only 20 to 50 km merely adds to the previous claim that jets reaching the ionosphere are considered outliers. Instead, it provides additional emphasis in support of that claim.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "4c45c8af",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nMichael López-Alegría is a US astronaut.\nLópez-Alegría was the commander of Expedition 14.\nIt was the fourteenth expedition to the International Space Station (ISS).\nIt began on September 18, 2006.\nIt ended on April 21, 2007.\nThe student wants to indicate what López-Alegría's role was on Expedition 14. Which choice most effectively uses relevant information from the\nnotes to accomplish this goal?",
+    "choices": {
+      "A": "In 2006, López-Alegría traveled to the ISS.",
+      "B": "Expedition 14 was the fourteenth expedition to the ISS.",
+      "C": "López-Alegría, a US astronaut, was the commander of Expedition 14.",
+      "D": "Expedition 14 began on September 18, 2006, and ended on April 21, 2007."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. The sentence indicates what López-Alegría's role was on Expedition 14, noting that he was the commander. Choice A is incorrect. While the sentence mentions López-Alegría traveling to the ISS, it doesn't indicate what his role was on Expedition 14. Choice B is incorrect. The sentence explains what Expedition 14 was; it doesn't indicate what López-Alegría's role was. Choice D is incorrect. The sentence indicates when Expedition 14 began and ended; it doesn't indicate what López-Alegría's role was.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -2659,6 +3001,25 @@
     "graphTitle": ""
   },
   {
+    "id": "6d4dd7da",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nSoap forms as the result of a chemical reaction between fats and either sodium or potassium hydroxide.\nOne end of a soap molecule is hydrophobic (water repelling), and one end is hydrophilic (water attracting).\nThe hydrophobic ends of soap molecules adhere to hydrophobic surface contaminants, such as dirt and oils.\nThe soap molecules form circular structures (micelles) around contaminants.\nThe hydrophilic ends of the molecules encase the micelles in water, lifting the micelles and contaminants off surfaces.\nThe student wants to explain how soap removes a surface contaminant. Which choice most effectively uses relevant information from the notes\nto accomplish this goal?",
+    "choices": {
+      "A": "Dirt, an example of a hydrophobic surface contaminant, can be removed from a surface by soap, which forms as the result of a chemical reaction between fats and either sodium or potassium hydroxide.",
+      "B": "Micelles are circular structures created when soap molecules attach themselves to dirt or oils.",
+      "C": "To remove dirt from a surface, soap molecules form a circular structure, or micelle, around the contaminant; next, the molecules encase the micelle in water, lifting it—and the dirt—off the surface.",
+      "D": "Surface contaminants like dirt and oils are hydrophobic, not hydrophilic—meaning they repel water rather than attract it."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. The sentence explains how soap removes a surface contaminant (dirt), noting that soap molecules form a micelle around the dirt and then encase the micelle in water, lifting it and the dirt off the surface. Choice A is incorrect. While the sentence mentions that soap can remove surface contaminants like dirt, it describes how soap forms rather than explaining how soap removes contaminants. Choice B is incorrect. The sentence explains what micelles are; it doesn't explain how soap removes a surface contaminant. Choice D is incorrect. The sentence explains what hydrophobic surface contaminants are; it doesn't explain how soap removes them.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "911c7a87",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -2712,6 +3073,25 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. The sentence emphasizes a similarity in how people in Bangkok and Chiang Mai celebrate Songkran, indicating that people in both cities gather to celebrate with water fights. Choice A is incorrect. The sentence notes the different locations of the largest water fight in Bangkok and the largest water fight in Chiang Mai; it doesn't emphasize a similarity in how people in Bangkok and Chiang Mai celebrate Songkran. Choice C is incorrect. The sentence indicates that people in Bangkok and Chiang Mai don't celebrate Songkran in exactly the same way; it doesn't emphasize a similarity in how people in the two cities celebrate Songkran. Choice D is incorrect. The sentence explains when people in Thailand celebrate Songkran; it doesn't emphasize a similarity in how people in Bangkok and Chiang Mai celebrate Songkran.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "5bbb91cc",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nWilkie Collins's mystery novel The Woman in White first appeared in a London literary magazine.\nThe novel was published in forty weekly installments between November 1859 and August 1860.\nEvery installment ended with a moment of unresolved suspense.\nThe Woman in White became extremely popular as readers eagerly anticipated the next week's entry.\nThe magazine's sales increased to a record-breaking 100,000 copies per issue.\nThe student wants to emphasize how popular The Woman in White became when it was first published. Which choice most effectively uses\nrelevant information from the notes to accomplish this goal?",
+    "choices": {
+      "A": "Every installment of The Woman in White ended with a moment of unresolved suspense, which led readers to eagerly anticipate the next week's entry.",
+      "B": "The Woman in White became so popular that sales of the magazine it appeared in increased to a record-breaking 100,000 copies per issue.",
+      "C": "The Woman in White, a mystery novel, first appeared in a London literary magazine.",
+      "D": "Collins's novel The Woman in White was published in forty weekly installments between November 1859 and August 1860."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence emphasizes how popular the novel became when it was first published, noting that it drove the magazine's sales to a record-breaking 100,000 copies per issue. Choice A is incorrect. The sentence describes a feature of the novel's installments and how readers responded; it doesn't emphasize how popular the novel became overall. Choice C is incorrect. The sentence indicates where the novel first appeared; it doesn't emphasize how popular the novel became. Choice D is incorrect. The sentence describes when and how the novel was published; it doesn't emphasize how popular the novel became.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -3054,6 +3434,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. The sentence emphasizes the mass of Sirius A, noting that it has a mass of 2.063 solar masses and that it is larger than the Sun. Choice A is incorrect. The sentence makes a generalization about how the mass of stars can be measured; it doesn't emphasize the mass of Sirius A. Choice B is incorrect. The sentence introduces solar masses as a unit of measurement; it doesn't emphasize the mass of Sirius A. Choice C is incorrect. The sentence emphasizes the mass of Proxima Centauri, not the mass of Sirius A.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "e86b3f60",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "The lack of accessible written sources is a common challenge faced by biographers of pre-nineteenth-century subjects. ______ when writing his\nbiography of Alexander Hamilton (1755–1804), historian Ron Chernow had at his disposal Harold Syrett's 26-volume, 19,000-document Papers of\nAlexander Hamilton.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "To take one well-known example,",
+      "B": "It thus came as no surprise that,",
+      "C": "In accordance with this premise,",
+      "D": "On the other end of the spectrum,"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. \"On the other end of the spectrum\"logically signals that the information in this sentence—that Chernow had access to extensive documentation when writing about Hamilton—presents a contrasting exception to the previous claim about the lack of accessible sources for pre-nineteenth-century subjects. Choice A is incorrect because \"to take one well-known example\"illogically signals that the information about Chernow's extensive sources exemplifies the previous claim about the lack of accessible sources. Instead, Chernow's situation contrasts with that claim. Choice B is incorrect because \"it thus came as no surprise that\"illogically signals that the information about Chernow's extensive sources is an expected result of the previous claim about the lack of accessible sources. Instead, Chernow's situation contrasts with that claim. Choice C is incorrect because \"in accordance with this premise\"illogically signals that the information about Chernow's extensive sources aligns with the previous claim about the lack of accessible sources. Instead, Chernow's situation contrasts with that claim.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -3799,6 +4198,25 @@
     "graphTitle": ""
   },
   {
+    "id": "df8b135a",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "According to the free electron model, metals, such as copper and silver, do not maintain bonds by sharing and exchanging electrons. ______\nmetals are held together by a system of valence electrons that travel freely, interacting with the ions but not with each other. This framework for\nunderstanding the subatomic relationships within metals can be used to help explain heat and electrical conductivity.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Likewise,",
+      "B": "Accordingly,",
+      "C": "Rather,",
+      "D": "For example,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"Rather\" logically signals that the information in this sentence contrasts with the information in the previous sentence: instead of maintaining bonds by sharing and exchanging electrons, metals are held together by freely traveling valence electrons. Choice A is incorrect because \"likewise\" illogically signals that the information about freely traveling valence electrons is similar to the previous information about metals not sharing electrons. Instead, the sentence provides contrasting information, describing the means by which metals are actually held together. Choice B is incorrect because \"accordingly\" illogically signals that the information about freely traveling valence electrons is a result or consequence of the previous information about metals not sharing electrons. Instead, the sentence provides contrasting information, describing the means by which metals are actually held together. Choice D is incorrect because \"for example\" illogically signals that the information about freely traveling valence electrons illustrates the previous information about metals not sharing electrons. Instead, the sentence provides contrasting information, describing the means by which metals are actually held together.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "ee51ad04",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -4160,6 +4578,25 @@
     "graphTitle": ""
   },
   {
+    "id": "ae888863",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Hard",
+    "question": "In Amarna, Egypt, archaeologist Anna Hodgkinson unearthed bits of glass near lower-status dwellings, which she believes may refute the long-\nheld notion that the material was enjoyed exclusively by Ancient Egyptian royalty. ______ archaeologist Thilo Rehren states flatly that glass\ndoesn't appear to have been \"a closely controlled royal commodity,\"concurring, based on his own research, that the material was more common\nthan once surmised.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "As such,",
+      "B": "Nonetheless,",
+      "C": "Consequently,",
+      "D": "Likewise,"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. \"Likewise\"logically signals that Rehren's claim described in this sentence—that glass was more common in Ancient Egypt than once surmised—is similar to Hodgkinson's previously described claim that glass wasn't only enjoyed by royalty. Choice A is incorrect because \"as such\"illogically signals that the claim described in this sentence is a direct result or logical consequence of Hodgkinson's belief that her findings might refute the notion that glass was only enjoyed by royalty. Instead, Rehren's claim is similar to Hodgkinson's claim about the exclusivity of glass. Choice B is incorrect because \"nonetheless\"illogically signals that the claim described in this sentence contrasts with or is true despite Hodgkinson's claim described in the previous sentence that glass wasn't exclusive to royalty. Instead, Rehren's claim is similar to Hodgkinson's claim about the exclusivity of glass. Choice C is incorrect because \"consequently\"illogically signals that the claim described in this sentence is a consequence, or result, of Hodgkinson's claim described in the previous sentence that glass wasn't exclusive to royalty. Instead, Rehren's claim is similar to Hodgkinson's claim about the exclusivity of glass.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "0d088ae0",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -4388,6 +4825,25 @@
     "graphTitle": ""
   },
   {
+    "id": "16a18e88",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "When languages are no longer spoken, they are considered extinct. ______ the Umbrian language went extinct around the first century BCE,\nthough it was once widely spoken in parts of central Italy.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Admittedly,",
+      "B": "Therefore,",
+      "C": "For example,",
+      "D": "In conclusion,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"For example\"logically signals that the information in this sentence—that the Umbrian language went extinct around the first century BCE—provides a specific example of the general concept of language extinction. Choice A is incorrect because \"admittedly\"illogically signals that the information about the Umbrian language going extinct is a concession or acknowledgment that qualifies the previous definition of language extinction. Instead, the Umbrian language is an example of the concept. Choice B is incorrect because \"therefore\"illogically signals that the information about the Umbrian language going extinct is a result or consequence of the previous definition of language extinction. Instead, the Umbrian language is an example of the concept. Choice D is incorrect because \"in conclusion\"illogically signals that the information about the Umbrian language going extinct summarizes or concludes the previous information about language extinction. Instead, the Umbrian language is an example of the concept.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "5222ffab",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -4441,6 +4897,25 @@
     },
     "correct": "A",
     "rationale": "Choice A is the best answer. The sentence specifies why historians believe Abele designed most of Duke's campus buildings, noting that most of the buildings feature architectural styles that Abele had studied. Choice B is incorrect. While the sentence explains that historians believe Abele designed most of Duke's campus buildings, it doesn't specify why historians hold that belief. Choice C is incorrect because the sentence emphasizes the architectural styles of Duke's campus buildings; it doesn't specify why historians believe Abele designed the buildings. Choice D is incorrect. While the sentence explains that Abele is believed to have designed most of the buildings on Duke's campus, it doesn't specify why historians believe that he designed the buildings.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "a3dc0539",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "Analyses of Rembrandt's seventeenth-century painting The Night Watch, citing its richly saturated colors and stark contrasts between light and\nshadow, often characterize the work as an exemplar of the Baroque-era style. Many art historians, however, challenge the very notion of a distinct\nBaroque era. They claim that the so-called Baroque aesthetic was, ______ just an extension of the stylings of the Renaissance era.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "first of all,",
+      "B": "similarly,",
+      "C": "in reality,",
+      "D": "nevertheless,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"In reality\"logically signals that the information that follows—that the Baroque aesthetic was just an extension of Renaissance stylings—presents what the art historians believe to be the actual truth, in contrast to the commonly held notion that the Baroque era was distinct. Choice A is incorrect because \"first of all\"illogically signals that the information about the Baroque aesthetic being an extension of the Renaissance is the first in a series of claims. Instead, the sentence presents what the art historians believe to be the actual truth about the Baroque aesthetic. Choice B is incorrect because \"similarly\"illogically signals that the information about the Baroque aesthetic being an extension of the Renaissance is similar to the art historians'challenge. Instead, the sentence presents what the art historians believe to be the actual truth about the Baroque aesthetic. Choice D is incorrect because \"nevertheless\"illogically signals that the information about the Baroque aesthetic being an extension of the Renaissance is true despite the art historians'challenge to the notion of a distinct Baroque era. Instead, the information about the Baroque aesthetic being an extension of the Renaissance is the very basis for the historians'challenge; the sentence presents what the art historians believe to be the actual truth.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -4574,6 +5049,44 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. The first sentence tells us that practical effects are more realistic but also more expensive than CGI. The second sentence tells us that many filmmakers use both kinds of effects, balancing realism with cost. To connect these ideas, we need a cause-and- effect transition, like \"therefore.\" \"For this reason\" has the same meaning as \"therefore.\" . Choice A is incorrect. This isn't a logical transition. The first sentence tells us that practical effects are more realistic but also more expensive than CGI. The second sentence tells us that many filmmakers use both kinds of effects, balancing realism with cost. To connect these ideas, we need a cause-and-effect transition, like \"therefore.\" \"Similarly\" doesn't show cause and effect: it shows the addition of another agreeing idea. Choice C is incorrect. This isn't a logical transition. The first sentence tells us that practical effects are more realistic but also more expensive than CGI. The second sentence tells us that many filmmakers use both kinds of effects, balancing realism with cost. To connect these ideas, we need a cause-and-effect transition, like \"therefore.\" \"Furthermore\" doesn't show cause and effect: it shows the addition of another agreeing idea. Choice D is incorrect. This isn't a logical transition. The first sentence tells us that practical effects are more realistic but also more expensive than CGI. The second sentence tells us that many filmmakers use both kinds of effects, balancing realism with cost. To connect these ideas, we need a cause-and-effect transition, like \"therefore.\" \"In other words\" doesn't show cause and effect: it shows a restatement of the same idea in different words.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "63dfd2dc",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "Physicist Walter Massey led numerous scientific organizations over his long career. His most prominent appointment came in 1990, when\nMassey was named director of the National Science Foundation. ______ Massey had served as the first president of the National Society of Black\nPhysicists.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Thus,",
+      "B": "In conclusion,",
+      "C": "For example,",
+      "D": "Previously,"
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. \"Previously\"logically signals that the information in this sentence—that Massey had served as the first president of the National Society of Black Physicists—occurred earlier in time than his 1990 appointment (mentioned in the previous sentence). Choice A is incorrect because \"thus\"illogically signals that Massey's service as president of the National Society of Black Physicists is a result or consequence of his 1990 appointment. Instead, the sentence describes an event that occurred earlier in Massey's career. Choice B is incorrect because \"in conclusion\"illogically signals that the information about Massey's service as president of the National Society of Black Physicists summarizes or concludes the previous information about his career. Instead, the sentence describes an event that occurred earlier in Massey's career. Choice C is incorrect because \"for example\"illogically signals that Massey's service as president of the National Society of Black Physicists exemplifies his 1990 appointment as director of the National Science Foundation. Instead, the sentence describes a separate event that occurred earlier in Massey's career.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "ef3c2812",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nStop motion animation (SMA) is a filmmaking technique that involves manipulating characters (puppets, clay figures, etc.) by hand in\nminute increments.\nEach change in position is meticulously captured in a series of images that, when played back, give the illusion of motion.\nProducer Travis Knight: \"It's a process that dates back to the dawn of cinema, with a charm and a warmth and a beauty that other forms\nof animation...do not have. And because you effectively get one opportunity to get it right, every shot is a high-wire act.\"\nKnight: SMA is \"raw and it's imperfect. It's also undeniably human.\"\nThe student wants to emphasize the aesthetic qualities of SMA by quoting Knight. Which choice most effectively uses relevant information from\nthe notes to accomplish this goal?",
+    "choices": {
+      "A": "With its puppets and clay figures, stop motion animation, Knight says, \"dates back to the dawn of cinema.\"",
+      "B": "The handmade, \"imperfect\" look of stop motion animation, says Knight, lends this \"undeniably human\" technique a \"charm and a warmth and a beauty.\"",
+      "C": "As Knight says, \"you effectively get one opportunity to get it right\" when meticulously capturing the series of images that, when played back, give it the illusion of motion.",
+      "D": "Stop motion animation is imperfect, making every shot \"a high-wire act,\" Knight says."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence emphasizes the aesthetic qualities of SMA by quoting Knight, noting that SMA's handmade, \"imperfect\" look lends the \"undeniably human\" technique a \"charm and a warmth and a beauty.\" Choice A is incorrect. While the sentence quotes Knight, the quoted portion emphasizes the history of the SMA technique (\"dates back to the dawn of cinema\") rather than its aesthetic qualities. Choice C is incorrect. While the sentence quotes Knight, the quoted portion emphasizes a challenge of the SMA technique (\"one opportunity to get it right\") rather than its aesthetic qualities. Choice D is incorrect. While the sentence quotes Knight, the quoted portion emphasizes a challenge of the SMA technique (\"a high-wire act\") rather than its aesthetic qualities.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -4806,6 +5319,25 @@
     "graphTitle": ""
   },
   {
+    "id": "e5cf8936",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "French mathematician Michel Talagrand has shown that over large numbers of trials, variables that appear to be independent and random are in\nfact extremely likely to cluster around an average. ______ according to Talagrand's research, if you flip a coin 1,000 times, there is a 99.7%\nprobability that the coin will land heads side up between 450 and 550 times.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "However,",
+      "B": "For instance,",
+      "C": "In addition,",
+      "D": "In comparison,"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. \"For instance\" logically signals that the information in this sentence about coin-flip probabilities provides a specific example illustrating Talagrand's research findings, which show that random variables cluster around an average over large numbers of trials. Choice A is incorrect because \"however\" illogically signals that the information about coin-flip probabilities contrasts with the previous information about Talagrand's research findings. Instead, the sentence provides an example that illustrates those findings. Choice C is incorrect because \"in addition\" illogically signals that the information about coin-flip probabilities merely adds to the previous information about Talagrand's research findings. Instead, the sentence provides an example that illustrates those findings. Choice D is incorrect because \"in comparison\" illogically signals that the information about coin-flip probabilities is being compared to the previous information about Talagrand's research findings. Instead, the sentence provides an example that illustrates those findings.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "6d883838",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -4859,6 +5391,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"For this reason\" logically signals that the information that follows—that metrologists developed the SI based on unchanging values in nature—is a result of the previous claim that scientists rely on precise, unchanging standards of measurement to guarantee the validity of experimental results. Choice A is incorrect because \"in contrast\" illogically signals that the information that follows contrasts with the previous claim that scientists rely on precise, unchanging standards of measurement. Instead, the information that metrologists developed the SI based on unchanging values in nature is a result of that claim. Choice B is incorrect because \"regardless\" illogically signals that the information that follows is true despite the previous claim that scientists rely on precise, unchanging standards of measure. Instead, the information that metrologists developed the SI based on unchanging values in nature is a result of that claim. Choice C is incorrect because \"in addition\" illogically signals that the information that follows is merely an additional fact related to the previous claim that scientists rely on precise, unchanging standards of measurement. Instead, the information that metrologists developed the SI based on unchanging values in nature is a result of that claim.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "457556ec",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Hard",
+    "question": "Echinoderms are benthic organisms, which means that they live in the benthic zone at or near the bottom of lakes. ______ echinoderms are\nclassified as macrobenthic organisms, \"macro\"referring to their relatively large size in comparison to meiobenthic and microbenthic organisms.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "As a result,",
+      "B": "In other words,",
+      "C": "To be exact,",
+      "D": "By contrast,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"To be exact\"logically signals that the information in this sentence—that echinoderms are classified as macrobenthic organisms—provides more specific, precise details elaborating on the previous general information about echinoderms being benthic organisms. Choice A is incorrect because \"as a result\"illogically signals that the information about echinoderms being macrobenthic organisms is a consequence of the previous information about them being benthic organisms. Instead, the sentence provides more specific details about their classification. Choice B is incorrect because \"in other words\"illogically signals that the information about echinoderms being macrobenthic organisms is a paraphrase or restatement of the previous information about them being benthic organisms. Instead, the sentence provides more specific details about their classification. Choice D is incorrect because \"by contrast\"illogically signals that the information about echinoderms being macrobenthic organisms contrasts with the previous information about them being benthic organisms. Instead, the sentence provides more specific details about their classification.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -4935,6 +5486,25 @@
     },
     "correct": "A",
     "rationale": "Choice A is the best answer. \"Therefore\"logically signals that the information in this sentence—that it was necessary to process the acorns before eating them—is a result or consequence of the previous information about raw acorns having an extremely bitter taste due to high tannin levels. Choice B is incorrect because \"similarly\"illogically signals that the need to process acorns is similar to the previous information about their bitter taste. Instead, the need to process the acorns is a result or consequence of their bitter taste. Choice C is incorrect because \"afterward\"illogically signals that the need to process acorns is an event that occurred later in a chronological sequence than the acorns'bitter taste. Instead, the need to process the acorns is a result or consequence of their bitter taste. Choice D is incorrect because \"however\"illogically signals that the need to process acorns contrasts with the previous information about their bitter taste. Instead, the need to process the acorns is a result or consequence of their bitter taste.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "21386a27",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nThe Emirate of Sicily was an Islamic kingdom that ruled the island of Sicily.\nIt ruled from 831 CE to 1091 CE.\nThere were thirteen emirs (rulers) of the island during this period.\nAhmad ibn al-Hasan al-Kalbi was an emir.\nThe student wants to indicate how many emirs ruled during the Emirate of Sicily. Which choice most effectively uses relevant information from\nthe notes to accomplish this goal?",
+    "choices": {
+      "A": "The Emirate of Sicily began its rule of Sicily in 831 CE and continued for more than 200 years.",
+      "B": "During the Emirate of Sicily (831 CE to 1091 CE), thirteen emirs ruled the island.",
+      "C": "As one emir of Sicily, Ahmad ibn al-Hasan al-Kalbi ruled sometime between 831 CE and 1091 CE.",
+      "D": "Ahmad ibn al-Hasan al-Kalbi was one emir of the Emirate of Sicily."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because the sentence indicates how many emirs ruled during the Emirate of Sicily, noting that thirteen emirs ruled during this period. Choice A is incorrect. The sentence describes the duration of the Emirate of Sicily; it doesn't indicate how many emirs ruled during this period. Choice C is incorrect. The sentence provides information about one emir; it doesn't indicate how many emirs ruled during the Emirate of Sicily. Choice D is incorrect. The sentence identifies one emir; it doesn't indicate how many emirs ruled during the Emirate of Sicily.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -5243,6 +5813,25 @@
     "graphTitle": ""
   },
   {
+    "id": "b30aea2b",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nEzshwan Winding is a Hungarian American artist who specializes in encaustic painting, which follows a multistep process.\nStep 1: select and prepare the painting surface (often wood).\nStep 2: mix melted wax and resin together and add pigment for color to create the encaustic medium.\nStep 3: spread the medium on the surface in layers, applying heat to allow each layer to soften and fuse with the previous layers.\nStep 4: use various tools to carve patterns into the painting.\nThe student wants to describe the process of making and applying the encaustic medium. Which choice most effectively uses relevant\ninformation from the notes to accomplish this goal?",
+    "choices": {
+      "A": "The artist creates the medium from wax, resin, and pigment and then spreads it onto a painting surface in layers, heating the layers so that they soften and fuse together.",
+      "B": "Using various tools, the artist mixes the wax and resin, which fuse together in layers.",
+      "C": "The artist spreads wax, resin, and pigment onto the encaustic medium (often wood), then applies heat so that they soften and fuse to the previous layers.",
+      "D": "After adding pigment for color, the artist applies a mix of wax and resin to a painting surface, at which point patterns are carved into it."
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer. The sentence describes each step in the process of making and applying the encaustic medium, noting that the artist creates it from wax, resin, and pigment and then spreads it onto a surface in layers, heating the layers so they fuse together. Choice B is incorrect. While the sentence describes some parts of the process (mixing wax and resin, fusing layers), the description omits aspects of the mixture and application; the mixture also includes pigment, and the layers must be applied to a surface and heated before fusing. Choice C is incorrect. The sentence misrepresents information from the notes; the encaustic medium is the mixture of wax, resin, and pigment, not the surface onto which that mixture is applied. Choice D is incorrect. While the sentence mentions making and applying the medium, the description is incomplete; it doesn't describe the process of heating the layers so they soften and fuse together.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "0f9ed134",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -5277,6 +5866,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"Specifically\" logically signals that the information in this sentence—that the researchers examined the overhead costs and attendance at events of 22,328 nonprofits—provides specific, precise details elaborating on how the researchers investigated the relationship between nonprofits'spending and performance. Choice A is incorrect. \"Thus\" illogically signals that the information in this sentence is a result or consequence of the researchers'investigation of nonprofits'spending and performance. Instead, it specifies how they examined that correlation. Choice B is incorrect. \"In addition\" illogically signals that the information in this sentence is merely an additional fact about the researchers'investigation of nonprofits'spending and performance. Instead, it specifies how they examined that correlation. Choice C is incorrect. \"By comparison\" illogically signals that the information in this sentence is being compared to the researchers'investigation of nonprofits'spending and performance. Instead, it specifies how they examined that correlation.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "d0038394",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "In 1941, activists sought to persuade President Franklin Roosevelt to ban racial segregation in the military. ______ civil rights leader A. Philip\nRandolph planned a large anti-segregation march on Washington for July 1. Responding to the pressure, the president agreed to the ban, and the\nmarch was called off.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "In some cases,",
+      "B": "To that end,",
+      "C": "Apart from that,",
+      "D": "By comparison,"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. \"To that end\"logically signals that the information in this sentence—that A. Philip Randolph planned a large anti- segregation march—describes an action taken to achieve the goal stated in the previous sentence: to persuade President Roosevelt to ban racial segregation in the military. Choice A is incorrect because \"in some cases\"illogically signals that the information about Randolph planning a march represents one of several possible scenarios related to the activists'efforts. Instead, the march was a specific action taken to achieve the activists'goal. Choice C is incorrect because \"apart from that\"illogically signals that the information about Randolph planning a march is separate from or in addition to the previous information about activists seeking to persuade the president. Instead, the march was an action taken to achieve the activists'goal. Choice D is incorrect because \"by comparison\"illogically signals that the information about Randolph planning a march is being compared to the previous information about activists seeking to persuade the president. Instead, the march was an action taken to achieve the activists'goal.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -5353,6 +5961,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"Increasingly\"logically signals that the claim in this sentence—that mathematicians are collaborating with their peers—marks a change relative to what was traditionally done. As the previous sentence explains, while mathematicians may have traditionally worked alone, evidence points to a shift in the opposite direction. The claim describes the shift: a rise in collaboration. Choice A is incorrect because \"similarly\"illogically signals that the claim in this sentence is similar to, but separate from, the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift. Choice B is incorrect because \"for this reason\"illogically signals that the claim in this sentence is caused by the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift. Choice C is incorrect because \"furthermore\"illogically signals that the claim in this sentence is in addition to the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "d9224ac1",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Hard",
+    "question": "The Eloi are not real: they are fictional creatures that feature in H.G. Wells's acclaimed science fiction novella The Time Machine. ______ the Eloi\nwere prime candidates for inclusion in Jorge Luis Borges and Margarita Guerrero's The Book of Imaginary Beings, a compendium of fantastical\nentities from legend and literature.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "In reality,",
+      "B": "For example,",
+      "C": "As such,",
+      "D": "Granted,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"As such\"logically signals that the information in this sentence—that the Eloi were prime candidates for inclusion in The Book of Imaginary Beings—follows directly from the previous information about the Eloi: as fictional creatures, the Eloi were prime candidates for inclusion in a book about fictional creatures. Choice A is incorrect because \"in reality\"illogically signals that the claim in this sentence about the Eloi is true despite the previous information about them being fictional creatures. Instead, the Eloi being prime candidates for inclusion in The Book of Imaginary Beings follows directly from that information. Choice B is incorrect because \"for example\"illogically signals that the claim about the Eloi in this sentence exemplifies the previous information about the Eloi being fictional creatures. Instead, the Eloi being prime candidates for inclusion in The Book of Imaginary Beings follows directly from that information. Choice D is incorrect because \"granted\"illogically signals that the claim about the Eloi in this sentence is true despite it being in opposition to the previous information about them being fictional creatures. Instead, the Eloi being prime candidates for inclusion in The Book of Imaginary Beings follows directly from that information.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -5585,6 +6212,25 @@
     "graphTitle": ""
   },
   {
+    "id": "8814add6",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "Because they live in extreme and sunless conditions, deep-sea mussels were once thought to lack biological rhythms (regular patterns in\nbehavior and gene expression that follow daily or seasonal cycles). ______ a study by Audrey Mat and colleagues revealed that these creatures do\nexhibit such rhythms, specifically aligning with the 12-hour cycles of the tides.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "However,",
+      "B": "To be exact,",
+      "C": "Consequently,",
+      "D": "Similarly,"
+    },
+    "correct": "A",
+    "rationale": "Choice A is the best answer. \"However\"logically signals that the information in this sentence—that a study found that deep-sea mussels exhibit biological rhythms—contrasts with the previous belief that they lacked such rhythms. Choice B is incorrect because \"to be exact\"illogically signals that the study's findings provide specific details elaborating on the previous belief that deep-sea mussels lacked biological rhythms. Instead, the findings contrast with the previous belief. Choice C is incorrect because \"consequently\"illogically signals that the study's findings are a consequence of the previous belief that deep-sea mussels lacked biological rhythms. Instead, the findings contrast with the previous belief. Choice D is incorrect because \"similarly\"illogically signals that the study's findings are similar to the previous belief that deep-sea mussels lacked biological rhythms. Instead, the findings contrast with the previous belief.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "3ea7372e",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -5619,6 +6265,25 @@
     },
     "correct": "D",
     "rationale": "Choice D is the best answer. \"By comparison\" logically signals that the information in this sentence about the number of sunspots in December 2008 offers a point of comparison with the previous sentence, which indicates the number of sunspots in November 2001. The two sentences work together to support the claim that the number of these spots \"can vary greatly.\" Choice A is incorrect because \"in other words\" illogically signals that this sentence restates the information in the previous sentence. Instead, this sentence presents new information, offering a point of comparison to the previous sentence. Choice B is incorrect because \"similarly\" illogically signals that the example in this sentence is similar to the example in the previous sentence. In fact, the examples of numbers of sunspots are very different. Choice C is incorrect because \"therefore\" illogically signals that this sentence has a cause-and-effect relationship to the previous sentence. Instead, this sentence presents new information, offering a point of comparison to the previous sentence.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "c32e1ecb",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Easy",
+    "question": "While researching a topic, a student has taken the following notes:\nChroma keying is a visual effects technique that layers different images or videos.\nIt is used to produce a desired background in video footage.\nFirst, two videos are filmed: one with a desired background and another with a subject in front of a blue or green background.\nThen, video editing software is used to merge the videos, replacing the blue or green background with the desired background.\nBlue and green backgrounds are preferred because they contrast strongly with most subjects, which helps the software distinguish the\nsubject from the background.\nThe student wants to describe the process of chroma keying. Which choice most effectively uses relevant information from the notes to\naccomplish this goal?",
+    "choices": {
+      "A": "One reason blue and green backgrounds are preferred for chroma keying is because they contrast strongly with most subjects, which helps the software distinguish the subject from the background.",
+      "B": "Chroma keying involves filming two videos, then using video editing software to replace the blue or green background of one video with the desired background of the other.",
+      "C": "Chroma keying is a visual effects technique often used to replace the background in a video.",
+      "D": "By using the technique known as chroma keying, one can replace the background in a video."
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer. The sentence describes the process of chroma keying, noting that it involves filming two videos and then using video editing software to replace the blue or green background of one video with the desired background of the other. Choice A is incorrect. The sentence explains why blue and green backgrounds are preferred; it doesn't describe the chroma keying process. Choice C is incorrect. The sentence defines chroma keying in general terms, noting only that it is \"often used to replace the background in a video\" without describing the process. Choice D is incorrect. The sentence notes that chroma keying can be used to \"replace the background in a video\"; it doesn't describe the process of chroma keying.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -6003,6 +6668,25 @@
     "graphTitle": ""
   },
   {
+    "id": "c0f5be06",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nAustralian ecologist Alison Lullfitz studied the distribution of Platysace deflexa (youlk), a small shrub with edible tubers.\nLullfitz found that youlk plants gathered at sites across southwest Australia had very similar DNA despite differences in soil conditions.\nLullfitz hypothesized that humans had transported the plant throughout the region.\nLullfitz consulted Shandell Cummings and Lynette Knapp, members of the area's Noongar Aboriginal group.\nCummings and Knapp confirmed that their ancestors carried youlk when traveling across the region.\nThe student wants to explain Cummings and Knapp's contribution to Lullfitz's study. Which choice most effectively uses relevant information\nfrom the notes to accomplish this goal?",
+    "choices": {
+      "A": "Lullfitz consulted Cummings and Knapp, members of the Noongar Aboriginal group, who assisted with her study of Platysace deflexa, a small shrub with edible tubers.",
+      "B": "Cummings and Knapp confirmed that DNA sequences from the Platysace deflexa plants Lullfitz had gathered were in fact very similar.",
+      "C": "By indicating that their ancestors transported Platysace deflexa, Cummings and Knapp provided information that supported Lullfitz's hypothesis.",
+      "D": "Lullfitz found that Cummings and Knapp had information relevant to her study of Platysace deflexa's distribution."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. The sentence explains Cummings and Knapp's contribution to Lullfitz's study, noting that they provided information about their ancestors transporting youlk plants, which supported Lullfitz's hypothesis about the plants. Choice A is incorrect. While the sentence mentions that Cummings and Knapp assisted with Lullfitz's study, it doesn't explain what their specific contribution was. Choice B is incorrect. The sentence misrepresents information from the notes; Cummings and Knapp confirmed Lullfitz's hypothesis about the plants' transportation, not her finding about the plants' DNA sequences. Choice D is incorrect. While the sentence indicates that Cummings and Knapp had information that was relevant to Lullfitz's study, it doesn't explain what that information was or how it contributed to her study.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "2b5f4bdc",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -6094,6 +6778,25 @@
     },
     "correct": "B",
     "rationale": "Choice B is the best answer. \"Additionally\"logically signals that the information in this sentence—that Varichon's book features many high-quality images of color presentation tools—is an additional feature of the book, supplementing the vivid prose descriptions of these tools mentioned in the previous sentence. Choice A is incorrect because \"consequently\"illogically signals that the information about the book's high-quality images is a result or consequence of the previous statement about Varichon's vivid prose descriptions. Instead, the images are an additional feature of the book. Choice C is incorrect because \"that said\"illogically signals that the information about the book's high-quality images is an exception to or qualification of the previous statement about Varichon's vivid prose descriptions. Instead, the images are an additional feature of the book. Choice D is incorrect because \"specifically\"illogically signals that the information about the book's high-quality images provides specific, precise details about the vivid prose descriptions mentioned in the previous sentence. Instead, the images are an additional feature of the book.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "75e4bcbe",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nIke Taiga (1723–1776) was a Japanese painter.\nLi Bai (701–762) was a Chinese poet.\nTaiga created the artwork titled Landscape and Couplet of Chinese Verse.\nThe artwork is made up of two scrolls.\nScroll 1 features a painting of a lone figure walking among tall, narrow mountains.\nScroll 2 features a poem from Li Bai that is about being in nature.\nThe student wants to emphasize a difference between the two scrolls. Which choice most effectively uses relevant information from the notes to\naccomplish this goal?",
+    "choices": {
+      "A": "One of the two scrolls that make up Landscape and Couplet of Chinese Verse features mountains, and one features a portrait of poet Li Bai.",
+      "B": "Made up of two scrolls that each depict nature, Landscape and Couplet of Chinese Verse was created by Li Bai.",
+      "C": "In Landscape and Couplet of Chinese Verse, one scroll features a painting, while the other scroll features a poem.",
+      "D": "Ike Taiga created Landscape and Couplet of Chinese Verse, which is made up of two scrolls that each depict nature."
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. The sentence emphasizes a difference between the two scrolls, noting that one features a painting and the other features a poem. Choice A is incorrect. While the sentence does contrast the two scrolls, it misrepresents information from the notes: scroll 2 features a poem by Li Bai, not a portrait. Choice B is incorrect because the sentence presents a similarity between the scrolls (both depict nature) rather than emphasizing a difference between them. Additionally, the sentence misrepresents information from the notes: the artwork was created by Ike Taiga, not Li Bai. Choice D is incorrect. The sentence emphasizes a similarity between the two scrolls (both depict nature); it doesn't emphasize a difference between them.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -6269,6 +6972,25 @@
     "graphTitle": ""
   },
   {
+    "id": "2d1e37e0",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Easy",
+    "question": "Rose B. Simpson, a Santa Clara Pueblo mixed-media artist, makes intuition and imperfection important parts of her artistic process. ______ her\n\"slap-slab\"technique involves throwing slabs of clay onto the floor until they're very thin and then assembling them quickly and intuitively by\nhand before they dry. The resulting sculptures are marked by seams, fingerprints, and other signs of her process.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "Meanwhile,",
+      "B": "Similarly,",
+      "C": "For example,",
+      "D": "Nevertheless,"
+    },
+    "correct": "C",
+    "rationale": "Choice C is the best answer. \"For example\"logically signals that the information that follows about Simpson's \"slap-slab\"technique—that it involves intuitive assembly and results in sculptures marked with seams, fingerprints, etc.—provides a specific example of the previous claim that Simpson makes intuition and imperfection important parts of her artistic process. Choice A is incorrect because \"meanwhile\"illogically signals that the information about Simpson's \"slap-slab\"technique is separate from—while occurring simultaneously with—the previous claim about her artistic process. Instead, the technique provides an example of that claim. Choice B is incorrect because \"similarly\"illogically signals that the information about Simpson's \"slap-slab\"technique is similar to but separate from the previous claim about her artistic process. Instead, the technique provides an example of that claim. Choice D is incorrect because \"nevertheless\" illogically signals that the information about Simpson's \"slap-slab\"technique is true despite the previous claim about intuition and imperfection being important to her process. Instead, the technique provides an example of that claim.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
     "id": "bfab730e",
     "assessment": "SAT",
     "test": "Reading and Writing",
@@ -6341,6 +7063,25 @@
     },
     "correct": "A",
     "rationale": "Choice A is the best answer. \"In turn\" logically signals that the information in the sentence—that the electrical currents create a protective barrier around Earth—is a result or consequence of the previous information about the circulation of liquid metals generating electrical currents that flow between Earth's magnetic poles. Choice B is incorrect because \"likewise\" illogically signals that the information in the sentence is similar to the previous information about the circulation of liquid metals generating electrical currents that flow between Earth's magnetic poles. Instead, the new information about the electrical currents is a direct result or consequence of the previous information. Choice C is incorrect because \"nevertheless\" illogically signals that the information in the sentence is true despite the previous information about the circulation of liquid metals generating electrical currents that flow between Earth's magnetic poles. Instead, the new information about the electrical currents is a direct result or consequence of the previous information. Choice D is incorrect because \"in reality\" illogically signals that the information in the sentence contradicts the previous information about the circulation of liquid metals generating electrical currents that flow between Earth's magnetic poles. Instead, the new information about the electrical currents is a direct result or consequence of the previous information.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "207d4836",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "Medium",
+    "question": "While researching a topic, a student has taken the following notes:\nIn the 1800s, some actors also managed theaters.\nThey were known as actor-managers.\nWilliam Charles Macready managed the Covent Garden Theatre (London) from 1837 to 1839.\nHe starred in a production of Henry V there in 1838.\nLaura Keene managed Laura Keene's Theatre (New York) from 1856 to 1863.\nShe starred in a production of The Seven Sisters there in 1860.\nThe student wants to emphasize a similarity between Macready and Keene. Which choice most effectively uses relevant information from the\nnotes to accomplish this goal?",
+    "choices": {
+      "A": "Both Macready and Keene were managers of the Covent Garden Theatre in London, where they also starred in various plays.",
+      "B": "In the 1800s, some actors (such as Keene) also managed theaters; they were thus considered actor-managers.",
+      "C": "Macready managed a London theater, whereas Keene managed one in New York.",
+      "D": "As actor-managers, both Macready and Keene managed theaters where they also performed."
+    },
+    "correct": "D",
+    "rationale": "Choice D is the best answer. The sentence emphasizes a similarity between Macready and Keene, noting that both were actor-managers who managed theaters where they also performed. Choice A is incorrect. While the sentence does emphasize a similarity between Macready and Keene, it misrepresents information from the notes: Keene managed Laura Keene's Theatre in New York, not the Covent Garden Theatre in London. Choice B is incorrect. The sentence doesn't emphasize a similarity between Macready and Keene; instead, it uses Keene as an example of an actor-manager. Choice C is incorrect because the sentence emphasizes a difference between Macready and Keene (the locations of their theaters) rather than emphasizing a similarity between them.",
     "hasGraph": false,
     "graphTitle": ""
   },
@@ -7139,6 +7880,25 @@
     },
     "correct": "A",
     "rationale": "Choice A is the best answer. The sentence compares the extinction risks of the two species, noting that C. olivacea has a higher risk of becoming extinct in the near future than C. furcatus. Choice B is incorrect. While the sentence does compare the extinction risks of the two species, it misrepresents information from the notes; C. olivacea faces a higher risk of becoming extinct in the near future than C. furcatus, not the other way around. Choice C is incorrect. While the sentence mentions that conservation organizations have evaluated both species for extinction risk, it doesn't compare the extinction risks of the two species. Choice D is incorrect. While the sentence states that C. olivacea faces a high risk of extinction, it doesn't mention C. furcatus or compare the extinction risks of the two species.",
+    "hasGraph": false,
+    "graphTitle": ""
+  },
+  {
+    "id": "4f37345e",
+    "assessment": "SAT",
+    "test": "Reading and Writing",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": "Medium",
+    "question": "Plastic bag proponents point out that, while most curbside recycling programs can't process the bags, consumers have the option to bring their\nplastic bags to specialty recycling facilities. That the number of consumers who go to such efforts remains paltry suggests that practical\nconcerns counter the bags'theoretical recyclability. ______ the notion that plastic bags are recyclable appears at present to be little more than\nwishful thinking on their proponents'part.\nWhich choice completes the text with the most logical transition?",
+    "choices": {
+      "A": "In response,",
+      "B": "In other words,",
+      "C": "At the same time,",
+      "D": "However,"
+    },
+    "correct": "B",
+    "rationale": "Choice B is the best answer because \"in other words\"logically signals that the claim made in this sentence—that the notion of plastic bags being recyclable is only wishful thinking—is a paraphrase or restatement of the claim made in the previous sentence: plastic bags'theoretical recyclability is countered by practical concerns, as shown by the paltry number of consumers who make the effort to take bags to specialty recycling centers. Choice A is incorrect because \"in response\"illogically signals that the sentence's claim about plastic bags'recyclability being little more than wishful thinking is a reaction to the previous claim that the bags'theoretical recyclability is countered by the practical concerns of consumers. Instead, the sentence restates the previous claim. Choice C is incorrect because \"at the same time\"illogically signals that the sentence's claim about plastic bags'recyclability being little more than wishful thinking is occurring simultaneously with or serves as a counterpoint to the previous claim that the bags'theoretical recyclability is countered by the practical concerns of consumers. Instead, the sentence restates the previous claim. Choice D is incorrect because \"however\"illogically signals that the sentence's claim about plastic bags'recyclability being little more than wishful thinking contrasts with the previous claim that the bags'theoretical recyclability is countered by the practical concerns of consumers. Instead, the sentence restates the previous claim.",
     "hasGraph": false,
     "graphTitle": ""
   },

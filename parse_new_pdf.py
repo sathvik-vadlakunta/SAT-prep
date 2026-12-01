@@ -4,7 +4,7 @@ import json
 import subprocess
 import os
 
-PDF_PATH = os.path.expanduser("~/Downloads/questionbank-export-2026-11-30.pdf")
+PDF_PATH = os.path.expanduser("~/Downloads/questionbank-export-2026-11-30 (1).pdf")
 OUT_EOI  = os.path.join(os.path.dirname(__file__), "questions3.json")
 OUT_CS   = os.path.join(os.path.dirname(__file__), "questions4.json")
 
