@@ -8,7 +8,7 @@ import re
 import json
 import os
 
-PDF_PATH  = os.path.expanduser("~/Downloads/questionbank-export-2026-11-5.pdf")
+PDF_PATH  = os.path.expanduser("~/Downloads/questionbank-export-2026-11-30.pdf")
 EOI_JSON  = os.path.join(os.path.dirname(__file__), "questions3.json")
 CS_JSON   = os.path.join(os.path.dirname(__file__), "questions4.json")
 
